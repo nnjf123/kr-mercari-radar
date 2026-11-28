@@ -1,0 +1,306 @@
+import os
+import json
+import time
+import random
+import statistics
+import requests
+from playwright.sync_api import sync_playwright
+
+# ================= 主播选品与参数配置 =================
+PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN", "")
+JPY_TO_CNY = 0.048          # 日元转人民币汇率参考（可按实际汇率调整）
+SHIPPING_FEE_BUFFER = 35    # 单件预估国际运费+手续费（人民币元，供算毛利参考）
+DISCOUNT_THRESHOLD = 0.85   # 单品低于市场均价的折扣线（0.72 = 7.2折）
+CACHE_EXPIRE_HOURS = 8      # 市场均价缓存有效期（小时）
+
+HISTORY_FILE = "seen_items.json"
+CACHE_FILE = "price_cache.json"
+
+# 单品/系列监控词条（不含软胶）
+SINGLE_KEYWORDS = [
+    "仮面ライダー CSM",
+    "真骨彫 仮面ライダー",
+    "S.H.Figuarts 仮面ライダー",
+    "SIC 仮面ライダー",
+    "RAH 仮面ライダー",
+    "装着変身 仮面ライダー",
+    "R&M 仮面ライダー",
+    "S.H.Figuarts バイク 仮面ライダー",
+    "ポピニカ 仮面ライダー",
+    "仮面ライダー マスクコレクション",
+    "仮面ライダー ヘッド フィギュア",
+    "RMW 仮面ライダー",
+    "英雄勇像 仮面ライダー",
+    "CONVERGE KAMEN RIDER",
+    "コンバージ 仮面ライダー",
+    "仮面ライダー DX 変身ベルト",
+    "仮面ライダー DX 武器",
+    "仮面ライダー メモリアル",
+    "仮面ライダー コンプリートセレクション",
+    "カプセム 仮面ライダー",
+    "ゼッツドライバー DX",
+    "ゴチゾウ 仮面ライダー",
+    "レイズバックル DX",
+    "ライドケミートレカ",
+    "ガイアメモリ DX",
+    "オーメダル DX",
+    "ライドウォッチ DX",
+    "プログライズキー DX",
+    "ロックシード DX",
+    "フルボトル DX",
+    "ワンダーライドブック DX",
+    "バイスタンプ DX",
+    "一番くじ 仮面ライダー フィギュア",
+    "掌動 仮面ライダー",
+    "装動 仮面ライダー"
+]
+
+# 打包/套装监控词条（不含软胶）
+BUNDLE_KEYWORDS = [
+    "仮面ライダー まとめ売り",
+    "仮面ライダー ベルト まとめ売り",
+    "仮面ライダー おもちゃ まとめ売り",
+    "真骨彫 セット",
+    "S.H.Figuarts 仮面ライダー セット",
+    "仮面ライダー 変身ベルト セット",
+    "仮面ライダー アイテム まとめ売り",
+    "仮面ライダー マスクコレクション まとめ売り",
+    "コンバージ 仮面ライダー セット",
+    "カプセム まとめ売り",
+    "ゴチゾウ まとめ売り"
+]
+BUNDLE_MIN_PRICE = 2500     # 打包货最低价（日元）
+BUNDLE_MAX_PRICE = 110000    # 打包货最高拿货预算（日元）
+
+# 排除软胶及纯空盒、纯纸片/卡片/海报（保留零件与微瑕/战损）
+COMMON_BLACKLIST = [
+    "ソフビ", "ライダーヒーローシリーズ",
+    "箱のみ", "空箱", "外箱", "説明書のみ",
+    "カードのみ", "ガンバライド", "ガンバレジェンズ",
+    "シールのみ", "ポスター", "チラシ", "カタログ"
+]
+# ====================================================
+
+
+def load_json(filepath, default_val):
+    if os.path.exists(filepath):
+        try:
+            with open(filepath, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return default_val
+    return default_val
+
+
+def save_json(filepath, data):
+    with open(filepath, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def send_wechat_notify(title, content):
+    if not PUSHPLUS_TOKEN:
+        print(f"[模拟推送] {title}")
+        return
+    url = "http://www.pushplus.plus/send"
+    data = {
+        "token": PUSHPLUS_TOKEN,
+        "title": title,
+        "content": content,
+        "template": "html"
+    }
+    try:
+        requests.post(url, json=data, timeout=15)
+    except Exception as e:
+        print(f"微信推送失败: {e}")
+
+
+def check_blacklist(title):
+    return not any(bad in title for bad in COMMON_BLACKLIST)
+
+
+def extract_condition_tags(title):
+    tags = []
+    if "未開封" in title:
+        tags.append("未開封")
+    if "新品" in title:
+        tags.append("新品")
+    if "美品" in title:
+        tags.append("美品")
+    if "輸送箱" in title:
+        tags.append("带运输箱")
+    if any(w in title for w in ["ジャンク", "破損", "難あり", "故障"]):
+        tags.append("微瑕/战损")
+    if any(w in title for w in ["パーツ", "部品", "バラ売り", "のみ"]):
+        tags.append("零件/拆卖")
+    return f"【{'/'.join(tags)}】" if tags else ""
+
+
+def scrape_mercari(page, keyword, status="on_sale"):
+    url = f"https://jp.mercari.com/search?keyword={keyword}&status={status}&sort=created_time&order=desc"
+    for attempt in range(2):
+        try:
+            page.goto(url, timeout=30000)
+            page.wait_for_selector('li[data-testid="item-cell"]', timeout=12000)
+            break
+        except Exception:
+            if attempt == 1:
+                return []
+            time.sleep(2)
+
+    items = page.query_selector_all('li[data-testid="item-cell"]')
+    results = []
+
+    for item in items[:20]:
+        try:
+            link_el = item.query_selector('a')
+            href = link_el.get_attribute('href') if link_el else ""
+            item_id = href.split('/')[-1] if href else ""
+            full_url = f"https://jp.mercari.com{href}"
+
+            aria_label = link_el.get_attribute('aria-label') or ""
+            price_el = item.query_selector('span[class*="number"]')
+            price_text = price_el.inner_text().replace(',', '') if price_el else "0"
+            price = int(price_text)
+            title = aria_label.split(' の画像')[0] if ' の画像' in aria_label else aria_label
+
+            if price > 0 and check_blacklist(title):
+                results.append({
+                    "id": item_id,
+                    "title": title,
+                    "price": price,
+                    "url": full_url
+                })
+        except Exception:
+            continue
+
+    return results
+
+
+def get_market_avg(page, keyword, price_cache):
+    now = time.time()
+    cached = price_cache.get(keyword)
+
+    if cached and (now - cached["updated_at"] < CACHE_EXPIRE_HOURS * 3600):
+        return cached["avg_price"], False
+
+    print(f"🔄 校准均价: {keyword}")
+    sold_items = scrape_mercari(page, keyword, status="sold_out")
+    time.sleep(random.uniform(2, 4))
+
+    if len(sold_items) >= 5:
+        prices = sorted([x["price"] for x in sold_items])
+        median_val = statistics.median(prices)
+        clean_prices = [p for p in prices if p >= median_val * 0.45]
+        avg_price = int(statistics.mean(clean_prices)) if len(clean_prices) >= 3 else int(median_val)
+    else:
+        avg_price = 4500
+
+    price_cache[keyword] = {
+        "avg_price": avg_price,
+        "updated_at": now
+    }
+    return avg_price, True
+
+
+def main():
+    seen_list = load_json(HISTORY_FILE, [])
+    seen_items = set(seen_list)
+    price_cache = load_json(CACHE_FILE, {})
+
+    seen_updated = False
+    cache_updated = False
+    found_deals = []
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+            locale="ja-JP"
+        )
+        page = context.new_page()
+
+        # 1. 单品扫描
+        for kw in SINGLE_KEYWORDS:
+            market_avg, did_update = get_market_avg(page, kw, price_cache)
+            if did_update:
+                cache_updated = True
+
+            target_price = int(market_avg * DISCOUNT_THRESHOLD)
+            on_sale_items = scrape_mercari(page, kw, status="on_sale")
+
+            for item in on_sale_items:
+                if item["id"] in seen_items:
+                    continue
+                seen_items.add(item["id"])
+                seen_updated = True
+
+                if 500 <= item["price"] <= target_price:
+                    cny_price = round(item["price"] * JPY_TO_CNY, 1)
+                    est_landed = round(cny_price + SHIPPING_FEE_BUFFER, 1)
+                    cny_avg = round(market_avg * JPY_TO_CNY, 1)
+                    discount = round((item["price"] / market_avg) * 10, 1)
+                    cond_tag = extract_condition_tags(item["title"])
+
+                    card_html = (
+                        f"<div style='border-left:4px solid #ff2442;padding-left:10px;margin-bottom:16px;'>"
+                        f"<b>🔥【单品 {discount}折】{cond_tag} {item['title']}</b><br>"
+                        f"💰 煤炉价：<b style='color:#ff2442;font-size:16px;'>{item['price']} 円</b> (约 ¥{cny_price} | 预估到手约 <b>¥{est_landed}</b>)<br>"
+                        f"📊 均价参考：{market_avg} 円 (约 ¥{cny_avg}) | 词条：{kw}<br>"
+                        f"👉 <a href='{item['url']}'>复制/打开煤炉链接</a>"
+                        f"</div>"
+                    )
+                    found_deals.append(card_html)
+
+            time.sleep(random.uniform(2, 4))
+
+        # 2. 打包扫描
+        for kw in BUNDLE_KEYWORDS:
+            bundle_items = scrape_mercari(page, kw, status="on_sale")
+
+            for item in bundle_items:
+                if item["id"] in seen_items:
+                    continue
+                seen_items.add(item["id"])
+                seen_updated = True
+
+                if BUNDLE_MIN_PRICE <= item["price"] <= BUNDLE_MAX_PRICE:
+                    cny_price = round(item["price"] * JPY_TO_CNY, 1)
+                    cond_tag = extract_condition_tags(item["title"])
+
+                    card_html = (
+                        f"<div style='border-left:4px solid #1890ff;padding-left:10px;margin-bottom:16px;'>"
+                        f"<b>📦【退坑打包】{cond_tag} {item['title']}</b><br>"
+                        f"💰 整批价：<b style='color:#1890ff;font-size:16px;'>{item['price']} 円</b> (约 <b>¥{cny_price}</b> 元，国际运费视箱重另算)<br>"
+                        f"🏷️ 词条：{kw}<br>"
+                        f"👉 <a href='{item['url']}'>点此看主图清点数量</a>"
+                        f"</div>"
+                    )
+                    found_deals.append(card_html)
+
+            time.sleep(random.uniform(2, 4))
+
+        browser.close()
+
+    if found_deals:
+        total_count = len(found_deals)
+        summary_title = f"🚨假面骑士扫货雷达：新发现 {total_count} 个好价/打包货！"
+        summary_body = (
+            f"<p>本轮共扫描全品类 46 组词条（已排除软胶），为你筛选出以下高性价比货源（长按链接复制即可去挖煤姬下单）：</p><hr>"
+            + "".join(found_deals[:15])
+        )
+        if total_count > 15:
+            summary_body += f"<p><i>注：本轮共发现 {total_count} 条，以上展示前 15 条最新货源。</i></p>"
+
+        send_wechat_notify(summary_title, summary_body)
+        print(f"✅ 已合并推送 {total_count} 条好价到微信！")
+    else:
+        print("本轮未发现符合条件的新好价。")
+
+    if seen_updated:
+        save_json(HISTORY_FILE, list(seen_items)[-3500:])
+    if cache_updated:
+        save_json(CACHE_FILE, price_cache)
+
+
+if __name__ == "__main__":
+    main()
