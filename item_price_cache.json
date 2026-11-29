@@ -893,5 +893,70 @@
     "median_price": 16666,
     "sample_count": 35,
     "updated_at": 1795992366.6036866
+  },
+  "装動 仮面ライダーガヴ ベイク ビターガヴ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795995150.8872724
+  },
+  "装動 仮面ライダーマイス EGZ1": {
+    "median_price": 1665,
+    "sample_count": 32,
+    "updated_at": 1795995157.5362685
+  },
+  "メディコムトイ RAH220 仮面ライダー新2号 フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795995163.8017828
+  },
+  "S.H.Figuarts 黄金騎士 牙狼 黄金騎士": {
+    "median_price": 14150,
+    "sample_count": 34,
+    "updated_at": 1795995169.872689
+  },
+  "フィギュアーツ 仮面ライダーナックル クルミアームズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795995175.8499582
+  },
+  "S.I.C. 極魂 仮面ライダー 響鬼紅": {
+    "median_price": 2935,
+    "sample_count": 21,
+    "updated_at": 1795995182.7462354
+  },
+  "一番くじ 仮面ライダー マイス ゼッツ": {
+    "median_price": 3099,
+    "sample_count": 29,
+    "updated_at": 1795995189.797485
+  },
+  "S.H.Figuarts 仮面ライダー響鬼 20th": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795995193.8347275
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ B賞": {
+    "median_price": 3666,
+    "sample_count": 35,
+    "updated_at": 1795995200.9839265
+  },
+  "HOMESTAR Classic ウルトラマン 限定原板": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795995207.9380252
+  },
+  "s.h.figuarts 仮面ライダーナイト ダークレイダー": {
+    "median_price": 24000,
+    "sample_count": 19,
+    "updated_at": 1795995215.025132
+  },
+  "S.H.Figuarts 仮面ライダービルド ジーニアスフォーム": {
+    "median_price": 12550,
+    "sample_count": 32,
+    "updated_at": 1795995221.4467695
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ ラストワン賞": {
+    "median_price": 14500,
+    "sample_count": 35,
+    "updated_at": 1795995228.3762941
   }
 }
