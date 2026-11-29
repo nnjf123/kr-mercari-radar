@@ -39,5 +39,8 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add seen_items.json item_price_cache.json 2>/dev/null || git add seen_items.json
-          git diff --staged --quiet || git commit -m "chore: update seen items and item price cache"
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update seen items and item price cache"
+          fi
+          git pull --rebase --autostash origin main
           git push
