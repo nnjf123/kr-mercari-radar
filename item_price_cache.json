@@ -628,5 +628,50 @@
     "median_price": 8200,
     "sample_count": 35,
     "updated_at": 1795976198.7723992
+  },
+  "コンバージ仮面ライダー ジーニーアスフォーム ブラックホールフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795979915.7591116
+  },
+  "仮面ライダー ワールドコレクタブル 龍玄 ブドウアームズ": {
+    "median_price": 2000,
+    "sample_count": 5,
+    "updated_at": 1795979922.6904066
+  },
+  "S.I.C. モモタロスイマジン 初回特典付 し付属品完備": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795979927.3882968
+  },
+  "一番くじ ジークアクスラストワン マチュ ガンプラ一番くじC賞": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795979935.2018535
+  },
+  "S.H.Figuarts 真骨頂仮面ライダークウガ マイティフォーム": {
+    "median_price": 8980,
+    "sample_count": 31,
+    "updated_at": 1795979942.0535262
+  },
+  "S.H.Figuarts真骨頂仮面ライダークウガ ドラゴンフォーム": {
+    "median_price": 14900,
+    "sample_count": 4,
+    "updated_at": 1795979949.5695024
+  },
+  "S.H.Figuarts 仮面ライダー旧1号 真骨彫製法": {
+    "median_price": 7990,
+    "sample_count": 34,
+    "updated_at": 1795979953.6945395
+  },
+  "真骨頂 仮面ライダークウガ ライジングペガサス": {
+    "median_price": 18000,
+    "sample_count": 5,
+    "updated_at": 1795979959.7649758
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダークウガ ライジングマイティ": {
+    "median_price": 14892,
+    "sample_count": 33,
+    "updated_at": 1795979968.9031596
   }
 }
