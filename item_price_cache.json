@@ -673,5 +673,20 @@
     "median_price": 14892,
     "sample_count": 33,
     "updated_at": 1795979968.9031596
+  },
+  "HGシリーズ 仮面ライダーclassic 弐 全４種類": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795983277.7355728
+  },
+  "仮面ライダー 食玩 掌動xx SHODO": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795983284.2074573
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーギルス": {
+    "median_price": 14450,
+    "sample_count": 18,
+    "updated_at": 1795983291.248972
   }
 }
