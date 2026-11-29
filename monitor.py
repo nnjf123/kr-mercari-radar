@@ -14,76 +14,135 @@ PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN", "")
 JPY_TO_CNY = 0.048  # 日元转人民币汇率参考
 SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元）
 
-DISCOUNT_THRESHOLD = 0.75  # 低于【该单品自身成交中位数】的折扣线（0.65 = 6.5折）
-SINGLE_MIN_PRICE = 1000  # 单品最低日元价（过滤零碎配件）
-SINGLE_MAX_PRICE = 105000  # 单品最高日元价
+DISCOUNT_THRESHOLD = 0.65  # 低于【该单品自身成交中位数】的折扣线（0.65 = 6.5折）
+SINGLE_MIN_PRICE = 1500  # 单品最低日元价（过滤零碎配件）
+SINGLE_MAX_PRICE = 18000  # 单品最高日元价
 
 BUNDLE_MIN_PRICE = 2500  # 打包货最低日元价
-BUNDLE_MAX_PRICE = 108000  # 打包货最高拿货预算
+BUNDLE_MAX_PRICE = 22000  # 打包货最高拿货预算
 
 ITEM_CACHE_HOURS = 24  # 单个品成交价缓存有效期（小时）
-MAX_ITEM_PRICE_LOOKUPS = 28  # 单轮最多新查几个具体单品的已售行情（防风控）
-MAX_RUNTIME_SECONDS = 21 * 60  # 单轮安全运行时长上限（21分钟，防25分钟硬超时）
+MAX_ITEM_PRICE_LOOKUPS = 45  # 单轮最多新查几个具体单品的已售行情
+MAX_RUNTIME_SECONDS = 21 * 60  # 单轮安全运行时长上限（21分钟）
 WECHAT_BATCH_SIZE = 15  # 每条微信消息最多展示商品数（超出自动拆多条）
 
 HISTORY_FILE = "seen_items.json"
 ITEM_CACHE_FILE = "item_price_cache.json"
 
-# 入口扫描词条（仅用于发现“在售商品”，已去除CSM及软胶）
+# 单品入口扫描词条（成品人偶/拼装/合金/雕像/载具/头雕/盒蛋/食玩，排除CSM与DX腰带道具）
 SINGLE_KEYWORDS = [
+    # 核心可动与魂限人偶线
     "真骨彫 仮面ライダー",
     "S.H.Figuarts 仮面ライダー",
+    "S.H.Figuarts 仮面ライダー 怪人",
+    "フィギュアーツ 仮面ライダー",
+    "魂ウェブ商店 仮面ライダー",
     "SIC 仮面ライダー",
+    "S.I.C. 仮面ライダー",
+    # 1/6 布衣可动 & 大比例/大师高端雕像
+    "RAH 仮面ライダー",
+    "リアルアクションヒーローズ 仮面ライダー",
+    "RMW 仮面ライダー",
+    "メガハウス 仮面ライダー",
+    "アートワークスモンスターズ 仮面ライダー",
+    # 拼装模型线
+    "Figure-rise Standard 仮面ライダー",
+    "プラモデル 仮面ライダー",
+    # 经典平成/昭和合金与老物系列
     "装着変身 仮面ライダー",
+    "装着変身EX 仮面ライダー",
     "R&M 仮面ライダー",
+    "超合金 仮面ライダー",
+    "超合金魂 仮面ライダー",
+    "ポピー 仮面ライダー",
+    # 摩托车 & 波比尼卡载具
     "S.H.Figuarts バイク 仮面ライダー",
+    "マシン 仮面ライダー フィギュア",
     "ポピニカ 仮面ライダー",
+    # 头雕 & 景品/WCF/MASTERLISE
     "仮面ライダー マスクコレクション",
     "仮面ライダー ヘッド フィギュア",
     "英雄勇像 仮面ライダー",
+    "MASTERLISE 仮面ライダー",
+    "造型師×写真家 仮面ライダー",
+    "ワールドコレクタブルフィギュア 仮面ライダー",
+    "WCF 仮面ライダー",
+    # 高精盒蛋 & 掌动/装动食玩
     "CONVERGE KAMEN RIDER",
     "コンバージ 仮面ライダー",
-    "仮面ライダー DX 変身ベルト",
-    "仮面ライダー DX 武器",
-    "仮面ライダー メモリアル",
-    "カプセム 仮面ライダー",
-    "ゼッツドライバー DX",
-    "ゴチゾウ 仮面ライダー",
-    "レイズバックル DX",
-    "ライドケミートレカ",
-    "ガイアメモリ DX",
-    "オーメダル DX",
-    "ライドウォッチ DX",
-    "プログライズキー DX",
-    "ロックシード DX",
-    "フルボトル DX",
-    "ワンダーライドブック DX",
-    "バイスタンプ DX",
+    "HDM創絶 仮面ライダー",
+    "アルティメットソリッド 仮面ライダー",
+    "モーションリバイブ 仮面ライダー",
+    "DG 仮面ライダー",
     "一番くじ 仮面ライダー フィギュア",
     "掌動 仮面ライダー",
+    "SHODO 仮面ライダー",
+    "SHODO-X 仮面ライダー",
+    "SHODO-O 仮面ライダー",
     "装動 仮面ライダー",
+    "SO-DO 仮面ライダー",
+    "装動 CHRONICLE 仮面ライダー",
+    "SO-DO CHRONICLE 仮面ライダー",
 ]
 
-# 打包/套装监控词条（已排除软胶）
+# 打包/套装监控词条（全面扩充退坑/成套/整批出货词条，排除腰带道具打包）
 BUNDLE_KEYWORDS = [
-    "仮面ライダー まとめ売り",
-    "仮面ライダー ベルト まとめ売り",
-    "仮面ライダー おもちゃ まとめ売り",
+    # 真骨彫 & SHF / フィギュアーツ 打包/成套
     "真骨彫 セット",
+    "真骨彫 まとめ売り",
     "S.H.Figuarts 仮面ライダー セット",
-    "仮面ライダー 変身ベルト セット",
-    "仮面ライダー アイテム まとめ売り",
+    "S.H.Figuarts 仮面ライダー まとめ売り",
+    "フィギュアーツ 仮面ライダー まとめ売り",
+    "フィギュアーツ 仮面ライダー セット",
+    # SIC / 装着変身 / 超合金 / 拼装 打包/成套
+    "S.I.C. 仮面ライダー セット",
+    "SIC まとめ売り",
+    "装着変身 セット",
+    "装着変身 まとめ売り",
+    "超合金 仮面ライダー セット",
+    "Figure-rise Standard 仮面ライダー セット",
+    # 载具 / 头雕 / 景品 / WCF / 一番赏 打包/成套
+    "仮面ライダー バイク フィギュア まとめ売り",
+    "仮面ライダー フィギュア まとめ売り",
+    "仮面ライダー フィギュア セット",
     "仮面ライダー マスクコレクション まとめ売り",
+    "仮面ライダー マスクコレクション セット",
+    "WCF 仮面ライダー セット",
+    "WCF 仮面ライダー まとめ売り",
+    "一番くじ 仮面ライダー フィギュア セット",
+    "一番くじ 仮面ライダー まとめ売り",
+    # 盒蛋 / 创绝 / 掌动 / 装动 打包/成套
     "コンバージ 仮面ライダー セット",
-    "カプセム まとめ売り",
-    "ゴチゾウ まとめ売り",
+    "コンバージ 仮面ライダー まとめ売り",
+    "アルティメットソリッド まとめ売り",
+    "HDM創絶 まとめ売り",
+    "掌動 まとめ売り",
+    "装動 まとめ売り",
 ]
 
-# 黑名单：去除CSM、软胶、空盒/说明书/卡片、零件/替换件
+# 黑名单：去除CSM、DX腰带/变身道具、软胶、空盒/说明书/卡片、零件/替换件
 COMMON_BLACKLIST = [
+    # 去除 CSM 与 DX 声光腰带/道具
     "CSM",
     "csm",
     "コンプリートセレクション",
+    "DX",
+    "dx",
+    "変身ベルト",
+    "ドライバー",
+    "レイズバックル",
+    "ガイアメモリ",
+    "オーメダル",
+    "ライドウォッチ",
+    "プログライズキー",
+    "ロックシード",
+    "フルボトル",
+    "ワンダーライドブック",
+    "バイスタンプ",
+    "ゴチゾウ",
+    "カプセム",
+    "ライドケミートレカ",
+    # 软胶与纸片/空盒
     "ソフビ",
     "ライダーヒーローシリーズ",
     "箱のみ",
@@ -98,6 +157,7 @@ COMMON_BLACKLIST = [
     "ポスター",
     "チラシ",
     "カタログ",
+    # 零件 / 替换件 / 配件 / 拆卖（单品强拦，打包货仅拦空盒/说明书/纯零件）
     "パーツ",
     "部品",
     "ジャンクパーツ",
@@ -118,7 +178,7 @@ COMMON_BLACKLIST = [
     "のみ",
 ]
 
-# 标题清洗词（用于提炼“具体单品”搜索词，去掉状态/平台/卖家废话）
+# 标题清洗词（只去掉明显状态/平台/卖家废话，保留“仮面ライダー”防止单品查价跑偏）
 TITLE_NOISE_WORDS = [
     "新品",
     "未開封",
@@ -142,8 +202,6 @@ TITLE_NOISE_WORDS = [
     "BANDAI",
     "魂ウェブ商店",
     "プレバン",
-    "フィギュア",
-    "仮面ライダー",
 ]
 # ============================================================
 
@@ -193,7 +251,7 @@ def check_blacklist(title, is_bundle=False):
         "スタンド",
         "支柱",
         "ジョイント",
-        "ベルト帯",
+        "交換用",
     ):
       continue
     if bad in title:
@@ -222,9 +280,9 @@ def build_specific_item_query(title):
   q = re.sub(r"[【\[（\(][^】\]）\)]*[】\]）\)]", " ", q)
   for noise in TITLE_NOISE_WORDS:
     q = q.replace(noise, " ")
-  q = re.sub(r"[^\w\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\s\-]", " ", q)
+  q = re.sub(r"[^\w\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\s\-\.]", " ", q)
   tokens = [t.strip() for t in q.split() if len(t.strip()) >= 1]
-  return " ".join(tokens[:5]).strip()
+  return " ".join(tokens[:4]).strip()
 
 
 def parse_price_and_title(item, link_el, item_id):
@@ -390,7 +448,7 @@ def get_specific_item_median(page, item_query, item_cache, lookup_counter):
   sold_items = scrape_mercari(
       page, item_query, status="sold_out", is_bundle=False
   )
-  time.sleep(random.uniform(1.2, 2.5))
+  time.sleep(random.uniform(1.2, 2.2))
 
   valid_prices = [
       x["price"]
@@ -447,7 +505,7 @@ def main():
     )
     page = context.new_page()
 
-    # 1. 扫单品在售列表
+    # 1. 扫单品在售列表（严格过滤已看商品，绝不重复推送）
     for kw in SINGLE_KEYWORDS:
       if is_time_budget_exceeded(start_ts):
         print("⏱️ 达到安全时间预算，提前进入收尾保存阶段。")
@@ -459,22 +517,21 @@ def main():
       total_fetched += len(on_sale_items)
 
       for item in on_sale_items:
-        if item["id"] not in seen_items:
-          seen_items.add(item["id"])
-          seen_updated = True
+        if item["id"] in seen_items or item["id"] in seen_batch_ids:
+          continue
 
-        if item["id"] not in seen_batch_ids and (
-            SINGLE_MIN_PRICE <= item["price"] <= SINGLE_MAX_PRICE
-        ):
-          seen_batch_ids.add(item["id"])
+        seen_items.add(item["id"])
+        seen_batch_ids.add(item["id"])
+        seen_updated = True
+
+        if SINGLE_MIN_PRICE <= item["price"] <= SINGLE_MAX_PRICE:
           item_query = build_specific_item_query(item["title"])
           if len(item_query) >= 3:
             item["item_query"] = item_query
             all_single_candidates.append(item)
 
-      time.sleep(random.uniform(1.2, 2.5))
+      time.sleep(random.uniform(1.0, 2.0))
 
-    # 优先处理“缓存里还没有该单品记录”的候选商品，并按价格从低到高排，优先查低价款
     now_ts = time.time()
     uncached_candidates = [
         x
@@ -493,7 +550,7 @@ def main():
     uncached_candidates.sort(key=lambda x: x["price"])
     ordered_candidates = uncached_candidates + cached_candidates
 
-    # 2. 对每件单品单独查其自身成交中位数并比价
+    # 2. 对新上架单品单独查其自身成交中位数并比价
     for item in ordered_candidates:
       if is_time_budget_exceeded(start_ts):
         print("⏱️ 达到安全时间预算，停止新增查价并保存进度。")
@@ -529,7 +586,7 @@ def main():
         )
         found_deals.append(card_html)
 
-    # 3. 退坑打包/大货扫货
+    # 3. 全品类打包/成套退坑扫货（同样严格跳过 seen_items 里的已推商品）
     for kw in BUNDLE_KEYWORDS:
       if is_time_budget_exceeded(start_ts):
         break
@@ -540,9 +597,12 @@ def main():
       total_fetched += len(bundle_items)
 
       for item in bundle_items:
-        if item["id"] not in seen_items:
-          seen_items.add(item["id"])
-          seen_updated = True
+        if item["id"] in seen_items or item["id"] in seen_batch_ids:
+          continue
+
+        seen_items.add(item["id"])
+        seen_batch_ids.add(item["id"])
+        seen_updated = True
 
         if BUNDLE_MIN_PRICE <= item["price"] <= BUNDLE_MAX_PRICE:
           cny_price = round(item["price"] * JPY_TO_CNY, 1)
@@ -551,7 +611,7 @@ def main():
           card_html = (
               "<div"
               " style='border-left:4px solid #1890ff;padding-left:10px;margin-bottom:16px;'>"
-              f"<b>📦【退坑打包】{cond_tag} {item['title']}</b><br>"
+              f"<b>📦【成套/打包】{cond_tag} {item['title']}</b><br>"
               "💰 整批价：<b style='color:#1890ff;font-size:16px;'>"
               f"{item['price']} 円</b> (约 <b>¥{cny_price}</b>"
               f" 元，国际运费视箱重另算)<br>🏷️ 词条：{kw}<br>👉 <a"
@@ -559,13 +619,13 @@ def main():
           )
           found_deals.append(card_html)
 
-      time.sleep(random.uniform(1.2, 2.5))
+      time.sleep(random.uniform(1.0, 2.0))
 
     browser.close()
 
   print(
       f"📊 本轮扫描统计：共解析在售商品 {total_fetched} 条，新查单品行情"
-      f" {lookup_counter[0]} 款，命中推荐 {len(found_deals)} 条。"
+      f" {lookup_counter[0]} 款，命中全新好价 {len(found_deals)} 条。"
   )
 
   if found_deals:
@@ -580,20 +640,20 @@ def main():
           f" ({batch_num}/{total_batches})" if total_batches > 1 else ""
       )
       summary_title = (
-          f"🚨假面骑士扫货雷达{page_tag}：新发现 {total_count} 个单品好价/打包货！"
+          f"🚨假面骑士扫货雷达{page_tag}：新上架 {total_count} 个单品好价/打包！"
       )
       summary_body = (
-          "<p>本轮按<b>单个品自身成交中位数 6.5 折</b>严格比价（已排除CSM与软胶），长按链接复制即可去挖煤姬下单：</p><hr>"
+          "<p>本轮仅推送<b>全新上架</b>且低于<b>单个品自身成交中位数 6.5 折</b>的成品/拼装/合金/雕像/盒蛋及成套打包（已屏蔽CSM与DX腰带道具）：</p><hr>"
           + "".join(batch)
       )
       send_wechat_notify(summary_title, summary_body)
       time.sleep(1)
     print(f"✅ 已分 {total_batches} 条消息推送共 {total_count} 条好价到微信！")
   else:
-    print("本轮未发现低于该单品自身成交中位数的新好价。")
+    print("本轮未发现符合条件的新上架好价。")
 
   if seen_updated:
-    save_json(HISTORY_FILE, list(seen_items)[-3500:])
+    save_json(HISTORY_FILE, list(seen_items)[-5000:])
   if item_cache_updated:
     save_json(ITEM_CACHE_FILE, item_cache)
 
