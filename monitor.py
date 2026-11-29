@@ -13,7 +13,7 @@ import requests
 PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN", "")
 JPY_TO_CNY = 0.048  # 日元转人民币汇率参考
 SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元，供算毛利参考）
-DISCOUNT_THRESHOLD = 1.5  # 单品低于市场均价的折扣线（0.72 = 7.2折）
+DISCOUNT_THRESHOLD = 0.72  # 单品低于市场均价的折扣线（0.72 = 7.2折）
 CACHE_EXPIRE_HOURS = 8  # 市场均价缓存有效期（小时）
 
 HISTORY_FILE = "seen_items.json"
@@ -21,31 +21,25 @@ CACHE_FILE = "price_cache.json"
 
 # 单品/系列监控词条（已排除软胶）
 SINGLE_KEYWORDS = [
-    # 高端成人线 & 可动人偶
     "仮面ライダー CSM",
     "真骨彫 仮面ライダー",
     "S.H.Figuarts 仮面ライダー",
     "SIC 仮面ライダー",
     "RAH 仮面ライダー",
-    # 经典平成/昭和老物系列
     "装着変身 仮面ライダー",
     "R&M 仮面ライダー",
-    # 摩托车 & 波比尼卡载具
     "S.H.Figuarts バイク 仮面ライダー",
     "ポピニカ 仮面ライダー",
-    # 头雕 & 景品大比例 & CONVERGE 盒蛋
     "仮面ライダー マスクコレクション",
     "仮面ライダー ヘッド フィギュア",
     "RMW 仮面ライダー",
     "英雄勇像 仮面ライダー",
     "CONVERGE KAMEN RIDER",
     "コンバージ 仮面ライダー",
-    # 声光变身器 & 武器 & 纪念版
     "仮面ライダー DX 変身ベルト",
     "仮面ライダー DX 武器",
     "仮面ライダー メモリアル",
     "仮面ライダー コンプリートセレクション",
-    # 新番/热门联动道具
     "カプセム 仮面ライダー",
     "ゼッツドライバー DX",
     "ゴチゾウ 仮面ライダー",
@@ -59,7 +53,6 @@ SINGLE_KEYWORDS = [
     "フルボトル DX",
     "ワンダーライドブック DX",
     "バイスタンプ DX",
-    # 一番赏 & 掌动/装动食玩
     "一番くじ 仮面ライダー フィギュア",
     "掌動 仮面ライダー",
     "装動 仮面ライダー",
@@ -205,59 +198,66 @@ def scrape_mercari(page, keyword, status="on_sale"):
       f"&status={status_param}&sort=created_time&order=desc"
   )
 
+  api_items = []
+
+  def handle_response(response):
+    try:
+      if (
+          "api.mercari.jp" in response.url
+          and "search" in response.url
+          and response.status == 200
+      ):
+        data = response.json()
+        items_list = data.get("items", [])
+        if items_list:
+          api_items.extend(items_list)
+    except Exception:
+      pass
+
+  page.on("response", handle_response)
+
   for attempt in range(2):
     try:
-      page.goto(url, wait_until="domcontentloaded", timeout=35000)
-      page.wait_for_timeout(2000)
-      page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.4)")
+      page.goto(url, wait_until="networkidle", timeout=35000)
       page.wait_for_timeout(1500)
-      break
+      if api_items:
+        break
     except Exception as e:
       if attempt == 1:
-        print(f"⚠️ 访问失败 [{keyword}]: {e}")
-        return []
+        print(f"⚠️ 访问异常 [{keyword}]: {e}")
       time.sleep(2)
 
-  items = page.query_selector_all(
-      'li[data-testid="item-cell"], div[data-testid="item-cell"], '
-      '[data-testid="search-result"] li, [data-testid="search-result"] > div'
-  )
+  page.remove_listener("response", handle_response)
 
   results = []
   seen_in_page = set()
 
-  for item in items[:30]:
+  # 1. 优先直接解析煤炉官方 API 返回的商品 JSON
+  for raw in api_items[:30]:
     try:
-      link_el = item.query_selector(
-          'a[href*="/item/"], a[href*="/shops/product/"]'
-      )
-      if not link_el:
-        continue
-      href = (link_el.get_attribute("href") or "").strip()
-      if not href:
-        continue
-
-      clean_path = href.split("?")[0].rstrip("/")
-      item_id = clean_path.split("/")[-1]
-      if not item_id or item_id in seen_in_page:
+      item_id = str(raw.get("id", "")).strip()
+      title = str(raw.get("name", "")).strip()
+      price = int(raw.get("price", 0))
+      if not item_id or item_id in seen_in_page or price <= 0:
         continue
       seen_in_page.add(item_id)
 
-      full_url = (
-          f"https://jp.mercari.com{href}" if href.startswith("/") else href
-      )
-      price, title = parse_price_and_title(item, link_el, item_id)
-
-      if price > 0 and check_blacklist(title):
+      if check_blacklist(title):
+        item_url = (
+            f"https://jp.mercari.com/shops/product/{item_id}"
+            if raw.get("itemType") == "ITEM_TYPE_BEYOND"
+            else f"https://jp.mercari.com/item/{item_id}"
+        )
         results.append({
             "id": item_id,
             "title": title,
             "price": price,
-            "url": full_url,
+            "url": item_url,
         })
     except Exception:
       continue
 
+  # 2. 若接口未拦截到，再兜底解析页面 DOM
   if not results:
     links = page.query_selector_all(
         'a[href*="/item/"], a[href*="/shops/product/"]'
@@ -333,14 +333,21 @@ def main():
   total_fetched = 0
 
   with sync_playwright() as p:
-    browser = p.chromium.launch(headless=True)
+    browser = p.chromium.launch(
+        headless=True,
+        args=["--disable-blink-features=AutomationControlled"],
+    )
     context = browser.new_context(
         user_agent=(
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-            " (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+            " (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
         ),
         locale="ja-JP",
         timezone_id="Asia/Tokyo",
+        viewport={"width": 1280, "height": 800},
+    )
+    context.add_init_script(
+        "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
     )
     page = context.new_page()
 
