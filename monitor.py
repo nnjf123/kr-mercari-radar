@@ -13,7 +13,7 @@ import requests
 PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN", "")
 JPY_TO_CNY = 0.048  # 日元转人民币汇率参考
 SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元，供算毛利参考）
-DISCOUNT_THRESHOLD = 0.72  # 单品低于市场均价的折扣线（0.72 = 7.2折）
+DISCOUNT_THRESHOLD = 1.5  # 单品低于市场均价的折扣线（0.72 = 7.2折）
 CACHE_EXPIRE_HOURS = 8  # 市场均价缓存有效期（小时）
 
 HISTORY_FILE = "seen_items.json"
