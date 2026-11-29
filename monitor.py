@@ -1,4 +1,4 @@
-import os
+*import os
 import re
 import json
 import time
@@ -175,35 +175,46 @@ def parse_price_and_title(item, link_el, item_id):
 
 def scrape_mercari(page, keyword, status="on_sale"):
     encoded_kw = urllib.parse.quote(keyword)
-    url = f"https://jp.mercari.com/search?keyword={encoded_kw}&status={status}&sort=created_time&order=desc"
+    # 煤炉新版搜索页筛选状态参数：on_sale 对应販売中，sold_out 对应売り切れ
+    status_param = "on_sale" if status == "on_sale" else "sold_out"
+    url = f"https://jp.mercari.com/search?keyword={encoded_kw}&status={status_param}&sort=created_time&order=desc"
 
     for attempt in range(2):
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_selector('li[data-testid="item-cell"], a[href*="/item/m"]', timeout=15000)
-            page.wait_for_timeout(1200)
+            page.goto(url, wait_until="domcontentloaded", timeout=35000)
+            # 滚动一下触发懒加载
+            page.wait_for_timeout(2000)
+            page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.4)")
+            page.wait_for_timeout(1500)
             break
-        except Exception:
+        except Exception as e:
             if attempt == 1:
+                print(f"⚠️ 访问失败 [{keyword}]: {e}")
                 return []
             time.sleep(2)
 
-    items = page.query_selector_all('li[data-testid="item-cell"]')
-    if not items:
-        items = page.query_selector_all('div[data-testid="item-cell"]')
+    # 兼容多种卡片容器写法
+    items = page.query_selector_all('li[data-testid="item-cell"], div[data-testid="item-cell"], [data-testid="search-result"] li, [data-testid="search-result"] > div')
 
     results = []
-    for item in items[:25]:
+    seen_in_page = set()
+
+    for item in items[:30]:
         try:
-            link_el = item.query_selector('a[href*="/item/"], a[href*="/shops/product/"], a')
-            href = link_el.get_attribute('href') if link_el else ""
+            link_el = item.query_selector('a[href*="/item/"], a[href*="/shops/product/"]')
+            if not link_el:
+                continue
+            href = (link_el.get_attribute('href') or "").strip()
             if not href:
                 continue
 
             clean_path = href.split('?')[0].rstrip('/')
             item_id = clean_path.split('/')[-1]
-            full_url = f"https://jp.mercari.com{href}" if href.startswith("/") else href
+            if not item_id or item_id in seen_in_page:
+                continue
+            seen_in_page.add(item_id)
 
+            full_url = f"https://jp.mercari.com{href}" if href.startswith("/") else href
             price, title = parse_price_and_title(item, link_el, item_id)
 
             if price > 0 and check_blacklist(title):
@@ -216,7 +227,34 @@ def scrape_mercari(page, keyword, status="on_sale"):
         except Exception:
             continue
 
+    # 兜底：如果容器选择器没抓到，直接扫描页面上所有商品链接
+    if not results:
+        links = page.query_selector_all('a[href*="/item/"], a[href*="/shops/product/"]')
+        for link_el in links[:30]:
+            try:
+                href = (link_el.get_attribute('href') or "").strip()
+                clean_path = href.split('?')[0].rstrip('/')
+                item_id = clean_path.split('/')[-1]
+                if not item_id or item_id in seen_in_page:
+                    continue
+                seen_in_page.add(item_id)
+
+                full_url = f"https://jp.mercari.com{href}" if href.startswith("/") else href
+                parent = link_el.evaluate_handle("el => el.closest('li') || el.closest('div') || el.parentElement").as_element()
+                price, title = parse_price_and_title(parent or link_el, link_el, item_id)
+
+                if price > 0 and check_blacklist(title):
+                    results.append({
+                        "id": item_id,
+                        "title": title,
+                        "price": price,
+                        "url": full_url
+                    })
+            except Exception:
+                continue
+
     return results
+
 
 
 def get_market_avg(page, keyword, price_cache):
