@@ -688,5 +688,40 @@
     "median_price": 14450,
     "sample_count": 18,
     "updated_at": 1795983291.248972
+  },
+  "掌動 shodo X 仮面ライダーアギト": {
+    "median_price": 3800,
+    "sample_count": 35,
+    "updated_at": 1795986286.7725935
+  },
+  "スーパーロボット 超合金 天元突破 グレンラガン": {
+    "median_price": 6358,
+    "sample_count": 35,
+    "updated_at": 1795986293.6057115
+  },
+  "仮面ライダー旧1号 ビッグマスク 一番くじ": {
+    "median_price": 3499,
+    "sample_count": 18,
+    "updated_at": 1795986299.837718
+  },
+  "一番くじ 仮面ライダーマイス A賞 MASTERLISE": {
+    "median_price": 5999,
+    "sample_count": 35,
+    "updated_at": 1795986305.8883893
+  },
+  "スーパーロボット 超合金 グレンラガン": {
+    "median_price": 8850,
+    "sample_count": 34,
+    "updated_at": 1795986316.3371038
+  },
+  "抽選販売ウルトラマンベリアル Clear Color Ver": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1795986322.7092083
+  },
+  "装着変身EX ミラーモンスターズ03 フィギュア": {
+    "median_price": 7840,
+    "sample_count": 3,
+    "updated_at": 1795986329.5042815
   }
 }
