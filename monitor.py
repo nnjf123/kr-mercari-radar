@@ -9,46 +9,43 @@ import urllib.parse
 from playwright.sync_api import sync_playwright
 import requests
 
-# ================= 主播选品与参数配置 =================
+# ================= 主播选品与单品比价参数配置 =================
 PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN", "")
 JPY_TO_CNY = 0.048  # 日元转人民币汇率参考
-SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元，供算成本参考）
-DISCOUNT_THRESHOLD = 0.72  # 单品低于煤炉市场均价的折扣线（0.72 = 7.2折）
+SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元）
 
-SINGLE_MIN_PRICE = 1800  # 单品最低日元价（过滤低价零碎零件/配件）
-SINGLE_MAX_PRICE = 120000  # 单品最高日元价
+DISCOUNT_THRESHOLD = 0.75  # 低于【该单品自身成交中位数】的折扣线（0.65 = 6.5折）
+SINGLE_MIN_PRICE = 1000  # 单品最低日元价（过滤零碎配件）
+SINGLE_MAX_PRICE = 105000  # 单品最高日元价
 
-CACHE_EXPIRE_HOURS = 8  # 煤炉均价缓存有效期（小时）
+BUNDLE_MIN_PRICE = 2500  # 打包货最低日元价
+BUNDLE_MAX_PRICE = 108000  # 打包货最高拿货预算
+
+ITEM_CACHE_HOURS = 24  # 单个品成交价缓存有效期（小时）
+MAX_ITEM_PRICE_LOOKUPS = 28  # 单轮最多新查几个具体单品的已售行情（防风控）
+MAX_RUNTIME_SECONDS = 21 * 60  # 单轮安全运行时长上限（21分钟，防25分钟硬超时）
 WECHAT_BATCH_SIZE = 15  # 每条微信消息最多展示商品数（超出自动拆多条）
 
 HISTORY_FILE = "seen_items.json"
-CACHE_FILE = "price_cache.json"
+ITEM_CACHE_FILE = "item_price_cache.json"
 
-# 单品/系列监控词条（已去除CSM、已排除软胶）
+# 入口扫描词条（仅用于发现“在售商品”，已去除CSM及软胶）
 SINGLE_KEYWORDS = [
-    # 可动人偶线
     "真骨彫 仮面ライダー",
     "S.H.Figuarts 仮面ライダー",
     "SIC 仮面ライダー",
-    "RAH 仮面ライダー",
-    # 经典平成/昭和老物系列
     "装着変身 仮面ライダー",
     "R&M 仮面ライダー",
-    # 摩托车 & 波比尼卡载具
     "S.H.Figuarts バイク 仮面ライダー",
     "ポピニカ 仮面ライダー",
-    # 头雕 & 景品大比例 & CONVERGE 盒蛋
     "仮面ライダー マスクコレクション",
     "仮面ライダー ヘッド フィギュア",
-    "RMW 仮面ライダー",
     "英雄勇像 仮面ライダー",
     "CONVERGE KAMEN RIDER",
     "コンバージ 仮面ライダー",
-    # 声光变身器 & 武器 & 纪念版
     "仮面ライダー DX 変身ベルト",
     "仮面ライダー DX 武器",
     "仮面ライダー メモリアル",
-    # 新番/热门联动道具
     "カプセム 仮面ライダー",
     "ゼッツドライバー DX",
     "ゴチゾウ 仮面ライダー",
@@ -62,7 +59,6 @@ SINGLE_KEYWORDS = [
     "フルボトル DX",
     "ワンダーライドブック DX",
     "バイスタンプ DX",
-    # 一番赏 & 掌动/装动食玩
     "一番くじ 仮面ライダー フィギュア",
     "掌動 仮面ライダー",
     "装動 仮面ライダー",
@@ -82,15 +78,12 @@ BUNDLE_KEYWORDS = [
     "カプセム まとめ売り",
     "ゴチゾウ まとめ売り",
 ]
-BUNDLE_MIN_PRICE = 3000  # 打包货最低价（日元）
-BUNDLE_MAX_PRICE = 60000  # 打包货最高拿货预算（日元）
 
-# 强力过滤：软胶、纯空盒/说明书/卡片海报 + 各类零件/替换件/配件/拆件 + CSM相关
+# 黑名单：去除CSM、软胶、空盒/说明书/卡片、零件/替换件
 COMMON_BLACKLIST = [
     "CSM",
     "csm",
     "コンプリートセレクション",
-    # 软胶与纸片/空盒
     "ソフビ",
     "ライダーヒーローシリーズ",
     "箱のみ",
@@ -105,7 +98,6 @@ COMMON_BLACKLIST = [
     "ポスター",
     "チラシ",
     "カタログ",
-    # 零件 / 替换件 / 配件 / 拆卖
     "パーツ",
     "部品",
     "ジャンクパーツ",
@@ -125,7 +117,35 @@ COMMON_BLACKLIST = [
     "ベルト留め",
     "のみ",
 ]
-# ====================================================
+
+# 标题清洗词（用于提炼“具体单品”搜索词，去掉状态/平台/卖家废话）
+TITLE_NOISE_WORDS = [
+    "新品",
+    "未開封",
+    "未使用",
+    "美品",
+    "中古",
+    "箱あり",
+    "箱無",
+    "箱なし",
+    "輸送箱",
+    "送料無料",
+    "送料込み",
+    "即購入可",
+    "即購入OK",
+    "値下げ不可",
+    "希少",
+    "レア",
+    "当時物",
+    "正規品",
+    "バンダイ",
+    "BANDAI",
+    "魂ウェブ商店",
+    "プレバン",
+    "フィギュア",
+    "仮面ライダー",
+]
+# ============================================================
 
 
 def load_json(filepath, default_val):
@@ -194,6 +214,17 @@ def extract_condition_tags(title):
   if any(w in title for w in ["ジャンク", "破損", "難あり", "故障"]):
     tags.append("微瑕/战损")
   return f"【{'/'.join(tags)}】" if tags else ""
+
+
+def build_specific_item_query(title):
+  """从具体商品标题提炼用于查该单品自身成交价的关键词"""
+  q = title
+  q = re.sub(r"[【\[（\(][^】\]）\)]*[】\]）\)]", " ", q)
+  for noise in TITLE_NOISE_WORDS:
+    q = q.replace(noise, " ")
+  q = re.sub(r"[^\w\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\s\-]", " ", q)
+  tokens = [t.strip() for t in q.split() if len(t.strip()) >= 1]
+  return " ".join(tokens[:5]).strip()
 
 
 def parse_price_and_title(item, link_el, item_id):
@@ -280,7 +311,7 @@ def scrape_mercari(page, keyword, status="on_sale", is_bundle=False):
   results = []
   seen_in_page = set()
 
-  for raw in api_items[:40]:
+  for raw in api_items[:35]:
     try:
       item_id = str(raw.get("id", "")).strip()
       title = str(raw.get("name", "")).strip()
@@ -308,7 +339,7 @@ def scrape_mercari(page, keyword, status="on_sale", is_bundle=False):
     links = page.query_selector_all(
         'a[href*="/item/"], a[href*="/shops/product/"]'
     )
-    for link_el in links[:40]:
+    for link_el in links[:35]:
       try:
         href = (link_el.get_attribute("href") or "").strip()
         clean_path = href.split("?")[0].rstrip("/")
@@ -341,43 +372,61 @@ def scrape_mercari(page, keyword, status="on_sale", is_bundle=False):
   return results
 
 
-def get_market_avg(page, keyword, price_cache):
+def get_specific_item_median(page, item_query, item_cache, lookup_counter):
+  """按【单个品】自身的已售成交记录计算中位数价格"""
   now = time.time()
-  cached = price_cache.get(keyword)
+  cached = item_cache.get(item_query)
+  if cached and (now - cached["updated_at"] < ITEM_CACHE_HOURS * 3600):
+    return cached.get("median_price"), False
 
-  if cached and (now - cached["updated_at"] < CACHE_EXPIRE_HOURS * 3600):
-    return cached["avg_price"], False
+  if lookup_counter[0] >= MAX_ITEM_PRICE_LOOKUPS:
+    return None, False
 
-  print(f"🔄 校准煤炉均价: {keyword}")
-  sold_items = scrape_mercari(page, keyword, status="sold_out", is_bundle=False)
-  time.sleep(random.uniform(1.5, 3))
+  lookup_counter[0] += 1
+  print(
+      f"🔎 查单品成交中位数 [{lookup_counter[0]}/{MAX_ITEM_PRICE_LOOKUPS}]:"
+      f" {item_query}"
+  )
+  sold_items = scrape_mercari(
+      page, item_query, status="sold_out", is_bundle=False
+  )
+  time.sleep(random.uniform(1.2, 2.5))
 
-  valid_prices = [x["price"] for x in sold_items if x["price"] >= SINGLE_MIN_PRICE]
-  if len(valid_prices) >= 5:
-    prices = sorted(valid_prices)
-    median_val = statistics.median(prices)
-    clean_prices = [p for p in prices if p >= median_val * 0.5]
-    avg_price = (
-        int(statistics.mean(clean_prices))
-        if len(clean_prices) >= 3
-        else int(median_val)
-    )
-  else:
-    avg_price = 4500
+  valid_prices = [
+      x["price"]
+      for x in sold_items
+      if 800 <= x["price"] <= SINGLE_MAX_PRICE * 2
+  ]
+  median_price = (
+      int(statistics.median(valid_prices)) if len(valid_prices) >= 2 else None
+  )
 
-  price_cache[keyword] = {"avg_price": avg_price, "updated_at": now}
-  return avg_price, True
+  item_cache[item_query] = {
+      "median_price": median_price,
+      "sample_count": len(valid_prices),
+      "updated_at": now,
+  }
+  return median_price, True
+
+
+def is_time_budget_exceeded(start_ts):
+  return (time.time() - start_ts) >= MAX_RUNTIME_SECONDS
 
 
 def main():
+  start_ts = time.time()
   seen_list = load_json(HISTORY_FILE, [])
   seen_items = set(seen_list)
-  price_cache = load_json(CACHE_FILE, {})
+  item_cache = load_json(ITEM_CACHE_FILE, {})
 
   seen_updated = False
-  cache_updated = False
+  item_cache_updated = False
   found_deals = []
   total_fetched = 0
+  lookup_counter = [0]
+
+  all_single_candidates = []
+  seen_batch_ids = set()
 
   with sync_playwright() as p:
     browser = p.chromium.launch(
@@ -398,13 +447,12 @@ def main():
     )
     page = context.new_page()
 
-    # 1. 全品类单品捡漏
+    # 1. 扫单品在售列表
     for kw in SINGLE_KEYWORDS:
-      market_avg, did_update = get_market_avg(page, kw, price_cache)
-      if did_update:
-        cache_updated = True
+      if is_time_budget_exceeded(start_ts):
+        print("⏱️ 达到安全时间预算，提前进入收尾保存阶段。")
+        break
 
-      target_price = min(int(market_avg * DISCOUNT_THRESHOLD), SINGLE_MAX_PRICE)
       on_sale_items = scrape_mercari(
           page, kw, status="on_sale", is_bundle=False
       )
@@ -415,29 +463,77 @@ def main():
           seen_items.add(item["id"])
           seen_updated = True
 
-        if SINGLE_MIN_PRICE <= item["price"] <= target_price:
-          cny_price = round(item["price"] * JPY_TO_CNY, 1)
-          est_landed = round(cny_price + SHIPPING_FEE_BUFFER, 1)
-          cny_avg = round(market_avg * JPY_TO_CNY, 1)
-          discount = round((item["price"] / market_avg) * 10, 1)
-          cond_tag = extract_condition_tags(item["title"])
+        if item["id"] not in seen_batch_ids and (
+            SINGLE_MIN_PRICE <= item["price"] <= SINGLE_MAX_PRICE
+        ):
+          seen_batch_ids.add(item["id"])
+          item_query = build_specific_item_query(item["title"])
+          if len(item_query) >= 3:
+            item["item_query"] = item_query
+            all_single_candidates.append(item)
 
-          card_html = (
-              "<div"
-              " style='border-left:4px solid #ff2442;padding-left:10px;margin-bottom:16px;'>"
-              f"<b>🔥【单品 {discount}折】{cond_tag} {item['title']}</b><br>"
-              "💰 煤炉价：<b style='color:#ff2442;font-size:16px;'>"
-              f"{item['price']} 円</b> (约 ¥{cny_price} | 预估到手约"
-              f" <b>¥{est_landed}</b>)<br>📊 煤炉均价：{market_avg} 円 (约"
-              f" ¥{cny_avg}) | 词条：{kw}<br>👉 <a"
-              f" href='{item['url']}'>复制/打开煤炉链接</a></div>"
-          )
-          found_deals.append(card_html)
+      time.sleep(random.uniform(1.2, 2.5))
 
-      time.sleep(random.uniform(1.5, 3))
+    # 优先处理“缓存里还没有该单品记录”的候选商品，并按价格从低到高排，优先查低价款
+    now_ts = time.time()
+    uncached_candidates = [
+        x
+        for x in all_single_candidates
+        if not (
+            x["item_query"] in item_cache
+            and (
+                now_ts - item_cache[x["item_query"]]["updated_at"]
+                < ITEM_CACHE_HOURS * 3600
+            )
+        )
+    ]
+    cached_candidates = [
+        x for x in all_single_candidates if x not in uncached_candidates
+    ]
+    uncached_candidates.sort(key=lambda x: x["price"])
+    ordered_candidates = uncached_candidates + cached_candidates
 
-    # 2. 退坑打包/大货扫货
+    # 2. 对每件单品单独查其自身成交中位数并比价
+    for item in ordered_candidates:
+      if is_time_budget_exceeded(start_ts):
+        print("⏱️ 达到安全时间预算，停止新增查价并保存进度。")
+        break
+
+      item_query = item["item_query"]
+      item_median, updated = get_specific_item_median(
+          page, item_query, item_cache, lookup_counter
+      )
+      if updated:
+        item_cache_updated = True
+
+      if not item_median or item_median <= 0:
+        continue
+
+      target_price = int(item_median * DISCOUNT_THRESHOLD)
+      if item["price"] <= target_price:
+        cny_price = round(item["price"] * JPY_TO_CNY, 1)
+        est_landed = round(cny_price + SHIPPING_FEE_BUFFER, 1)
+        cny_median = round(item_median * JPY_TO_CNY, 1)
+        discount = round((item["price"] / item_median) * 10, 1)
+        cond_tag = extract_condition_tags(item["title"])
+
+        card_html = (
+            "<div"
+            " style='border-left:4px solid #ff2442;padding-left:10px;margin-bottom:16px;'>"
+            f"<b>🔥【单品 {discount}折】{cond_tag} {item['title']}</b><br>"
+            "💰 煤炉价：<b style='color:#ff2442;font-size:16px;'>"
+            f"{item['price']} 円</b> (约 ¥{cny_price} | 预估到手约"
+            f" <b>¥{est_landed}</b>)<br>🎯 该单品成交中位数：{item_median} 円"
+            f" (约 ¥{cny_median}) | 单品词：{item_query}<br>👉 <a"
+            f" href='{item['url']}'>复制/打开煤炉链接</a></div>"
+        )
+        found_deals.append(card_html)
+
+    # 3. 退坑打包/大货扫货
     for kw in BUNDLE_KEYWORDS:
+      if is_time_budget_exceeded(start_ts):
+        break
+
       bundle_items = scrape_mercari(
           page, kw, status="on_sale", is_bundle=True
       )
@@ -463,13 +559,13 @@ def main():
           )
           found_deals.append(card_html)
 
-      time.sleep(random.uniform(1.5, 3))
+      time.sleep(random.uniform(1.2, 2.5))
 
     browser.close()
 
   print(
-      f"📊 本轮扫描统计：共解析在售商品 {total_fetched} 条，命中推荐"
-      f" {len(found_deals)} 条。"
+      f"📊 本轮扫描统计：共解析在售商品 {total_fetched} 条，新查单品行情"
+      f" {lookup_counter[0]} 款，命中推荐 {len(found_deals)} 条。"
   )
 
   if found_deals:
@@ -484,22 +580,22 @@ def main():
           f" ({batch_num}/{total_batches})" if total_batches > 1 else ""
       )
       summary_title = (
-          f"🚨假面骑士扫货雷达{page_tag}：新发现 {total_count} 个好价/打包货！"
+          f"🚨假面骑士扫货雷达{page_tag}：新发现 {total_count} 个单品好价/打包货！"
       )
       summary_body = (
-          "<p>本轮按<b>强过滤零件 + 煤炉7.2折低价</b>筛选（已排除CSM与软胶），长按链接复制即可去挖煤姬下单：</p><hr>"
+          "<p>本轮按<b>单个品自身成交中位数 6.5 折</b>严格比价（已排除CSM与软胶），长按链接复制即可去挖煤姬下单：</p><hr>"
           + "".join(batch)
       )
       send_wechat_notify(summary_title, summary_body)
       time.sleep(1)
     print(f"✅ 已分 {total_batches} 条消息推送共 {total_count} 条好价到微信！")
   else:
-    print("本轮未发现符合条件的新好价。")
+    print("本轮未发现低于该单品自身成交中位数的新好价。")
 
   if seen_updated:
     save_json(HISTORY_FILE, list(seen_items)[-3500:])
-  if cache_updated:
-    save_json(CACHE_FILE, price_cache)
+  if item_cache_updated:
+    save_json(ITEM_CACHE_FILE, item_cache)
 
 
 if __name__ == "__main__":
