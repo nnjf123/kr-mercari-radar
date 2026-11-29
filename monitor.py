@@ -152,4 +152,5 @@ def parse_price_and_title(item, link_el, item_id):
     # 1. 多重策略提取价格
     price = 0
     if item:
-        for selector in ['[data-testid="price"]', 'span[class*="number"]', 'span
+                for selector in ['[data-testid="price"]', 'span[class*="number"]', 'span[class*="price"]']:
+
