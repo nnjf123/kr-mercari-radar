@@ -1,40 +1,45 @@
-name: Kamen Rider Mercari Monitor
+name: Kamen Rider Mercari & Xianyu Radar
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  run-monitor:
+  run-radar:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
+
     steps:
-      - name: 拉取仓库代码
+      - name: 拉取代码与历史缓存
         uses: actions/checkout@v4
 
       - name: 配置 Python 环境
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
+          cache: "pip"
 
-      - name: 安装依赖与无头浏览器
+      - name: 安装依赖与 Playwright 浏览器
         run: |
+          python -m pip install --upgrade pip
           pip install requests playwright
           playwright install chromium
           playwright install-deps chromium
 
-      - name: 执行监控脚本
+      - name: 运行扫货与闲鱼比价脚本
         env:
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          XIANYU_COOKIE: ${{ secrets.XIANYU_COOKIE }}
         run: python monitor.py
 
-      - name: 保存历史记录与均价缓存
+      - name: 保存历史记录与煤炉/闲鱼均价缓存
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add seen_items.json price_cache.json
-          git diff --staged --quiet || git commit -m "chore: update records and price cache"
+          git add seen_items.json price_cache.json xianyu_cache.json 2>/dev/null || git add seen_items.json price_cache.json
+          git diff --staged --quiet || git commit -m "chore: update seen items and price caches"
           git push
