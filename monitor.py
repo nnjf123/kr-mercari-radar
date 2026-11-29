@@ -9,50 +9,37 @@ import urllib.parse
 from playwright.sync_api import sync_playwright
 import requests
 
-# ================= 主播选品与跨国比价参数配置 =================
+# ================= 主播选品与参数配置 =================
 PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN", "")
-XIANYU_COOKIE = os.environ.get("XIANYU_COOKIE", "").strip()
-
 JPY_TO_CNY = 0.048  # 日元转人民币汇率参考
-SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元）
-DISCOUNT_THRESHOLD = 0.72  # 单品低于煤炉市场均价的折扣线（0.72 = 7.2折）
-MIN_XIANYU_PROFIT = 80  # 对比闲鱼最低预估净毛利（人民币元）
-
-CACHE_EXPIRE_HOURS = 8  # 煤炉均价缓存有效期（小时）
-XIANYU_CACHE_HOURS = 12  # 闲鱼均价缓存有效期（小时）
-WECHAT_BATCH_SIZE = 15  # 每条微信消息最多展示商品数（超出自动拆多条）
+SHIPPING_FEE_BUFFER = 35  # 单件预估国际运费+手续费（人民币元，供算毛利参考）
+DISCOUNT_THRESHOLD = 0.72  # 单品低于市场均价的折扣线（0.72 = 7.2折）
+CACHE_EXPIRE_HOURS = 8  # 市场均价缓存有效期（小时）
 
 HISTORY_FILE = "seen_items.json"
 CACHE_FILE = "price_cache.json"
-XIANYU_CACHE_FILE = "xianyu_cache.json"
 
 # 单品/系列监控词条（已排除软胶）
 SINGLE_KEYWORDS = [
-    # 高端成人线 & 可动人偶
     "仮面ライダー CSM",
     "真骨彫 仮面ライダー",
     "S.H.Figuarts 仮面ライダー",
     "SIC 仮面ライダー",
     "RAH 仮面ライダー",
-    # 经典平成/昭和老物系列
     "装着変身 仮面ライダー",
     "R&M 仮面ライダー",
-    # 摩托车 & 波比尼卡载具
     "S.H.Figuarts バイク 仮面ライダー",
     "ポピニカ 仮面ライダー",
-    # 头雕 & 景品大比例 & CONVERGE 盒蛋
     "仮面ライダー マスクコレクション",
     "仮面ライダー ヘッド フィギュア",
     "RMW 仮面ライダー",
     "英雄勇像 仮面ライダー",
     "CONVERGE KAMEN RIDER",
     "コンバージ 仮面ライダー",
-    # 声光变身器 & 武器 & 纪念版
     "仮面ライダー DX 変身ベルト",
     "仮面ライダー DX 武器",
     "仮面ライダー メモリアル",
     "仮面ライダー コンプリートセレクション",
-    # 新番/热门联动道具
     "カプセム 仮面ライダー",
     "ゼッツドライバー DX",
     "ゴチゾウ 仮面ライダー",
@@ -66,50 +53,10 @@ SINGLE_KEYWORDS = [
     "フルボトル DX",
     "ワンダーライドブック DX",
     "バイスタンプ DX",
-    # 一番赏 & 掌动/装动食玩
     "一番くじ 仮面ライダー フィギュア",
     "掌動 仮面ライダー",
     "装動 仮面ライダー",
 ]
-
-# 日文词条 -> 闲鱼中文搜索词映射表
-XIANYU_KEYWORD_MAP = {
-    "仮面ライダー CSM": "假面骑士 CSM",
-    "真骨彫 仮面ライダー": "真骨雕 假面骑士",
-    "S.H.Figuarts 仮面ライダー": "SHF 假面骑士",
-    "SIC 仮面ライダー": "SIC 假面骑士",
-    "RAH 仮面ライダー": "RAH 假面骑士",
-    "装着変身 仮面ライダー": "装着变身 假面骑士",
-    "R&M 仮面ライダー": "R&M 假面骑士",
-    "S.H.Figuarts バイク 仮面ライダー": "SHF 假面骑士 摩托",
-    "ポピニカ 仮面ライダー": "波比尼卡 假面骑士",
-    "仮面ライダー マスクコレクション": "假面骑士 面具收藏",
-    "仮面ライダー ヘッド フィギュア": "假面骑士 头雕",
-    "RMW 仮面ライダー": "RMW 假面骑士",
-    "英雄勇像 仮面ライダー": "英雄勇像 假面骑士",
-    "CONVERGE KAMEN RIDER": "CONVERGE 假面骑士",
-    "コンバージ 仮面ライダー": "假面骑士 盒蛋",
-    "仮面ライダー DX 変身ベルト": "假面骑士 DX 腰带",
-    "仮面ライダー DX 武器": "假面骑士 DX 武器",
-    "仮面ライダー メモリアル": "假面骑士 纪念版",
-    "仮面ライダー コンプリートセレクション": "假面骑士 成人腰带",
-    "カプセム 仮面ライダー": "假面骑士 胶囊",
-    "ゼッツドライバー DX": "假面骑士 Zeztz 驱动器",
-    "ゴチゾウ 仮面ライダー": "假面骑士 饱藏",
-    "レイズバックル DX": "假面骑士 带扣",
-    "ライドケミートレカ": "假面骑士 凯米卡",
-    "ガイアメモリ DX": "假面骑士 记忆体",
-    "オーメダル DX": "假面骑士 硬币",
-    "ライドウォッチ DX": "假面骑士 表盘",
-    "プログライズキー DX": "假面骑士 升华密钥",
-    "ロックシード DX": "假面骑士 锁种",
-    "フルボトル DX": "假面骑士 满装瓶",
-    "ワンダーライドブック DX": "假面骑士 奇幻书",
-    "バイスタンプ DX": "假面骑士 印章",
-    "一番くじ 仮面ライダー フィギュア": "假面骑士 一番赏",
-    "掌動 仮面ライダー": "假面骑士 掌动",
-    "装動 仮面ライダー": "假面骑士 装动",
-}
 
 # 打包/套装监控词条（已排除软胶）
 BUNDLE_KEYWORDS = [
@@ -144,7 +91,7 @@ COMMON_BLACKLIST = [
     "チラシ",
     "カタログ",
 ]
-# ============================================================
+# ====================================================
 
 
 def load_json(filepath, default_val):
@@ -285,6 +232,7 @@ def scrape_mercari(page, keyword, status="on_sale"):
   results = []
   seen_in_page = set()
 
+  # 1. 优先直接解析煤炉官方 API 返回的商品 JSON
   for raw in api_items[:30]:
     try:
       item_id = str(raw.get("id", "")).strip()
@@ -309,6 +257,7 @@ def scrape_mercari(page, keyword, status="on_sale"):
     except Exception:
       continue
 
+  # 2. 若接口未拦截到，再兜底解析页面 DOM
   if not results:
     links = page.query_selector_all(
         'a[href*="/item/"], a[href*="/shops/product/"]'
@@ -353,7 +302,7 @@ def get_market_avg(page, keyword, price_cache):
   if cached and (now - cached["updated_at"] < CACHE_EXPIRE_HOURS * 3600):
     return cached["avg_price"], False
 
-  print(f"🔄 校准煤炉均价: {keyword}")
+  print(f"🔄 校准均价: {keyword}")
   sold_items = scrape_mercari(page, keyword, status="sold_out")
   time.sleep(random.uniform(1.5, 3))
 
@@ -373,105 +322,13 @@ def get_market_avg(page, keyword, price_cache):
   return avg_price, True
 
 
-def _extract_prices_from_xianyu_json(data, collected_prices):
-  if isinstance(data, dict):
-    for k, v in data.items():
-      if k in ("price", "soldPrice", "auctionPrice", "itemPrice"):
-        try:
-          val = float(str(v).replace("¥", "").replace(",", "").strip())
-          if 15 <= val <= 20000:
-            collected_prices.append(val)
-        except Exception:
-          pass
-      else:
-        _extract_prices_from_xianyu_json(v, collected_prices)
-  elif isinstance(data, list):
-    for elem in data:
-      _extract_prices_from_xianyu_json(elem, collected_prices)
-
-
-def get_xianyu_avg(xy_page, jp_keyword, xianyu_cache):
-  now = time.time()
-  cached = xianyu_cache.get(jp_keyword)
-  if cached and (now - cached["updated_at"] < XIANYU_CACHE_HOURS * 3600):
-    return cached.get("avg_cny"), False
-
-  cn_keyword = XIANYU_KEYWORD_MAP.get(jp_keyword)
-  if not cn_keyword:
-    xianyu_cache[jp_keyword] = {"avg_cny": None, "updated_at": now}
-    return None, True
-
-  encoded_kw = urllib.parse.quote(cn_keyword)
-  url = f"https://www.goofish.com/search?q={encoded_kw}"
-  api_prices = []
-
-  def handle_xy_response(response):
-    try:
-      if "goofish.com" in response.url and response.status == 200:
-        ctype = response.headers.get("content-type", "")
-        if "json" in ctype or "mtop" in response.url:
-          _extract_prices_from_xianyu_json(response.json(), api_prices)
-    except Exception:
-      pass
-
-  xy_page.on("response", handle_xy_response)
-  try:
-    xy_page.goto(url, wait_until="domcontentloaded", timeout=25000)
-    xy_page.wait_for_timeout(2000)
-  except Exception:
-    pass
-  xy_page.remove_listener("response", handle_xy_response)
-
-  # DOM 价格兜底提取
-  if not api_prices:
-    try:
-      body_text = xy_page.inner_text("body") or ""
-      matches = re.findall(r"[¥￥]\s*([1-9]\d{1,4}(?:\.\d{1,2})?)", body_text)
-      for m in matches[:40]:
-        val = float(m)
-        if 15 <= val <= 20000:
-          api_prices.append(val)
-    except Exception:
-      pass
-
-  avg_cny = None
-  if len(api_prices) >= 3:
-    prices = sorted(api_prices)
-    median_val = statistics.median(prices)
-    clean_prices = [p for p in prices if 0.4 * median_val <= p <= 2.5 * median_val]
-    if clean_prices:
-      avg_cny = round(statistics.mean(clean_prices), 1)
-
-  xianyu_cache[jp_keyword] = {"avg_cny": avg_cny, "updated_at": now}
-  return avg_cny, True
-
-
-def parse_cookie_header(cookie_str):
-  cookies = []
-  for part in cookie_str.split(";"):
-    part = part.strip()
-    if "=" in part:
-      name, val = part.split("=", 1)
-      name, val = name.strip(), val.strip()
-      if name:
-        cookies.append({
-            "name": name,
-            "value": val,
-            "domain": ".goofish.com",
-            "path": "/",
-        })
-  return cookies
-
-
 def main():
   seen_list = load_json(HISTORY_FILE, [])
   seen_items = set(seen_list)
   price_cache = load_json(CACHE_FILE, {})
-  xianyu_cache = load_json(XIANYU_CACHE_FILE, {})
 
   seen_updated = False
   cache_updated = False
-  xy_cache_updated = False
   found_deals = []
   total_fetched = 0
 
@@ -480,9 +337,7 @@ def main():
         headless=True,
         args=["--disable-blink-features=AutomationControlled"],
     )
-
-    # 煤炉上下文
-    jp_context = browser.new_context(
+    context = browser.new_context(
         user_agent=(
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
             " (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
@@ -491,50 +346,20 @@ def main():
         timezone_id="Asia/Tokyo",
         viewport={"width": 1280, "height": 800},
     )
-    jp_context.add_init_script(
+    context.add_init_script(
         "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
     )
-    jp_page = jp_context.new_page()
+    page = context.new_page()
 
-    # 闲鱼比价上下文
-    xy_context = browser.new_context(
-        user_agent=(
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-            " (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-        ),
-        locale="zh-CN",
-        timezone_id="Asia/Shanghai",
-        viewport={"width": 1280, "height": 800},
-    )
-    xy_context.add_init_script(
-        "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
-    )
-    if XIANYU_COOKIE:
-      parsed_cookies = parse_cookie_header(XIANYU_COOKIE)
-      if parsed_cookies:
-        xy_context.add_cookies(parsed_cookies)
-    xy_page = xy_context.new_page()
-
-    # 1. 全品类单品捡漏（煤炉折扣 + 闲鱼毛利 >= 80 元双门槛）
+    # 1. 全品类单品捡漏
     for kw in SINGLE_KEYWORDS:
-      market_avg, did_update = get_market_avg(jp_page, kw, price_cache)
+      market_avg, did_update = get_market_avg(page, kw, price_cache)
       if did_update:
         cache_updated = True
 
       target_price = int(market_avg * DISCOUNT_THRESHOLD)
-      on_sale_items = scrape_mercari(jp_page, kw, status="on_sale")
+      on_sale_items = scrape_mercari(page, kw, status="on_sale")
       total_fetched += len(on_sale_items)
-
-      # 仅当当前词条有潜在低价单品时，才去查/读闲鱼参考均价
-      candidate_items = [
-          x for x in on_sale_items if 500 <= x["price"] <= target_price
-      ]
-      xianyu_avg_cny = None
-      if candidate_items:
-        xianyu_avg_cny, xy_updated = get_xianyu_avg(xy_page, kw, xianyu_cache)
-        if xy_updated:
-          xy_cache_updated = True
-        time.sleep(random.uniform(1.0, 2.0))
 
       for item in on_sale_items:
         if item["id"] not in seen_items:
@@ -548,29 +373,14 @@ def main():
           discount = round((item["price"] / market_avg) * 10, 1)
           cond_tag = extract_condition_tags(item["title"])
 
-          # 闲鱼比价判断：若拿到闲鱼参考均价，则必须满足预估净毛利 >= 80 元
-          est_profit = None
-          if xianyu_avg_cny is not None:
-            est_profit = round(xianyu_avg_cny - est_landed, 1)
-            if est_profit < MIN_XIANYU_PROFIT:
-              continue
-
-          if est_profit is not None:
-            profit_line = (
-                f"🇨🇳 闲鱼参考均价：<b>¥{xianyu_avg_cny}</b> | "
-                f"💵 预估净毛利：<b style='color:#16a34a;'>+¥{est_profit}</b><br>"
-            )
-          else:
-            profit_line = "🇨🇳 闲鱼参考均价：<i>暂未抓到/降级按煤炉折扣放行</i><br>"
-
           card_html = (
               "<div"
               " style='border-left:4px solid #ff2442;padding-left:10px;margin-bottom:16px;'>"
               f"<b>🔥【单品 {discount}折】{cond_tag} {item['title']}</b><br>"
               "💰 煤炉价：<b style='color:#ff2442;font-size:16px;'>"
               f"{item['price']} 円</b> (约 ¥{cny_price} | 预估到手约"
-              f" <b>¥{est_landed}</b>)<br>{profit_line}📊"
-              f" 煤炉均价：{market_avg} 円 (约 ¥{cny_avg}) | 词条：{kw}<br>👉 <a"
+              f" <b>¥{est_landed}</b>)<br>📊 均价参考：{market_avg} 円 (约"
+              f" ¥{cny_avg}) | 词条：{kw}<br>👉 <a"
               f" href='{item['url']}'>复制/打开煤炉链接</a></div>"
           )
           found_deals.append(card_html)
@@ -579,7 +389,7 @@ def main():
 
     # 2. 退坑打包/大货扫货
     for kw in BUNDLE_KEYWORDS:
-      bundle_items = scrape_mercari(jp_page, kw, status="on_sale")
+      bundle_items = scrape_mercari(page, kw, status="on_sale")
       total_fetched += len(bundle_items)
 
       for item in bundle_items:
@@ -607,40 +417,31 @@ def main():
     browser.close()
 
   print(
-      f"📊 本轮扫描统计：共解析在售商品 {total_fetched} 条，通过双重比价命中"
+      f"📊 本轮扫描统计：共解析在售商品 {total_fetched} 条，命中推荐"
       f" {len(found_deals)} 条。"
   )
 
   if found_deals:
     total_count = len(found_deals)
-    total_batches = (
-        total_count + WECHAT_BATCH_SIZE - 1
-    ) // WECHAT_BATCH_SIZE
-    for i in range(0, total_count, WECHAT_BATCH_SIZE):
-      batch = found_deals[i : i + WECHAT_BATCH_SIZE]
-      batch_num = i // WECHAT_BATCH_SIZE + 1
-      page_tag = (
-          f" ({batch_num}/{total_batches})" if total_batches > 1 else ""
+    summary_title = f"🚨假面骑士扫货雷达：新发现 {total_count} 个好价/打包货！"
+    summary_body = (
+        "<p>本轮共扫描全品类 46 组词条（已排除软胶），为你筛选出以下高性价比货源（长按链接复制即可去挖煤姬下单）：</p><hr>"
+        + "".join(found_deals[:15])
+    )
+    if total_count > 15:
+      summary_body += (
+          f"<p><i>注：本轮共发现 {total_count} 条，以上展示前 15 条最新货源。</i></p>"
       )
-      summary_title = (
-          f"🚨假面骑士扫货雷达{page_tag}：发现 {total_count} 个高利润好价！"
-      )
-      summary_body = (
-          "<p>本轮按<b>煤炉折扣 + 闲鱼净毛利≥80元</b>筛选（已排除软胶），长按链接复制即可去挖煤姬下单：</p><hr>"
-          + "".join(batch)
-      )
-      send_wechat_notify(summary_title, summary_body)
-      time.sleep(1)
-    print(f"✅ 已分 {total_batches} 条消息推送共 {total_count} 条好价到微信！")
+
+    send_wechat_notify(summary_title, summary_body)
+    print(f"✅ 已合并推送 {total_count} 条好价到微信！")
   else:
-    print("本轮未发现同时满足煤炉折扣与闲鱼毛利门槛的新好价。")
+    print("本轮未发现符合条件的新好价。")
 
   if seen_updated:
     save_json(HISTORY_FILE, list(seen_items)[-3500:])
   if cache_updated:
     save_json(CACHE_FILE, price_cache)
-  if xy_cache_updated:
-    save_json(XIANYU_CACHE_FILE, xianyu_cache)
 
 
 if __name__ == "__main__":
