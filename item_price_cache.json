@@ -557,7 +557,7 @@
   "フィギュア S.H.Figuarts メズール 仮面ライダーオーズ": {
     "median_price": 6666,
     "sample_count": 15,
-    "updated_at": 1795974174.7449787
+    "updated_at": 1796067678.3615615
   },
   "未開 S.H.Figuarts ｼｮｯｶｰ戦闘員 地獄の昭和怪人ｴﾃﾞｨｼｮﾝ": {
     "median_price": 8920,
@@ -585,9 +585,9 @@
     "updated_at": 1795974203.4809108
   },
   "TAMASHII NATIONS S.H.フィギュアーツ 仮面ライダー": {
-    "median_price": 6900,
+    "median_price": 7000,
     "sample_count": 35,
-    "updated_at": 1795974210.2829509
+    "updated_at": 1796067704.0172222
   },
   "S.H.Figuarts 仮面ライダータイクーン ニンジャフォーム": {
     "median_price": 8166,
@@ -3958,5 +3958,85 @@
     "median_price": 15200,
     "sample_count": 35,
     "updated_at": 1796062921.7757578
+  },
+  "S.I.C.匠魂 Vol.9 仮面ライダー2号 単品": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796067619.3262107
+  },
+  "トレーディングフィギュア 仮面ライダー斬鬼 Motion Revive": {
+    "median_price": 7318,
+    "sample_count": 6,
+    "updated_at": 1796067624.7053578
+  },
+  "S.H.Figuarts 仮面ライダーマッハ": {
+    "median_price": 4410,
+    "sample_count": 34,
+    "updated_at": 1796067628.35409
+  },
+  "RAH220 1 8 仮面ライダー": {
+    "median_price": 3500,
+    "sample_count": 32,
+    "updated_at": 1796067632.9780977
+  },
+  "フィギュアーツ 仮面ライダーギャレン ジャックフォーム プレミアム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796067638.06125
+  },
+  "フィギュアーツ 仮面ライダーブレイド ジャックフォーム": {
+    "median_price": 7000,
+    "sample_count": 15,
+    "updated_at": 1796067644.6679187
+  },
+  "仮面ライダー 一番くじ": {
+    "median_price": 2799,
+    "sample_count": 30,
+    "updated_at": 1796067651.7049284
+  },
+  "フィギュアーツ 仮面ライダーバロン レモンエナジーアームズ 魂ネイション": {
+    "median_price": 3710,
+    "sample_count": 5,
+    "updated_at": 1796067655.8268692
+  },
+  "フィギュアーツ 仮面ライダー鎧武 パイン バロン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796067661.2253451
+  },
+  "S.H.Figuarts 仮面ライダーチェイサーマッハ": {
+    "median_price": 5202,
+    "sample_count": 34,
+    "updated_at": 1796067667.5300186
+  },
+  "S.H.Figuarts 仮面ライダーリバイス": {
+    "median_price": 3410,
+    "sample_count": 25,
+    "updated_at": 1796067673.930803
+  },
+  "仮面ライダー モーションリバイブシリーズ他 10体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796067684.3934782
+  },
+  "S.H.Figuarts ゴルドダッシュ": {
+    "median_price": 8153,
+    "sample_count": 35,
+    "updated_at": 1796067690.8420672
+  },
+  "Moshowtoys 卓越級 梵天丸 先祖効果合金フレーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796067697.3852124
+  },
+  "会場購入特典付属 S.H.Figuarts 仮面ライダーゲンム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796067710.0711823
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダーカブト カブト": {
+    "median_price": 11500,
+    "sample_count": 32,
+    "updated_at": 1796067717.1143231
   }
 }
