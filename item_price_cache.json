@@ -460,9 +460,9 @@
     "updated_at": 1795973251.5901697
   },
   "トレーディングフィギュア 仮面ライダーストロンガー アルティメットソリッド 仮面ライダー5": {
-    "median_price": 2077,
-    "sample_count": 9,
-    "updated_at": 1795973256.073331
+    "median_price": 5258,
+    "sample_count": 2,
+    "updated_at": 1796070620.3321347
   },
   "仮面ライダー クウガ トライチェイサー 装甲機ゴウラムセット": {
     "median_price": 6173,
@@ -4038,5 +4038,30 @@
     "median_price": 11500,
     "sample_count": 32,
     "updated_at": 1796067717.1143231
+  },
+  "フィギュア RAH220 ショッカーライダー 最終計画": {
+    "median_price": 2555,
+    "sample_count": 5,
+    "updated_at": 1796070624.055029
+  },
+  "トレーディングフィギュア ブラック将軍 DG 仮面ライダー1": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796070628.1934547
+  },
+  "SODO 掌動 仮面ライダー龍騎": {
+    "median_price": 2880,
+    "sample_count": 3,
+    "updated_at": 1796070634.9097307
+  },
+  "最終値下げ SHODO-X 仮面ライダー剣 キングフォームセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796070640.8398712
+  },
+  "一番くじジョジョ H賞 LOGO de": {
+    "median_price": 2499,
+    "sample_count": 34,
+    "updated_at": 1796070646.7706473
   }
 }
