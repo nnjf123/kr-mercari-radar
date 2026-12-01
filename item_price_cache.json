@@ -447,7 +447,7 @@
   "仮面ライダーライア SO-DO セット": {
     "median_price": 4700,
     "sample_count": 31,
-    "updated_at": 1795973239.7994523
+    "updated_at": 1796135031.4382613
   },
   "HDM創絶 仮面ライダージョーカー ・スカル セット": {
     "median_price": 1600,
@@ -1980,9 +1980,9 @@
     "updated_at": 1796021678.6730928
   },
   "仮面ライダー ワーコレvol.15 仮面ライダーアマゾン": {
-    "median_price": 2050,
-    "sample_count": 19,
-    "updated_at": 1796021685.5909429
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135175.220562
   },
   "一番くじ 仮面ライダーゼッツ D賞 ゼロのティーカップ風小物入れ": {
     "median_price": null,
@@ -5538,5 +5538,220 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796127173.5995655
+  },
+  "装動 仮面ライダーマイス 仮面ライダーダット A・Bセット": {
+    "median_price": 1622,
+    "sample_count": 34,
+    "updated_at": 1796134992.925813
+  },
+  "仮面ライダー ワールドコレクタブルフィギュア 3体セット": {
+    "median_price": 3000,
+    "sample_count": 32,
+    "updated_at": 1796134999.150151
+  },
+  "仮面ライダーW 風都探偵WORLDLISE A賞": {
+    "median_price": 2071,
+    "sample_count": 5,
+    "updated_at": 1796135007.3875701
+  },
+  "装動 仮面ライダーゼロワン AI 01": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135012.4164886
+  },
+  "装動 仮面ライダーダット AB 2種セット": {
+    "median_price": 7500,
+    "sample_count": 7,
+    "updated_at": 1796135019.2893484
+  },
+  "CONVERGE MOTIONウルトラマン2 ウルトラマンベリアル": {
+    "median_price": 1900,
+    "sample_count": 7,
+    "updated_at": 1796135025.1519747
+  },
+  "装動 仮面ライダーセイバー Book5 11": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135036.5741224
+  },
+  "装動 仮面ライダーゼロワン AI 03": {
+    "median_price": 1275,
+    "sample_count": 16,
+    "updated_at": 1796135043.1321452
+  },
+  "blokees ブロッキーズ スパイダーマン ドクターオクトパス": {
+    "median_price": 1658,
+    "sample_count": 20,
+    "updated_at": 1796135050.566773
+  },
+  "掌動 SHODO 仮面ライダーVS ショッカーライダー": {
+    "median_price": 2999,
+    "sample_count": 22,
+    "updated_at": 1796135057.6566887
+  },
+  "仮面ライダーマオウ フィギュア 装動 仮面ライダーマイス": {
+    "median_price": 1899,
+    "sample_count": 35,
+    "updated_at": 1796135063.2362416
+  },
+  "装動 仮面ライダージオウ EX ジオウメカニクスセット": {
+    "median_price": 1300,
+    "sample_count": 11,
+    "updated_at": 1796135070.4259536
+  },
+  "装動 仮面ライダーゼロワン AI 06": {
+    "median_price": 1133,
+    "sample_count": 22,
+    "updated_at": 1796135081.1856213
+  },
+  "仮面ライダーギーツ アクリルロゴ DGP フィギュアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135087.500089
+  },
+  "装着変身 仮面ライダー ショッカーライダー GD-48": {
+    "median_price": 2035,
+    "sample_count": 16,
+    "updated_at": 1796135096.7432313
+  },
+  "ナイトホークf-117 ステルス 時計": {
+    "median_price": 18000,
+    "sample_count": 32,
+    "updated_at": 1796135102.6786222
+  },
+  "フィギュア 仮面ライダー新1号 装着変身 超合金": {
+    "median_price": 5000,
+    "sample_count": 5,
+    "updated_at": 1796135107.0115178
+  },
+  "一番くじ 仮面ライダー フィギュア デフォルメクス": {
+    "median_price": 2099,
+    "sample_count": 31,
+    "updated_at": 1796135112.41537
+  },
+  "仮面ライダーオーズ タジャドル コンボ ビッグマスク賞": {
+    "median_price": 3000,
+    "sample_count": 27,
+    "updated_at": 1796135116.6675754
+  },
+  "FIGURE-RISE TIGER BUNNY タイバニ": {
+    "median_price": 2800,
+    "sample_count": 5,
+    "updated_at": 1796135121.6049738
+  },
+  "Blokees 仮面ライダーW サイクロンジョーカーエクストリーム エターナル": {
+    "median_price": 5449,
+    "sample_count": 2,
+    "updated_at": 1796135125.7433064
+  },
+  "Blokees 仮面ライダーW サイクロンサイクロン スカル": {
+    "median_price": 3590,
+    "sample_count": 4,
+    "updated_at": 1796135131.6520538
+  },
+  "Blokees 仮面ライダーW サイクロンジョーカー ハードボイルダー": {
+    "median_price": 6000,
+    "sample_count": 3,
+    "updated_at": 1796135136.125484
+  },
+  "一番くじ 仮面ライダーゼッツ エージェントリングチャーム コードナンバー0": {
+    "median_price": 1844,
+    "sample_count": 12,
+    "updated_at": 1796135142.054142
+  },
+  "仮面ライダーデルダ A Bセット SO-DO": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135152.5529842
+  },
+  "R M仮面ライダー王蛇 ライダー モンスターシリーズ": {
+    "median_price": 8500,
+    "sample_count": 30,
+    "updated_at": 1796135159.1550725
+  },
+  "SO-DO CHRONICLE 仮面ライダークウガ2 アルティメットフォーム": {
+    "median_price": 2550,
+    "sample_count": 24,
+    "updated_at": 1796135168.7392137
+  },
+  "プラモデルまとめ売り 伝説巨人イデオン 斧雷丸 ケロロ軍曹": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135182.014956
+  },
+  "仮面ライダー フィギュア 6体セット まとめ売り": {
+    "median_price": 3000,
+    "sample_count": 22,
+    "updated_at": 1796135188.2650032
+  },
+  "一番くじ 仮面ライダー D賞 ゼロのティーカップ風小物入れ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135194.786371
+  },
+  "一番くじ 呪術廻戦 肆 ラストワン賞": {
+    "median_price": 10000,
+    "sample_count": 32,
+    "updated_at": 1796135202.1341412
+  },
+  "掌動-X 仮面ライダー2 仮面ライダーファイズ アクセルフォーム": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796135208.1847265
+  },
+  "SO-DO CHRONICLE": {
+    "median_price": 5888,
+    "sample_count": 33,
+    "updated_at": 1796135215.1133063
+  },
+  "装着変身 仮面ライダー龍騎": {
+    "median_price": 4674,
+    "sample_count": 31,
+    "updated_at": 1796135221.5891938
+  },
+  "仮面ライダー セイバー シークレット まとめ": {
+    "median_price": 1000,
+    "sample_count": 5,
+    "updated_at": 1796135225.9028122
+  },
+  "プラモデル 1 12 バトルホッパー": {
+    "median_price": 4620,
+    "sample_count": 9,
+    "updated_at": 1796135233.4274318
+  },
+  "クローズ WORST 姫川敬 フィギュア": {
+    "median_price": 9999,
+    "sample_count": 29,
+    "updated_at": 1796135237.4450657
+  },
+  "1997 トランスフォーマー ビーストウォーズ シャドーパンサー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135244.2292633
+  },
+  "ヒロアカ 一番くじ D賞 トゥワイス": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796135253.1693714
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ E賞": {
+    "median_price": 1595,
+    "sample_count": 32,
+    "updated_at": 1796135259.7567832
+  },
+  "装動 仮面ライダージオウ RIDE6 Feat.創動": {
+    "median_price": 1724,
+    "sample_count": 10,
+    "updated_at": 1796135263.7222035
+  },
+  "ハカイダー": {
+    "median_price": 2500,
+    "sample_count": 31,
+    "updated_at": 1796135267.764936
+  },
+  "掌動EXCEED 仮面ライダーオーズ タジャドル アンク": {
+    "median_price": 3100,
+    "sample_count": 20,
+    "updated_at": 1796135273.00258
   }
 }
