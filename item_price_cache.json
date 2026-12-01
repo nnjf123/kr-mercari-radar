@@ -2190,9 +2190,9 @@
     "updated_at": 1796028176.977803
   },
   "マスコレ ブレイド レンゲル セット": {
-    "median_price": 4900,
-    "sample_count": 5,
-    "updated_at": 1796028181.047862
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163870.9812014
   },
   "ロビンマスク ユニコーンヘッド ccp フィギュア": {
     "median_price": null,
@@ -3537,7 +3537,7 @@
   "フィギュア ハリケーン 仮面ライダーV3 ポピニカ": {
     "median_price": 2400,
     "sample_count": 19,
-    "updated_at": 1796054712.1641455
+    "updated_at": 1796163865.244812
   },
   "トレーディングフィギュア 仮面ライダークウガ アルティメットフォーム DG": {
     "median_price": null,
@@ -6148,5 +6148,90 @@
     "median_price": 17777,
     "sample_count": 31,
     "updated_at": 1796157871.6087189
+  },
+  "SO-DO CHRONICLE 仮面ライダークウガ アメイジングマイティ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163847.0634618
+  },
+  "一番くじ仮面ライダーゼッツ ガヴ C賞 ガヴ": {
+    "median_price": 3000,
+    "sample_count": 5,
+    "updated_at": 1796163853.441259
+  },
+  "装動 so-dochronicle 仮面ライダー鎧武 極アームズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163858.4863753
+  },
+  "一番くじ 仮面ライダーゼロワン -REAL HEROES-": {
+    "median_price": 2296,
+    "sample_count": 32,
+    "updated_at": 1796163877.3854675
+  },
+  "メディコムトイ 仮面ライダー フィギュア RAH": {
+    "median_price": 11740,
+    "sample_count": 26,
+    "updated_at": 1796163883.0178196
+  },
+  "S.I.C. VOL.16 仮面ライダーBLACK RX": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163887.21597
+  },
+  "スーパーマシンシリーズ ポピニカ 仮面ライダーX クルーザー": {
+    "median_price": 3635,
+    "sample_count": 6,
+    "updated_at": 1796163893.9367268
+  },
+  "仮面ライダー フィギュア 10体 海外でも大人気": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163899.2541533
+  },
+  "S.I.C. 仮面ライダーV3 ライダーマン フィギュア": {
+    "median_price": 3640,
+    "sample_count": 34,
+    "updated_at": 1796163905.9764707
+  },
+  "ポピー ワールドヒーロー 18 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163912.7320676
+  },
+  "S.I.C. 仮面ライダーX 仮面ライダーX アポロガイスト": {
+    "median_price": 6000,
+    "sample_count": 35,
+    "updated_at": 1796163919.6988745
+  },
+  "バトルビーダマンゼロ 32 翼影丸アーマー バランスタイプ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163924.9974422
+  },
+  "大装動 仮面ライダーエグゼイド 8個入りセット": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796163931.9756017
+  },
+  "タミヤ GSX1300R 製作品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163938.1531231
+  },
+  "DD 様 リクエスト 6点": {
+    "median_price": 4150,
+    "sample_count": 27,
+    "updated_at": 1796163944.136916
+  },
+  "装着変身EX ミラーモンスターズ02": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163950.7215328
+  },
+  "S.H.Figuarts 仮面ライダーヴァレン チョコドンフォー厶": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796163956.9288983
   }
 }
