@@ -1630,9 +1630,9 @@
     "updated_at": 1796011701.7517755
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーBLACK": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796011710.313142
+    "median_price": 9100,
+    "sample_count": 34,
+    "updated_at": 1796157826.8771918
   },
   "S.H.Figuarts 新檀黎斗 檀黎斗神 セット": {
     "median_price": null,
@@ -2050,9 +2050,9 @@
     "updated_at": 1796021770.173625
   },
   "メディコム・トイ RAH220 仮面ライダーV3 ハサミジャガー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796021776.4258287
+    "median_price": 3500,
+    "sample_count": 3,
+    "updated_at": 1796157795.2180152
   },
   "LVUR レベルアップライダーシリーズ 仮面ライダーエグゼイド 仮面ライダーレーザー": {
     "median_price": 4620,
@@ -2082,7 +2082,7 @@
   "メディコム・トイ RAH220 仮面ライダーV3 デストロン戦闘員": {
     "median_price": 3600,
     "sample_count": 3,
-    "updated_at": 1796021815.6991603
+    "updated_at": 1796157799.0627918
   },
   "フィギュア S.H.Figuarts 檀黎斗神 神の喜と怒": {
     "median_price": 4720,
@@ -2282,7 +2282,7 @@
   "フィギュア RAH220 コブラ男 仮面ライダー": {
     "median_price": 4696,
     "sample_count": 9,
-    "updated_at": 1796028303.117304
+    "updated_at": 1796157808.8815107
   },
   "S.H.Figuarts ファングジョーカー ゴースト オレ魂": {
     "median_price": null,
@@ -6088,5 +6088,65 @@
     "median_price": 18500,
     "sample_count": 35,
     "updated_at": 1796150103.1453767
+  },
+  "掌動-XX仮面ライダーダブルセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796157776.4577622
+  },
+  "一番くじ R D 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796157782.6535506
+  },
+  "掌動ーXX仮面ライダーディケイド": {
+    "median_price": 1044,
+    "sample_count": 17,
+    "updated_at": 1796157789.7579474
+  },
+  "Figure-rise Standard 仮面ライダーオーズ タジャドルコンボ": {
+    "median_price": 5000,
+    "sample_count": 35,
+    "updated_at": 1796157804.94707
+  },
+  "メガハウス デフォルムーバー アウセンザイター": {
+    "median_price": 9890,
+    "sample_count": 12,
+    "updated_at": 1796157816.421866
+  },
+  "S.H.Figuarts 仮面ライダー響鬼 20th Anniversary": {
+    "median_price": 9000,
+    "sample_count": 33,
+    "updated_at": 1796157831.2549584
+  },
+  "地獄大使 仮面ライダー 限定": {
+    "median_price": 14110,
+    "sample_count": 6,
+    "updated_at": 1796157837.93123
+  },
+  "ポピー ポピニカ PA-72 キョーダイン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796157842.464931
+  },
+  "S.I.C. サイドマシーン キカイダー ダブルマンシーン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796157851.3662152
+  },
+  "S.I.C. 仮面ライダーギャレン キングフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796157858.988957
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ A.B.C": {
+    "median_price": 14000,
+    "sample_count": 3,
+    "updated_at": 1796157865.7951376
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツラストワン賞ゼッツエクスドリーム": {
+    "median_price": 17777,
+    "sample_count": 31,
+    "updated_at": 1796157871.6087189
   }
 }
