@@ -417,7 +417,7 @@
   "トレーディングフィギュア デネブイマジン Motion Revive": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1795973199.7384715
+    "updated_at": 1796085987.2008355
   },
   "モーションリヴァイヴ4 仮面ライダー斬鬼 響鬼 フィギュア": {
     "median_price": null,
@@ -917,7 +917,7 @@
   "フィギュアーツ 仮面ライダーナックル クルミアームズ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1795995175.8499582
+    "updated_at": 1796086015.017869
   },
   "S.I.C. 極魂 仮面ライダー 響鬼紅": {
     "median_price": 2935,
@@ -4468,5 +4468,90 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796082552.7636855
+  },
+  "R M仮面ライダーオーディン ゴルドフェニックス 仮面ライダー龍騎": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796085965.877847
+  },
+  "S.I.C.匠魂 キカイダーフィギュア": {
+    "median_price": 2000,
+    "sample_count": 31,
+    "updated_at": 1796085971.9618378
+  },
+  "リバイス 一番くじA賞 仮面ライダー フィギュア": {
+    "median_price": 1600,
+    "sample_count": 17,
+    "updated_at": 1796085980.02195
+  },
+  "時空戦士スピルバン 超時空大戦車ガイオス ラジコン ジャンク": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796085994.7878513
+  },
+  "仮面ライダー旧2号 WCF vol.12 KR095": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796086003.0645185
+  },
+  "フィギュア 仮面ライダーシーカー MOVIEバトルロワイヤルセット 仮面ライダーギーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796086008.6058977
+  },
+  "フィギュア 仮面ライダーオーズ タジャドルコンボ 仮面ライダーOOO": {
+    "median_price": 11903,
+    "sample_count": 32,
+    "updated_at": 1796086021.511453
+  },
+  "食玩 トレーディングフィギュア 全6種セット SO-DO": {
+    "median_price": 6197,
+    "sample_count": 8,
+    "updated_at": 1796086027.157048
+  },
+  "仮面ライダーオーズ タジャドルコンボを目指せ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796086033.3577685
+  },
+  "フィギュア 仮面ライダーガヴ ポッピングミフォーム ラストワンver.": {
+    "median_price": 6000,
+    "sample_count": 7,
+    "updated_at": 1796086040.0353565
+  },
+  "メガハウス ドラゴンオルフェノク 仮面ライダー555フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796086045.9257312
+  },
+  "仮面ライダー デフォルメフィギュア 12体セット": {
+    "median_price": 4000,
+    "sample_count": 27,
+    "updated_at": 1796086052.9163313
+  },
+  "フィギュア 仮面ライダーバッファプロージョンレイジ ジャマ神 フィーバー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796086058.7176085
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダー響鬼 20th": {
+    "median_price": 7940,
+    "sample_count": 34,
+    "updated_at": 1796086065.8879611
+  },
+  "仮面ライダー マスクコレクション マスコレ 16体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796086072.048058
+  },
+  "スーパーアスラーダAKF-11 メタリックエディション": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796086078.521273
+  },
+  "S.H.Figuarts 仮面ライダーギルス": {
+    "median_price": 5540,
+    "sample_count": 34,
+    "updated_at": 1796086085.140669
   }
 }
