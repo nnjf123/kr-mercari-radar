@@ -290,9 +290,9 @@
     "updated_at": 1795973033.1025999
   },
   "装着変身ex ダークウィング 仮面ライダー龍騎": {
-    "median_price": 6666,
-    "sample_count": 2,
-    "updated_at": 1795973037.3338318
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406447.8798308
   },
   "仮面ライダー スーパー1フィギュア レトロ玩具 超合金": {
     "median_price": null,
@@ -345,9 +345,9 @@
     "updated_at": 1795973101.2868383
   },
   "仮面ライダー龍騎 超合金 装着変身シリーズ 仮面ライダーガイ": {
-    "median_price": 19800,
-    "sample_count": 3,
-    "updated_at": 1796186677.4357264
+    "median_price": 9500,
+    "sample_count": 8,
+    "updated_at": 1796406454.0482864
   },
   "食玩 トレーディングフィギュア 仮面ライダーカブト ライダーフォーム": {
     "median_price": null,
@@ -840,9 +840,9 @@
     "updated_at": 1795992300.8039427
   },
   "S.H.Figuarts 対怪獣特殊空挺機甲1号機 セブンガー": {
-    "median_price": 6280,
-    "sample_count": 35,
-    "updated_at": 1795992307.4048426
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406528.1732883
   },
   "S.H.Figuarts ギャバン・ルミナス GAVAN LUMINOUS": {
     "median_price": null,
@@ -2927,7 +2927,7 @@
   "一番くじ 仮面ライダー ビッグマスク賞 2種セット": {
     "median_price": 2416,
     "sample_count": 2,
-    "updated_at": 1796041702.2159586
+    "updated_at": 1796406617.8887482
   },
   "S.I.C. Vol.7 仮面ライダー KIKAIDER00": {
     "median_price": 3900,
@@ -3055,9 +3055,9 @@
     "updated_at": 1796047004.1523106
   },
   "装動クロニクル アギト 仮面ライダーアギト": {
-    "median_price": 2099,
-    "sample_count": 35,
-    "updated_at": 1796310644.0834496
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406473.8907983
   },
   "Figure-rise Standard 仮面ライダーアギト": {
     "median_price": 4100,
@@ -3940,9 +3940,9 @@
     "updated_at": 1796062893.422922
   },
   "DG 仮面ライダー1 ブラック将軍 左腕ドリルver": {
-    "median_price": 3250,
-    "sample_count": 4,
-    "updated_at": 1796062900.4218733
+    "median_price": 4490,
+    "sample_count": 8,
+    "updated_at": 1796406575.813395
   },
   "SHODO-X 仮面ライダーアギト 新たなる目覚め プレミアム": {
     "median_price": 11700,
@@ -7825,9 +7825,9 @@
     "updated_at": 1796235319.1641543
   },
   "一番くじ 仮面ライダーマイス ゼッツ フィギュアセット": {
-    "median_price": 13700,
-    "sample_count": 35,
-    "updated_at": 1796235325.303127
+    "median_price": 12474,
+    "sample_count": 32,
+    "updated_at": 1796406636.6766543
   },
   "若神丸 レッドメッキ ショダイダイショウグン ミニプラモ": {
     "median_price": null,
@@ -8150,9 +8150,9 @@
     "updated_at": 1796256711.5936198
   },
   "仮面ライダー コブラ男RAH220 26メディコムトイ": {
-    "median_price": 4696,
-    "sample_count": 7,
-    "updated_at": 1796256729.773905
+    "median_price": 4700,
+    "sample_count": 2,
+    "updated_at": 1796406516.728231
   },
   "仮面ライダー新1号 ビッグマスク賞 一番くじ 仮面ライダー": {
     "median_price": null,
@@ -8745,9 +8745,9 @@
     "updated_at": 1796282876.6826363
   },
   "S.H.Figuarts 仮面ライダー電王 ライナーフォーム": {
-    "median_price": 5400,
+    "median_price": 5250,
     "sample_count": 35,
-    "updated_at": 1796282880.5516806
+    "updated_at": 1796406521.3413167
   },
   "ライダーマスクコレクション 仮面ライダーアギト 4点セット": {
     "median_price": null,
@@ -9315,9 +9315,9 @@
     "updated_at": 1796310890.4210672
   },
   "仮面ライダー BLACK RX マシン": {
-    "median_price": 3000,
-    "sample_count": 33,
-    "updated_at": 1796310897.5498624
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406503.6315508
   },
   "S.H.フィギュアーツ 仮面ライダーアギト バーニングフォーム": {
     "median_price": 10000,
@@ -12073,5 +12073,110 @@
     "median_price": 11300,
     "sample_count": 9,
     "updated_at": 1796402977.5195584
+  },
+  "レッドバロン 世界の名車シリーズ Vol.22 モトグッチ850": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406460.0530882
+  },
+  "仮面ライダーデフォルメクス ファイズ ブラスターフォーム 一番くじ": {
+    "median_price": 1500,
+    "sample_count": 7,
+    "updated_at": 1796406466.8536184
+  },
+  "CONVERGE 仮面ライダークウガ アルティメットフォーム シークレット": {
+    "median_price": 2480,
+    "sample_count": 14,
+    "updated_at": 1796406480.836887
+  },
+  "ポケット番くじ 仮面ライダーシリーズ Bセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406486.4935043
+  },
+  "仮面ライダーゼッツ一番くじＢ賞": {
+    "median_price": 6000,
+    "sample_count": 34,
+    "updated_at": 1796406496.9329348
+  },
+  "S.H.Figuarts 仮面ライダーオーズ タマシーコンボ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406509.988711
+  },
+  "S.H.Figuarts 仮面ライダーフォーゼ コズミックステイツ": {
+    "median_price": 5999,
+    "sample_count": 28,
+    "updated_at": 1796406534.816381
+  },
+  "Figure-rise Standard 仮面ライダーファイズ ブラスター": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406539.2486484
+  },
+  "開封 S.H.Figuarts 仮面ライダー電王 超クライマックスフォーム": {
+    "median_price": 5257,
+    "sample_count": 16,
+    "updated_at": 1796406545.9903088
+  },
+  "掌動-XX 仮面ライダー BLACK SUN": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406551.54378
+  },
+  "品 掌動-XX 仮面ライダー02 1BOX": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796406558.4553592
+  },
+  "品 SHODO-O 仮面ライダー11 1BOX": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406563.5652828
+  },
+  "仮面ライダー コンバージ カブト ガタック": {
+    "median_price": 4100,
+    "sample_count": 25,
+    "updated_at": 1796406570.0052338
+  },
+  "S.H.Figarts 仮面ライダーガッチャード ゴルドラッシュ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406584.0374708
+  },
+  "一番くじ 仮面ライダーディケイド ビッグマスク賞 2種セット": {
+    "median_price": 7375,
+    "sample_count": 2,
+    "updated_at": 1796406596.3134959
+  },
+  "S.H.Figuarts 仮面ライダーゼロツー 公式交換ボディ付き 開封品": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796406604.1815832
+  },
+  "4種セット S.H.Figuarts ウィザード フレイムドラゴン": {
+    "median_price": 17078,
+    "sample_count": 23,
+    "updated_at": 1796406611.1313293
+  },
+  "S.H.Figuarts グランドジオウ 平成ジェネレーションズエディション": {
+    "median_price": 14000,
+    "sample_count": 35,
+    "updated_at": 1796406625.9477036
+  },
+  "S.H.Figuarts 仮面ライダーBLACK RX": {
+    "median_price": 8000,
+    "sample_count": 35,
+    "updated_at": 1796406629.822913
+  },
+  "ポピー GB-03 超合金 BFJ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406643.820948
+  },
+  "S.H.Figuarts 真骨彫製法 シンケンレッド": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796406651.5428174
   }
 }
