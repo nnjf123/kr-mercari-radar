@@ -890,9 +890,9 @@
     "updated_at": 1795992362.256335
   },
   "S.H.Figuarts 仮面ライダーギーツIX": {
-    "median_price": 16666,
-    "sample_count": 35,
-    "updated_at": 1795992366.6036866
+    "median_price": 16844,
+    "sample_count": 34,
+    "updated_at": 1796414322.7126386
   },
   "装動 仮面ライダーガヴ ベイク ビターガヴ": {
     "median_price": null,
@@ -1202,7 +1202,7 @@
   "プラモデル Figure-rise Standard 仮面ライダークウガ": {
     "median_price": 5620,
     "sample_count": 32,
-    "updated_at": 1796004129.0849369
+    "updated_at": 1796414275.0545938
   },
   "品 HDM創絶 仮面ライダー 平成ジェネレーションズ": {
     "median_price": null,
@@ -7795,9 +7795,9 @@
     "updated_at": 1796235284.8431206
   },
   "仮面ライダーマイス 一番くじ A賞フィギュア": {
-    "median_price": 5000,
+    "median_price": 5100,
     "sample_count": 35,
-    "updated_at": 1796235289.6934283
+    "updated_at": 1796414238.8404155
   },
   "S.H.Figuarts 真骨彫モモタロス 開封品": {
     "median_price": 6650,
@@ -8250,9 +8250,9 @@
     "updated_at": 1796256862.6786792
   },
   "一番くじ 仮面ライダーゼッツエクスドリーム ラストワン賞": {
-    "median_price": 17000,
+    "median_price": 16500,
     "sample_count": 35,
-    "updated_at": 1796256869.0021665
+    "updated_at": 1796414317.0434718
   },
   "S.H.Figuarts トガヒミコ ヒロアカ トガ": {
     "median_price": null,
@@ -12298,5 +12298,75 @@
     "median_price": 17949,
     "sample_count": 34,
     "updated_at": 1796410176.127261
+  },
+  "仮面ライダー マスクコレクション 4体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796414221.8593435
+  },
+  "装動 仮面ライダーディケイド コンプリートフォーム21 オプションセット": {
+    "median_price": 2700,
+    "sample_count": 7,
+    "updated_at": 1796414228.4569385
+  },
+  "装着変身 GD-83 仮面ライダーベルデ": {
+    "median_price": 2070,
+    "sample_count": 6,
+    "updated_at": 1796414235.094575
+  },
+  "仮面ライダー龍騎 装着変身EX ミラーモンスターズ01 ギガゼール欠品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796414243.0285044
+  },
+  "真骨彫 仮面ライダー新1号 通常版": {
+    "median_price": 7000,
+    "sample_count": 2,
+    "updated_at": 1796414253.1177876
+  },
+  "S.H.Figuarts トリガーダーク": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796414260.217385
+  },
+  "S.H.Figuarts 仮面ライダークロノス": {
+    "median_price": 7525,
+    "sample_count": 34,
+    "updated_at": 1796414266.5257354
+  },
+  "一番くじ 仮面ライダーリバイス DEFORME X": {
+    "median_price": 2366,
+    "sample_count": 34,
+    "updated_at": 1796414271.2830713
+  },
+  "真骨彫 鎧武 オレンジアームズ": {
+    "median_price": 9130,
+    "sample_count": 35,
+    "updated_at": 1796414280.4551818
+  },
+  "真骨彫 アギト グランドフォーム 25th": {
+    "median_price": 9500,
+    "sample_count": 35,
+    "updated_at": 1796414284.2111325
+  },
+  "S.H.Figuarts ガンマ2号 ドラゴンボール超 フィギュア": {
+    "median_price": 14499,
+    "sample_count": 32,
+    "updated_at": 1796414289.1326456
+  },
+  "真骨彫 クウガ マイティフォーム 通常版": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796414299.7857528
+  },
+  "S.H.Figuarts 孫悟空 龍-40周年Edition-": {
+    "median_price": 12300,
+    "sample_count": 35,
+    "updated_at": 1796414305.8943481
+  },
+  "真骨彫 ディケイド 50th Anniversary": {
+    "median_price": 17050,
+    "sample_count": 35,
+    "updated_at": 1796414312.6708243
   }
 }
