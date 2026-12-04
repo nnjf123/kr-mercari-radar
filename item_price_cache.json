@@ -310,9 +310,9 @@
     "updated_at": 1796325546.1526036
   },
   "アルティメットソリッド ザ・ダークヒーローズ2 仮面ライダーリュウガ": {
-    "median_price": 3540,
-    "sample_count": 12,
-    "updated_at": 1796273961.9179583
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796420517.9139175
   },
   "シャドームーン フィギュアセット": {
     "median_price": 3780,
@@ -8767,7 +8767,7 @@
   "フィギュア 仮面ライダー電王 超クライマックスフォーム": {
     "median_price": 5000,
     "sample_count": 30,
-    "updated_at": 1796282911.674135
+    "updated_at": 1796420568.5007799
   },
   "S1206 S.H.Figuarts 仮面ライダー鎧武 パインアームズ": {
     "median_price": null,
@@ -12433,5 +12433,75 @@
     "median_price": 14750,
     "sample_count": 4,
     "updated_at": 1796417402.538799
+  },
+  "仮面ライダー バイオライダー 超合金": {
+    "median_price": 2980,
+    "sample_count": 9,
+    "updated_at": 1796420524.6697147
+  },
+  "N1122-05 仮面ライダー フィギュア ワールドコレクタブル": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796420531.8702853
+  },
+  "仮面ライダー エターナル アクセルブースター ワーコレ": {
+    "median_price": 3780,
+    "sample_count": 15,
+    "updated_at": 1796420538.7321994
+  },
+  "一番くじ 仮面ライダーディケイド デフォルメフィギュア コンプリートフォーム": {
+    "median_price": 1699,
+    "sample_count": 19,
+    "updated_at": 1796420549.5332887
+  },
+  "SIC仮面ライダーアギト アナザーアギト": {
+    "median_price": 3565,
+    "sample_count": 8,
+    "updated_at": 1796420556.8444881
+  },
+  "S.H.Figuarts 仮面ライダーバース CLAWs SETセット": {
+    "median_price": 7274,
+    "sample_count": 26,
+    "updated_at": 1796420561.4084105
+  },
+  "Figure-rise Standard 仮面ライダーブレイド": {
+    "median_price": 3823,
+    "sample_count": 28,
+    "updated_at": 1796420574.6441462
+  },
+  "仮面ライダー コンバージ まとめ売り": {
+    "median_price": 3100,
+    "sample_count": 32,
+    "updated_at": 1796420581.1989424
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダー響鬼 20th": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796420585.4856474
+  },
+  "S.H.Figuarts 仮面ライダーナーゴ フィーバービートフォーム": {
+    "median_price": 7527,
+    "sample_count": 34,
+    "updated_at": 1796420591.964332
+  },
+  "元祖SDガンダムワールド サイコガンダム 21": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796420597.4017003
+  },
+  "S.H.Figuarts 仮面ライダービルド ジーニアスフォーム フィギュアーツ": {
+    "median_price": 11899,
+    "sample_count": 32,
+    "updated_at": 1796420601.9728591
+  },
+  "SHODO-X 仮面ライダー電王 イマジン 4体セット": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796420607.7186384
+  },
+  "新骨彫 仮面ライダーファイズ Night Color": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796420611.7930694
   }
 }
