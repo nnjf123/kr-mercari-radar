@@ -735,9 +735,9 @@
     "updated_at": 1795989175.478577
   },
   "装動ゼロワンAI03 仮面ライダー滅スティングスコーピオン": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1795989183.171814
+    "median_price": 5300,
+    "sample_count": 22,
+    "updated_at": 1796424203.1764412
   },
   "装動仮面ライダーゼロワン 仮面ライダー迅フライングファルコン": {
     "median_price": null,
@@ -812,7 +812,7 @@
   "装動リバイス 仮面ライダーリバイ バリットレックスゲノム": {
     "median_price": 1333,
     "sample_count": 3,
-    "updated_at": 1795992273.3663816
+    "updated_at": 1796424193.4215038
   },
   "SMP 蒼き流星SPTレイズナー Vol.3 ガッシュラン": {
     "median_price": 4829,
@@ -3137,7 +3137,7 @@
   "SO-DO CHRONICLE 仮面ライダーG3 アギト": {
     "median_price": 4500,
     "sample_count": 35,
-    "updated_at": 1796047109.7609549
+    "updated_at": 1796424264.6843998
   },
   "S.H.Figuarts ユースタス・キッド 布製 コート": {
     "median_price": 9200,
@@ -3982,7 +3982,7 @@
   "フィギュアーツ 仮面ライダーギャレン ジャックフォーム プレミアム": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796067638.06125
+    "updated_at": 1796424256.914253
   },
   "フィギュアーツ 仮面ライダーブレイド ジャックフォーム": {
     "median_price": 7000,
@@ -9617,7 +9617,7 @@
   "フィギュア アートワークスモンスターズ IMAGIN genetic": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796333187.8347807
+    "updated_at": 1796424241.668939
   },
   "アートワークスモンスターズ 仮面ライダー555 ウルフオルフェノク": {
     "median_price": null,
@@ -12503,5 +12503,115 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796420611.7930694
+  },
+  "仮面ライダーコンバージ 仮面ライダーファイズ デフォルメフィギュア": {
+    "median_price": 1517,
+    "sample_count": 18,
+    "updated_at": 1796424213.8387356
+  },
+  "ポピー ポピニカ スーパーカーダッシュ PB-38": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424224.1998353
+  },
+  "装動 仮面ライダーブレイズ タテガミ氷獣戦記 2箱セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424234.5685437
+  },
+  "仮面ライダーコンバージ オートバジン": {
+    "median_price": 1790,
+    "sample_count": 19,
+    "updated_at": 1796424249.3791287
+  },
+  "フィギュアーツ 仮面ライダー鎧武 ジンバーレモンアームズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424271.0807393
+  },
+  "仮面ライダー デストロン戦闘員 RAH220 17": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424277.8981645
+  },
+  "S.H.Figuarts リブラ・ゾディアーツ": {
+    "median_price": 4070,
+    "sample_count": 19,
+    "updated_at": 1796424284.451463
+  },
+  "S.H.Figuarts レオ・ゾディアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424291.3695545
+  },
+  "仮面ライダーギーツ ブーストマークII レーザーブースト リボルブチェンジ": {
+    "median_price": 5392,
+    "sample_count": 24,
+    "updated_at": 1796424297.8124583
+  },
+  "S.H.Figuarts サジタリウス・ゾディアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424305.7101755
+  },
+  "1 72 VF-25F スーパーメサイアバルキリー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424312.1478534
+  },
+  "一番くじ 仮面ライダー A賞 ガヴ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424318.2508557
+  },
+  "とさま様 リクエスト 2点 まとめ商品": {
+    "median_price": 2565,
+    "sample_count": 28,
+    "updated_at": 1796424325.103062
+  },
+  "S.H.Figuarts 仮面ライダー本郷猛 フィギュア": {
+    "median_price": 15200,
+    "sample_count": 34,
+    "updated_at": 1796424333.128739
+  },
+  "仮面ライダー マイス 一番くじ フィギュア": {
+    "median_price": 5999,
+    "sample_count": 33,
+    "updated_at": 1796424337.3812401
+  },
+  "仮面ライダー オール平成ライダー 缶バッジ 全19種": {
+    "median_price": 4980,
+    "sample_count": 3,
+    "updated_at": 1796424343.2749732
+  },
+  "TAF 仮面ライダーティグル 重塗装 リペイント": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424351.0462759
+  },
+  "仮面ライダーガヴ 装動 フィギュア まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796424357.6021154
+  },
+  "S.H.フィギュアーツ 仮面ライダーエボル ブラックホールフォーム": {
+    "median_price": 11300,
+    "sample_count": 33,
+    "updated_at": 1796424364.4185493
+  },
+  "S.H.Figuarts 仮面ライダーヴァレン フラッペカスタム": {
+    "median_price": 10500,
+    "sample_count": 27,
+    "updated_at": 1796424371.393177
+  },
+  "S.H.Figuarts IMIT-ULTRAMAN": {
+    "median_price": 9777,
+    "sample_count": 11,
+    "updated_at": 1796424376.3141081
+  },
+  "S.H.フィギュアーツ 仮面ライダーギーツⅨ": {
+    "median_price": 16666,
+    "sample_count": 35,
+    "updated_at": 1796424384.3887727
   }
 }
