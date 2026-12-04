@@ -1310,9 +1310,9 @@
     "updated_at": 1796007574.308909
   },
   "S.H.Figuarts 仮面ライダーファイズ": {
-    "median_price": 10114,
-    "sample_count": 32,
-    "updated_at": 1796007579.7601447
+    "median_price": 12270,
+    "sample_count": 34,
+    "updated_at": 1796410132.6346734
   },
   "ガンプラ 4種セット アッガイ ズゴック": {
     "median_price": null,
@@ -3955,9 +3955,9 @@
     "updated_at": 1796062912.001653
   },
   "S.H.Figuarts 仮面ライダー1号 本郷猛 THE": {
-    "median_price": 15200,
+    "median_price": 15480,
     "sample_count": 35,
-    "updated_at": 1796062921.7757578
+    "updated_at": 1796410161.8634682
   },
   "S.I.C.匠魂 Vol.9 仮面ライダー2号 単品": {
     "median_price": null,
@@ -4612,7 +4612,7 @@
   "ライダーマスクコレクション発光４個仮面ライダーブレイドキングフォーム他": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796093966.3504565
+    "updated_at": 1796410067.0406616
   },
   "HG HGCORE DG仮面ライダー５個": {
     "median_price": null,
@@ -12178,5 +12178,125 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796406651.5428174
+  },
+  "仮面ライダーデフォルメクス 鎧武 極アームズ 一番くじ": {
+    "median_price": 1524,
+    "sample_count": 4,
+    "updated_at": 1796410042.0959754
+  },
+  "装動 SO-DO 仮面ライダー フィギュア8個セット": {
+    "median_price": 1400,
+    "sample_count": 32,
+    "updated_at": 1796410045.7280052
+  },
+  "仮面ライダーリバイスキッズキャップ帽子ブラック週末セール": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796410052.014845
+  },
+  "仮面ライダーウィザード インフィニティー デフォルメ 一番くじ": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796410058.281612
+  },
+  "装動 仮面ライダーギーツ タイクーン エントリーレイズフォームA": {
+    "median_price": 6781,
+    "sample_count": 6,
+    "updated_at": 1796410062.9174833
+  },
+  "S.H.Figuarts 仮面ライダー3号": {
+    "median_price": 5610,
+    "sample_count": 34,
+    "updated_at": 1796410074.390681
+  },
+  "S.H.Figuarts クレイドールドーパント 仮面ライダーW": {
+    "median_price": 3500,
+    "sample_count": 9,
+    "updated_at": 1796410080.7284899
+  },
+  "S.H.Figuarts ウェザー・ドーパント 仮面ライダーW": {
+    "median_price": 3500,
+    "sample_count": 30,
+    "updated_at": 1796410084.651169
+  },
+  "マスコレプレミアム ショッカーライダー No.2 to": {
+    "median_price": 6725,
+    "sample_count": 2,
+    "updated_at": 1796410090.6175773
+  },
+  "食玩 トレーディングフィギュア 全6種セット HDM創絶": {
+    "median_price": 5109,
+    "sample_count": 15,
+    "updated_at": 1796410095.0734723
+  },
+  "真骨彫 クウガ マイティフォーム ディケイドVer.": {
+    "median_price": 9000,
+    "sample_count": 35,
+    "updated_at": 1796410100.5473542
+  },
+  "装動クロニクル 仮面ライダーファム ブランウイング セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796410104.333989
+  },
+  "S.H.Figuarts 灰廻航一 ヴィジランテ -ヒロアカILLEGALS-": {
+    "median_price": 7240,
+    "sample_count": 6,
+    "updated_at": 1796410111.7960844
+  },
+  "学級王ヤマザキ ウンチシューター ハイぶりっとコンボ1 プラモデル": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796410115.9247584
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーカリバー ジャオウドラゴン": {
+    "median_price": 9000,
+    "sample_count": 33,
+    "updated_at": 1796410123.2517653
+  },
+  "PB03 -FFR W-同時購入セット": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796410129.043784
+  },
+  "真骨彫 ファイズ 限定スリーブ付き": {
+    "median_price": 19750,
+    "sample_count": 6,
+    "updated_at": 1796410138.6472576
+  },
+  "アクロバッター 仮面ライダーBLACK RX": {
+    "median_price": 9064,
+    "sample_count": 34,
+    "updated_at": 1796410142.7316937
+  },
+  "S.H.Figuarts 仮面ライダーオーズ タトバ コンボ": {
+    "median_price": 4070,
+    "sample_count": 35,
+    "updated_at": 1796410147.0088825
+  },
+  "一番くじ 仮面ライダーマイス ゼッツ ラストワン賞": {
+    "median_price": 16900,
+    "sample_count": 35,
+    "updated_at": 1796410153.2316947
+  },
+  "S.H.Figuarts 仮面ライダーサガ": {
+    "median_price": 16420,
+    "sample_count": 32,
+    "updated_at": 1796410157.5506923
+  },
+  "S.H.Figuarts フィギュアーツ 仮面ライダーギーツⅨ": {
+    "median_price": 16666,
+    "sample_count": 35,
+    "updated_at": 1796410166.5840151
+  },
+  "真骨彫 仮面ライダーキバ キバフォーム": {
+    "median_price": 15800,
+    "sample_count": 27,
+    "updated_at": 1796410170.9810596
+  },
+  "S.H.Figuarts 仮面ライダーギーツIX 付き": {
+    "median_price": 17949,
+    "sample_count": 34,
+    "updated_at": 1796410176.127261
   }
 }
