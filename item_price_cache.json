@@ -410,9 +410,9 @@
     "updated_at": 1795973187.7019236
   },
   "トレーディングフィギュア 仮面ライダーアマゾン アルティメットソリッド 仮面ライダー2": {
-    "median_price": 5124,
-    "sample_count": 4,
-    "updated_at": 1796093912.7378325
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378205.5259368
   },
   "トレーディングフィギュア デネブイマジン Motion Revive": {
     "median_price": null,
@@ -1890,9 +1890,9 @@
     "updated_at": 1796016365.0071619
   },
   "フィギュア S.H.Figuarts ハリケーン 仮面ライダーV3": {
-    "median_price": 12999,
+    "median_price": 13400,
     "sample_count": 34,
-    "updated_at": 1796016371.5229177
+    "updated_at": 1796378442.284517
   },
   "食玩 トレーディングフィギュア 全6種セット SHODO-X": {
     "median_price": null,
@@ -2075,9 +2075,9 @@
     "updated_at": 1796021801.7082632
   },
   "装動 仮面ライダーゼッツ AGT1 12個セット": {
-    "median_price": 4200,
-    "sample_count": 7,
-    "updated_at": 1796021808.820204
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378280.021135
   },
   "メディコム・トイ RAH220 仮面ライダーV3 デストロン戦闘員": {
     "median_price": 3600,
@@ -2095,14 +2095,14 @@
     "updated_at": 1796021828.6905575
   },
   "Figure-rise Standard 仮面ライダーW ファングジョーカー": {
-    "median_price": 3557,
-    "sample_count": 35,
-    "updated_at": 1796021836.1638002
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378320.9016378
   },
   "装動 仮面ライダーマイス EGZ1 Feat.装動": {
-    "median_price": 3499,
+    "median_price": 2980,
     "sample_count": 31,
-    "updated_at": 1796021842.5870152
+    "updated_at": 1796378212.228593
   },
   "S.H.Figuarts クウガ ライジングアルティメット ダークアイズ": {
     "median_price": null,
@@ -3892,7 +3892,7 @@
   "トレーディングフィギュア 桐矢京介変身体 Motion Revive": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796282795.176042
+    "updated_at": 1796378191.858172
   },
   "仮面ライダーコンバージ 19 キックホッパー パンチホッパー": {
     "median_price": 1219,
@@ -4495,9 +4495,9 @@
     "updated_at": 1796178740.1740983
   },
   "フィギュア 仮面ライダーシーカー MOVIEバトルロワイヤルセット 仮面ライダーギーツ": {
-    "median_price": 4620,
-    "sample_count": 11,
-    "updated_at": 1796256674.3670118
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378435.9875169
   },
   "フィギュア 仮面ライダーオーズ タジャドルコンボ 仮面ライダーOOO": {
     "median_price": 9773,
@@ -4695,9 +4695,9 @@
     "updated_at": 1796094106.4298606
   },
   "フィギュア S.H.Figuarts 仮面ライダードライブ タイプスピード": {
-    "median_price": 5139,
-    "sample_count": 34,
-    "updated_at": 1796282948.8460407
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378359.2815714
   },
   "S.I.C.仮面ライダー アマゾン ジャングラー": {
     "median_price": 6750,
@@ -5247,7 +5247,7 @@
   "プラモデル Figure-rise Standard 仮面ライダー響鬼": {
     "median_price": 3280,
     "sample_count": 32,
-    "updated_at": 1796119541.214587
+    "updated_at": 1796378234.3905785
   },
   "S.H.フィギュアーツ 仮面ライダーギーツ エントリーレイズフォーム": {
     "median_price": 7262,
@@ -5535,9 +5535,9 @@
     "updated_at": 1796282965.4387295
   },
   "一番くじ 仮面ライダーマイス ゼッツ A賞": {
-    "median_price": 7999,
+    "median_price": 6499,
     "sample_count": 34,
-    "updated_at": 1796249580.6430051
+    "updated_at": 1796378403.181875
   },
   "装動 仮面ライダーマイス 仮面ライダーダット A・Bセット": {
     "median_price": 1622,
@@ -6165,9 +6165,9 @@
     "updated_at": 1796163858.4863753
   },
   "一番くじ 仮面ライダーゼロワン -REAL HEROES-": {
-    "median_price": 2296,
-    "sample_count": 32,
-    "updated_at": 1796163877.3854675
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378240.4728913
   },
   "メディコムトイ 仮面ライダー フィギュア RAH": {
     "median_price": 11740,
@@ -7440,9 +7440,9 @@
     "updated_at": 1796310617.1364837
   },
   "フィギュア 仮面ライダーW サイクロンジョーカー 仮面ライダーW": {
-    "median_price": 9000,
-    "sample_count": 23,
-    "updated_at": 1796220098.5550544
+    "median_price": 9065,
+    "sample_count": 22,
+    "updated_at": 1796378178.0815501
   },
   "フィギュア キバーラ 仮面ライダーディケイド 仮面ライダーシリーズ": {
     "median_price": 2280,
@@ -7682,7 +7682,7 @@
   "装動 仮面ライダージオウ RIDE2セット": {
     "median_price": 1155,
     "sample_count": 14,
-    "updated_at": 1796228607.6491141
+    "updated_at": 1796378230.0740252
   },
   "QUICK BUILDERS 仮面ライダービルド ラビットタンクフォーム": {
     "median_price": 1800,
@@ -7730,9 +7730,9 @@
     "updated_at": 1796228688.8641484
   },
   "仮面ライダーカブト 装着変身 超合金GE-04": {
-    "median_price": 3500,
-    "sample_count": 7,
-    "updated_at": 1796228694.0763817
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378302.1435463
   },
   "ライダーマスクコレクション 2種セット": {
     "median_price": 1999,
@@ -7855,9 +7855,9 @@
     "updated_at": 1796235363.6865423
   },
   "S.H.Figuarts 仮面ライダーカブト ライダーフォーム": {
-    "median_price": 12500,
-    "sample_count": 31,
-    "updated_at": 1796235388.4364362
+    "median_price": 11749,
+    "sample_count": 30,
+    "updated_at": 1796378450.0604541
   },
   "S.H.Figuarts 第1バッタオーグ 仮面ライダー": {
     "median_price": 10200,
@@ -10833,5 +10833,155 @@
     "median_price": 6840,
     "sample_count": 7,
     "updated_at": 1796374072.8877997
+  },
+  "仮面ライダー ワーコレ 5体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378170.9577775
+  },
+  "フィギュア SOFVICS 仮面ライダーゼロツー 一番くじ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378184.4595246
+  },
+  "SO-DO CHRONICLE 響鬼 威吹鬼": {
+    "median_price": 2847,
+    "sample_count": 33,
+    "updated_at": 1796378198.4157896
+  },
+  "掌動駆 SHODO-X 仮面ライダー2 オートバジン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378218.1844122
+  },
+  "品 一番くじ 機動戦士ガンダム A賞": {
+    "median_price": 4666,
+    "sample_count": 35,
+    "updated_at": 1796378224.2457845
+  },
+  "一番くじ 仮面ライダーセイバー NO.03 B賞・G賞・ラストワン賞": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378247.539203
+  },
+  "ぬいぐるみ キーチェーンマスコット マイス リド": {
+    "median_price": 3222,
+    "sample_count": 27,
+    "updated_at": 1796378255.5664904
+  },
+  "フィギュア RAH220 仮面ライダー旧1号 仮面ライダー": {
+    "median_price": 3000,
+    "sample_count": 33,
+    "updated_at": 1796378261.2347894
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーバルカン シューティングウルフ": {
+    "median_price": 4840,
+    "sample_count": 35,
+    "updated_at": 1796378265.2703602
+  },
+  "仮面ライダー 掌動 勇動 装動": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378273.545148
+  },
+  "12 3削除 最安値HG 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378286.4986544
+  },
+  "フィギュア S.H.Figuarts アポロガイスト 仮面ライダーX": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378295.4311087
+  },
+  "フィギュア S.H.Figuarts 秋月信彦 仮面ライダーBLACK": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378308.6091337
+  },
+  "トレーディングフィギュア 仮面ライダー2号 Motion Revive": {
+    "median_price": 1480,
+    "sample_count": 3,
+    "updated_at": 1796378315.5108268
+  },
+  "ザ・ライダーマシン 仮面ライダー 旧1号 旧2号": {
+    "median_price": 3000,
+    "sample_count": 19,
+    "updated_at": 1796378327.980139
+  },
+  "s.h.フィギュアーツ 絶狼 ゼロ": {
+    "median_price": 8000,
+    "sample_count": 33,
+    "updated_at": 1796378335.580205
+  },
+  "フィギュア S.H.Figuarts 南光太郎 仮面ライダーBLACK": {
+    "median_price": 7100,
+    "sample_count": 33,
+    "updated_at": 1796378340.3326123
+  },
+  "仮面ライダービルド コンバージ デフォルメフィギュア 9体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378348.090569
+  },
+  "仮面ライダー一番くじ まとめ": {
+    "median_price": 2800,
+    "sample_count": 25,
+    "updated_at": 1796378355.1803322
+  },
+  "デジタルグレード 仮面ライダー1 ブラック将軍": {
+    "median_price": 5080,
+    "sample_count": 11,
+    "updated_at": 1796378367.0557468
+  },
+  "SPIRITS S.H.Figuarts シン・仮面ライダー サイクロン号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378375.0628774
+  },
+  "フィギュア S.H.Figuarts バトルホッパー 仮面ライダーBLACK": {
+    "median_price": 9130,
+    "sample_count": 33,
+    "updated_at": 1796378381.3035674
+  },
+  "SPIRITS S.H.Figuarts 仮面ライダーエグゼイド 檀黎斗神": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378391.0646744
+  },
+  "SO-DO CHRONICLE 仮面ライダーオーズ コンボチェンジ": {
+    "median_price": 2800,
+    "sample_count": 21,
+    "updated_at": 1796378397.450224
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーBLACK SUN": {
+    "median_price": 8030,
+    "sample_count": 30,
+    "updated_at": 1796378407.628823
+  },
+  "SPIRITS S.H.Figuarts 仮面ライダーガッチャード ゴルドダッシュ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378415.1827295
+  },
+  "S.H.Figuarts 鳥人戦隊ジェットマン レッドホーク ブラックコンドル": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378421.8219056
+  },
+  "S.H.Figuarts ハードボイルダー 風都探偵アニメ化記念": {
+    "median_price": 9000,
+    "sample_count": 31,
+    "updated_at": 1796378428.9085753
+  },
+  "S.H.Figuarts ライオトルーパー 3体セット": {
+    "median_price": 24400,
+    "sample_count": 4,
+    "updated_at": 1796378454.6799216
+  },
+  "仮面ライダーカイザGLOWING STAGE SET": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796378459.739455
   }
 }
