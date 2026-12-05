@@ -1362,7 +1362,7 @@
   "ダンボール戦機 ハイパーファンクション ルシファー ジャンク": {
     "median_price": 7150,
     "sample_count": 14,
-    "updated_at": 1796007645.3755975
+    "updated_at": 1796491706.549775
   },
   "デジモンギャザリング 4個セット": {
     "median_price": null,
@@ -3580,9 +3580,9 @@
     "updated_at": 1796054763.5915978
   },
   "仮面ライダー第2号 シン・仮面ライダー 英雄勇像 仮面ライダー第2号": {
-    "median_price": 2800,
+    "median_price": 2799,
     "sample_count": 33,
-    "updated_at": 1796054770.2629683
+    "updated_at": 1796491702.2171438
   },
   "仮面ライダー電王 ソードフォーム イメージカラー 仮面ライダー電王": {
     "median_price": 10978,
@@ -9157,7 +9157,7 @@
   "クリスマスプレゼントおもちゃセット ウルトラマン他40点": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796310622.9421022
+    "updated_at": 1796491678.8990517
   },
   "仮面ライダーゼッツ フィギュア コンバージ": {
     "median_price": 1250,
@@ -11410,9 +11410,9 @@
     "updated_at": 1796390300.2218583
   },
   "一番くじ 仮面ライダーマイス ゼッツ D賞": {
-    "median_price": 2400,
+    "median_price": 2500,
     "sample_count": 35,
-    "updated_at": 1796390321.7666934
+    "updated_at": 1796491693.722421
   },
   "仮面ライダークウガ 変身セット": {
     "median_price": 2000,
@@ -11562,7 +11562,7 @@
   "SIC 仮面ライダープ マゾン SICL": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796390545.9933157
+    "updated_at": 1796491738.0278587
   },
   "S.H.Figuarts 仮面ライダー1号 桜島Ver栄光の昭和ライダー": {
     "median_price": 8150,
@@ -15468,5 +15468,80 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796488609.1171653
+  },
+  "一番くじ 仮面ライダー ワールドコレクタブルフィギュア I賞": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796491672.6147223
+  },
+  "SIC匠魂 仮面ライダーなど": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796491687.453085
+  },
+  "スーパーロボット超合金 ガオガイガー 勝利の鍵セット2": {
+    "median_price": 5600,
+    "sample_count": 19,
+    "updated_at": 1796491698.0193727
+  },
+  "ハイパーファンクション LBX ルシファー 素組み": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796491713.2983425
+  },
+  "海洋堂 レガシー・オブ・リボルテック ARL-99 ヘルダイバー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796491719.9559345
+  },
+  "仮面ライダーブラック 超合金 フィギュア": {
+    "median_price": 5980,
+    "sample_count": 31,
+    "updated_at": 1796491726.8583694
+  },
+  "一番くじ 仮面ライダー オーズ ダブル": {
+    "median_price": 1780,
+    "sample_count": 30,
+    "updated_at": 1796491733.4842563
+  },
+  "フィギュアーツ真骨彫に使用可仮面ライダークウガ発光ヘッド 赤目マイティ用": {
+    "median_price": 9800,
+    "sample_count": 4,
+    "updated_at": 1796491747.1750839
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーアギト 25th": {
+    "median_price": 9540,
+    "sample_count": 34,
+    "updated_at": 1796491753.0210495
+  },
+  "1 6リアルアクションヒーローズ 仮面ライダーアギト 津上翔一": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796491759.7797801
+  },
+  "S.H.Figuarts 仮面ライダーグランドジオウ": {
+    "median_price": 13800,
+    "sample_count": 35,
+    "updated_at": 1796491767.8679914
+  },
+  "仮面ライダー 一番くじ フィギュア 3体セット": {
+    "median_price": 3750,
+    "sample_count": 33,
+    "updated_at": 1796491771.8390882
+  },
+  "S.H.Figuarts 仮面ライダーガヴ ポッピングミフォーム おカシセット": {
+    "median_price": 12999,
+    "sample_count": 35,
+    "updated_at": 1796491779.3365746
+  },
+  "S.H.Figuarts 仮面ライダーカイザ 品": {
+    "median_price": 15000,
+    "sample_count": 35,
+    "updated_at": 1796491783.9395177
+  },
+  "アートワークスモンスターズ ン・ダグバ・ゼバ ダグバ 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796491787.6141622
   }
 }
