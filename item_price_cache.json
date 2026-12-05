@@ -890,9 +890,9 @@
     "updated_at": 1795992362.256335
   },
   "S.H.Figuarts 仮面ライダーギーツIX": {
-    "median_price": 16844,
+    "median_price": 16683,
     "sample_count": 34,
-    "updated_at": 1796414322.7126386
+    "updated_at": 1796501772.7065847
   },
   "装動 仮面ライダーガヴ ベイク ビターガヴ": {
     "median_price": null,
@@ -15638,5 +15638,25 @@
     "median_price": 12890,
     "sample_count": 33,
     "updated_at": 1796498424.9045572
+  },
+  "装着変身 仮面ライダークウガ アメイジングマイティフォーム 香港版": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796501746.094099
+  },
+  "デュラララ 2 一番くじダブルチャンスキャンペーン当選品セルティフィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796501753.3100712
+  },
+  "SPIRITS S.H.Figuarts 仮面ライダーエグゼイド 仮面ライダーレーザー": {
+    "median_price": 8233,
+    "sample_count": 3,
+    "updated_at": 1796501761.5268872
+  },
+  "S.H.Figuarts 真骨頂製法 ライダーマン ・": {
+    "median_price": 6000,
+    "sample_count": 3,
+    "updated_at": 1796501767.7105482
   }
 }
