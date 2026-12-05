@@ -422,7 +422,7 @@
   "モーションリヴァイヴ4 仮面ライダー斬鬼 響鬼 フィギュア": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796212452.4816523
+    "updated_at": 1796498348.1195683
   },
   "shodo 仮面ライダー 本郷猛": {
     "median_price": 2100,
@@ -3790,9 +3790,9 @@
     "updated_at": 1796058547.385686
   },
   "一番くじ ラストワン賞 仮面ライダー1号 サイクロン号": {
-    "median_price": 5761,
-    "sample_count": 13,
-    "updated_at": 1796058552.4778051
+    "median_price": 5824,
+    "sample_count": 14,
+    "updated_at": 1796498375.2707937
   },
   "S.H.Figuarts 仮面ライダーディープスペクター 仮面ライダーゴースト 限定": {
     "median_price": 5870,
@@ -12000,9 +12000,9 @@
     "updated_at": 1796402869.9713213
   },
   "Figure-rise Standard 仮面ライダー アギト": {
-    "median_price": 4100,
+    "median_price": 4000,
     "sample_count": 34,
-    "updated_at": 1796402878.616817
+    "updated_at": 1796498362.3288352
   },
   "新世紀エヴァンゲリオン ボールペン フィギュア 初号機": {
     "median_price": null,
@@ -12067,7 +12067,7 @@
   "フィギュア RAH 仮面ライダー旧1号 仮面ライダー": {
     "median_price": 3500,
     "sample_count": 29,
-    "updated_at": 1796402971.6122093
+    "updated_at": 1796498401.833788
   },
   "ミラーモンスターズ01 装着変身EX 仮面ライダー龍騎 品": {
     "median_price": 11300,
@@ -15578,5 +15578,65 @@
     "median_price": 11500,
     "sample_count": 26,
     "updated_at": 1796494764.3913426
+  },
+  "装動 仮面ライダーヴァルバラド黒鋼": {
+    "median_price": 2300,
+    "sample_count": 23,
+    "updated_at": 1796498334.9951038
+  },
+  "SO-DO CHRONICLE 仮面ライダー鎧武 斬月": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796498341.7150464
+  },
+  "掌動 ガラガランダ 地獄大使 shodo": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796498355.4653513
+  },
+  "Motion Revive Series 仮面ライダー電王": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796498368.6841803
+  },
+  "装動 仮面ライダーゼッツ エクスドリーム ノクス": {
+    "median_price": 4770,
+    "sample_count": 26,
+    "updated_at": 1796498379.793513
+  },
+  "Figure-rise Standard 仮面ライダーファイズ アクセルフォーム": {
+    "median_price": 5000,
+    "sample_count": 34,
+    "updated_at": 1796498383.5752459
+  },
+  "装動マイス ゼッツ ガヴ などまとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796498389.1405323
+  },
+  "装動ゼッツ ガヴ ギーツ まとめ売り": {
+    "median_price": 8888,
+    "sample_count": 5,
+    "updated_at": 1796498396.0190277
+  },
+  "装動ガヴ まとめ売り": {
+    "median_price": 2900,
+    "sample_count": 33,
+    "updated_at": 1796498406.0256038
+  },
+  "S.H.Figuarts 真骨雕 仮面ライダー響鬼 20th": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796498411.8665175
+  },
+  "一番くじ 仮面ライダーゼッツ ラストワン賞 フィギュア他セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796498418.2976444
+  },
+  "S.H.Figuarts 仮面ライダーガタック ライダーフォーム 仮面ライダーカブト": {
+    "median_price": 12890,
+    "sample_count": 33,
+    "updated_at": 1796498424.9045572
   }
 }
