@@ -1140,9 +1140,9 @@
     "updated_at": 1796004051.4004772
   },
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツB賞 仮面ライダーマイス": {
-    "median_price": 5999,
-    "sample_count": 34,
-    "updated_at": 1796399419.5008492
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796494711.1747189
   },
   "一番くじ 仮面ライダーマイス ゼッツ B賞": {
     "median_price": 6200,
@@ -4930,9 +4930,9 @@
     "updated_at": 1796101237.8698883
   },
   "DG 仮面ライダークウガ アルティメットフォーム ダグバ": {
-    "median_price": 3100,
-    "sample_count": 7,
-    "updated_at": 1796373952.9821358
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796494725.3501904
   },
   "フィギュア S.H.Figuarts 仮面ライダードライブ タイプスペシャル": {
     "median_price": null,
@@ -5262,7 +5262,7 @@
   "トレーディングフィギュア 仮面ライダーBLACK RX HDM創絶": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796119557.0939906
+    "updated_at": 1796494717.374165
   },
   "一番くじ 仮面ライダー ゼッツ ガヴ": {
     "median_price": 4750,
@@ -15543,5 +15543,40 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796491787.6141622
+  },
+  "3F レトロ 6LED クリップライト": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796494701.4668396
+  },
+  "フィギュアーツ アントマン フィギュア": {
+    "median_price": 5300,
+    "sample_count": 33,
+    "updated_at": 1796494731.7871175
+  },
+  "S.H.Figuarts スター・ウォーズ バトル・ドロイド": {
+    "median_price": 6180,
+    "sample_count": 35,
+    "updated_at": 1796494739.005443
+  },
+  "S.H.Figuarts 仮面ライダーオーズ ブラカワニ コンボ": {
+    "median_price": 8800,
+    "sample_count": 33,
+    "updated_at": 1796494743.8835053
+  },
+  "S.H.Figuarts 仮面ライダージャックリバイス": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796494750.7790546
+  },
+  "S.H.Figuarts真骨彫 仮面ライダーWサイクロンジョーカーエクストリーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796494757.2776294
+  },
+  "未組立 神馬模型 1 100": {
+    "median_price": 11500,
+    "sample_count": 26,
+    "updated_at": 1796494764.3913426
   }
 }
