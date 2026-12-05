@@ -2745,9 +2745,9 @@
     "updated_at": 1796037530.1671054
   },
   "一番くじ 仮面ライダーゼッツ A賞 フィジカムインパクト": {
-    "median_price": 5900,
+    "median_price": 5999,
     "sample_count": 35,
-    "updated_at": 1796364198.0056155
+    "updated_at": 1796504888.300037
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーウィザード フレイムスタイル": {
     "median_price": 14120,
@@ -3020,9 +3020,9 @@
     "updated_at": 1796041809.6230044
   },
   "S.H.Figuarts 仮面ライダーリバイ バイス レックスゲノム": {
-    "median_price": 3190,
-    "sample_count": 19,
-    "updated_at": 1796041815.7881052
+    "median_price": 3410,
+    "sample_count": 23,
+    "updated_at": 1796504893.6626885
   },
   "食玩 トレーディングフィギュア 装動 仮面ライダーリバイ": {
     "median_price": 1063,
@@ -15658,5 +15658,40 @@
     "median_price": 6000,
     "sample_count": 3,
     "updated_at": 1796501767.7105482
+  },
+  "完品 S.I.C. 極魂 仮面ライダー響鬼": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796504864.9740894
+  },
+  "S.H.Figuarts仮面ライダーデモンズ フィギュアーツ 付き": {
+    "median_price": 6249,
+    "sample_count": 4,
+    "updated_at": 1796504872.2000794
+  },
+  "S.H.Figuarts 仮面ライダージャンヌ コブラゲノム ラブコフ": {
+    "median_price": 6820,
+    "sample_count": 35,
+    "updated_at": 1796504877.533641
+  },
+  "劣化品 仮面ライダー系 玩具 6個": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796504881.6054902
+  },
+  "S1166 S.H.フィギュアーツ 仮面ライダ ー電王マシンデンバード": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796504898.1918936
+  },
+  "S.H.Figuarts 仮面ライダーライブ エビル 2種セット": {
+    "median_price": 5218,
+    "sample_count": 11,
+    "updated_at": 1796504904.5638468
+  },
+  "S.H.Figuarts 仮面ライダーノクス": {
+    "median_price": 11088,
+    "sample_count": 35,
+    "updated_at": 1796504910.137114
   }
 }
