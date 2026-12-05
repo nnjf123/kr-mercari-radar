@@ -5000,9 +5000,9 @@
     "updated_at": 1796109261.2707846
   },
   "アオシマ 伝説巨神イデオン 重機動メカ 2点セット": {
-    "median_price": 2500,
-    "sample_count": 3,
-    "updated_at": 1796109270.6779983
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488476.994407
   },
   "仮面ライダーストア限定 仮面ライダーオーズ パステルへんしんぬいぐるみ": {
     "median_price": 2447,
@@ -9847,7 +9847,7 @@
   "仮面ライダークウガ ゴ・バダー・バ": {
     "median_price": 1499,
     "sample_count": 18,
-    "updated_at": 1796347757.0137348
+    "updated_at": 1796488523.3733163
   },
   "S.H.Figuarts 仮面ライダーライブ バットゲノム ジャッカルゲノム": {
     "median_price": 5000,
@@ -11732,7 +11732,7 @@
   "箱付き メディコムトイ RAH220 仮面ライダー旧2号": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796395331.1173885
+    "updated_at": 1796488508.7481396
   },
   "BLOKEES ロックマンChampion Class ゼロ": {
     "median_price": 3783,
@@ -11901,8 +11901,8 @@
   },
   "S.H.Figuarts シン・仮面ライダー": {
     "median_price": 7100,
-    "sample_count": 21,
-    "updated_at": 1796399520.189146
+    "sample_count": 23,
+    "updated_at": 1796488533.9826076
   },
   "シグファイターエスエス シーガルフローター セイレーン ベルマン": {
     "median_price": null,
@@ -15368,5 +15368,105 @@
     "median_price": 24083,
     "sample_count": 10,
     "updated_at": 1796485690.633897
+  },
+  "仮面ライダー 装動10体セット まとめ売り": {
+    "median_price": 5199,
+    "sample_count": 4,
+    "updated_at": 1796488466.519288
+  },
+  "仮面ライダークウガ フィギュア": {
+    "median_price": 4450,
+    "sample_count": 26,
+    "updated_at": 1796488472.9156659
+  },
+  "ライダーマスクコレクション マスコレ 仮面ライダーエターナル w": {
+    "median_price": 4799,
+    "sample_count": 5,
+    "updated_at": 1796488484.0385754
+  },
+  "仮面ライダージオウ プラモデル 値下げ2699": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488489.3916676
+  },
+  "SO-DO CHRONICLE 装動 仮面ライダー電王": {
+    "median_price": 3666,
+    "sample_count": 34,
+    "updated_at": 1796488496.0971298
+  },
+  "キャラウィール 仮面ライダーアマゾン ジャングラー 品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488502.6230164
+  },
+  "S.H.Figuarts 仮面ライダーバルカン アサルトウルフ": {
+    "median_price": 6181,
+    "sample_count": 34,
+    "updated_at": 1796488517.1803935
+  },
+  "改装動 仮面ライダージオウ": {
+    "median_price": 2750,
+    "sample_count": 19,
+    "updated_at": 1796488530.026039
+  },
+  "シャドームーン 装着変身 超合金GE-19 品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488539.0467868
+  },
+  "仮面ライダーBLACK 消しゴム フィギュア 14体まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488545.729009
+  },
+  "SHODO-O 仮面ライダー8 フィギュア 掌動": {
+    "median_price": 2800,
+    "sample_count": 23,
+    "updated_at": 1796488553.8984957
+  },
+  "メディコムトイ RAH220 仮面ライダー 旧一号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488559.9886441
+  },
+  "一番くじ仮面ライダーマイス 仮面ライダーゼッツB賞C賞2点セット": {
+    "median_price": 6900,
+    "sample_count": 5,
+    "updated_at": 1796488566.4938383
+  },
+  "仮面ライダー ワールドコレクタブルフィギュア 大量セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488572.5608912
+  },
+  "S.H.Figuarts ギャバン・ルミナス 超宇宙刑事ギャバンインフィニティ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488578.836863
+  },
+  "仮面ライダー ワールドコレクタブルフィギュア vol.19 全8種セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488585.006201
+  },
+  "S.H.Figuarts スーパーサイヤ人孫悟空 ゲンキダマツリEdition": {
+    "median_price": 12499,
+    "sample_count": 35,
+    "updated_at": 1796488591.5380626
+  },
+  "一番くじ 仮面ライダー ラストワン賞 仮面ライダーゼッツエクスドリーム": {
+    "median_price": 15999,
+    "sample_count": 35,
+    "updated_at": 1796488598.2356946
+  },
+  "一番くじ 仮面ライダー ラストワン賞 ゼッツエクスドリーム": {
+    "median_price": 15999,
+    "sample_count": 35,
+    "updated_at": 1796488602.9146338
+  },
+  "sicコロセウム 仮面ライダー龍騎": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796488609.1171653
   }
 }
