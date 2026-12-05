@@ -565,9 +565,9 @@
     "updated_at": 1795974183.4195502
   },
   "限定 S.H.Figuarts メズール 仮面ライダーオーズ": {
-    "median_price": 7125,
-    "sample_count": 6,
-    "updated_at": 1795974187.4182758
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453269.1716113
   },
   "S.H.フィギュアーツ ショッカー戦闘員 地獄の昭和怪人エディション": {
     "median_price": 6859,
@@ -975,9 +975,9 @@
     "updated_at": 1796178700.7987587
   },
   "S.H.Figuarts 仮面ライダー1号": {
-    "median_price": 14999,
-    "sample_count": 33,
-    "updated_at": 1795998378.4405718
+    "median_price": 7888,
+    "sample_count": 32,
+    "updated_at": 1796453067.432101
   },
   "装動 仮面ライダー ビルド": {
     "median_price": null,
@@ -4185,9 +4185,9 @@
     "updated_at": 1796078488.4298923
   },
   "仮面ライダーアギト 3フォームセット 装着変身": {
-    "median_price": 3849,
-    "sample_count": 34,
-    "updated_at": 1796078493.2001493
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453205.719248
   },
   "バットマン フィギュア・プラモデル・グッズ まとめ売り": {
     "median_price": null,
@@ -4735,9 +4735,9 @@
     "updated_at": 1796094163.2321818
   },
   "S.H.Figuarts ギャバン・インフィニティ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796094172.941541
+    "median_price": 5799,
+    "sample_count": 35,
+    "updated_at": 1796453212.740498
   },
   "S1157 S.H.Figuarts 仮面ライダーゴースト ムサシ魂": {
     "median_price": null,
@@ -5330,14 +5330,14 @@
     "updated_at": 1796119661.4337125
   },
   "SHODO-X 仮面ライダー5 仮面ライダーBLACK RX": {
-    "median_price": 3640,
-    "sample_count": 16,
-    "updated_at": 1796119668.6230686
+    "median_price": 3600,
+    "sample_count": 15,
+    "updated_at": 1796453193.3493514
   },
   "SHODO-X 仮面ライダー5 仮面ライダーBLACK バトルホッパー": {
     "median_price": 4400,
     "sample_count": 17,
-    "updated_at": 1796119675.291009
+    "updated_at": 1796453116.222134
   },
   "SPIRITS フィギュア 仮面ライダーマイス 一番くじ": {
     "median_price": 7500,
@@ -6306,8 +6306,8 @@
   },
   "美プラ ギガンティックアーム その他ジャンク品": {
     "median_price": null,
-    "sample_count": 1,
-    "updated_at": 1796170390.3883533
+    "sample_count": 0,
+    "updated_at": 1796453255.0788543
   },
   "仮面ライダー CONVERGE KAMEN RIDER": {
     "median_price": 2250,
@@ -7315,9 +7315,9 @@
     "updated_at": 1796212562.0303352
   },
   "装動 仮面ライダーセイバー Book 2": {
-    "median_price": 1299,
-    "sample_count": 24,
-    "updated_at": 1796212571.262066
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453124.5864575
   },
   "SPIRITS S.H.Figuarts 仮面ライダージオウ 仮面ライダーゲイツ": {
     "median_price": 5780,
@@ -8980,9 +8980,9 @@
     "updated_at": 1796293142.1618054
   },
   "装動 仮面ライダーセイバー Book 9": {
-    "median_price": 1768,
-    "sample_count": 24,
-    "updated_at": 1796293148.4240918
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453161.3973644
   },
   "ハンドメイド マフラー2本セット 1 12スケール": {
     "median_price": 1500,
@@ -9925,9 +9925,9 @@
     "updated_at": 1796347863.2044315
   },
   "S.H.Figuarts 仮面ライダーBLACK": {
-    "median_price": 5170,
-    "sample_count": 34,
-    "updated_at": 1796347868.363306
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453175.16031
   },
   "S.H.Figuarts仮面ライダーバッファ ゾンビフォーム": {
     "median_price": 8877,
@@ -10320,9 +10320,9 @@
     "updated_at": 1796363979.4553506
   },
   "フィギュア 仮面ライダー電王 ソードフォーム 通常カラー": {
-    "median_price": 2783,
-    "sample_count": 23,
-    "updated_at": 1796363986.4604774
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796452994.43616
   },
   "SHODO-O 仮面ライダー10 仮面ライダーウィザード 白い魔法使い": {
     "median_price": null,
@@ -13668,5 +13668,175 @@
     "median_price": 8900,
     "sample_count": 3,
     "updated_at": 1796449689.2119718
+  },
+  "S.H.Figuarts 仮面ライダービルド ラビットタンクフォーム": {
+    "median_price": 7000,
+    "sample_count": 33,
+    "updated_at": 1796452976.1212246
+  },
+  "あいうえお様 リクエスト 2点 まとめ商品": {
+    "median_price": 2333,
+    "sample_count": 29,
+    "updated_at": 1796452981.741078
+  },
+  "仮面ライダーフォーゼ ヘッドバンク": {
+    "median_price": 2090,
+    "sample_count": 12,
+    "updated_at": 1796452986.5860622
+  },
+  "装動 仮面ライダーゼッツ コードゼロイダー セット": {
+    "median_price": 1590,
+    "sample_count": 33,
+    "updated_at": 1796453001.6429915
+  },
+  "カルビー 仮面ライダーチップスRカード 怪人 ラスボス": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453008.5576255
+  },
+  "コンバージ仮面ライダー カブト ハイパーフォーム ディケイドコンプリートフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453015.8683293
+  },
+  "装動エグゼイド ジャンク シミュレーションゲーマ プロトスポーツゲーマ他": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453023.0300214
+  },
+  "asacoco様 リクエスト 2点 まとめ商品": {
+    "median_price": 3300,
+    "sample_count": 19,
+    "updated_at": 1796453031.1445944
+  },
+  "仮面ライダー バイク6台 フィギュア5体セット 昭和レトロ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453037.5940318
+  },
+  "掌動 SHODO 仮面ライダードライブ プロトドライブ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453047.0773635
+  },
+  "装動 仮面ライダーバッファ フィーバーゾンビフォーム 塗装品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453053.537134
+  },
+  "SHODO 仮面ライダーエボル エボルX": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796453062.7756536
+  },
+  "S.H.Figuarts 仮面ライダーオーズ サゴーゾ コンボ": {
+    "median_price": 8412,
+    "sample_count": 32,
+    "updated_at": 1796453074.5896714
+  },
+  "S.H.Figuarts 仮面ライダーオーズ スーパータトバ コンボ": {
+    "median_price": 6500,
+    "sample_count": 33,
+    "updated_at": 1796453081.6664772
+  },
+  "ザ・ライダーマシンセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453090.093736
+  },
+  "トレーディングフィギュア 映司とパンツ ぷちきゃらランド 仮面ライダーオーズ": {
+    "median_price": 11500,
+    "sample_count": 2,
+    "updated_at": 1796453096.6244678
+  },
+  "SHODO-O 仮面ライダー2 4種 掌動": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453103.9663072
+  },
+  "装動 仮面ライダーゼッツ AGT3 全10種": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453110.1902642
+  },
+  "SHODO-O 仮面ライダー フィギュア 掌動": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453131.537628
+  },
+  "ARCHECORE イミルズ戦記 ウルサスガード軍団 アスガルドシールドセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453138.7982311
+  },
+  "旧ロゴ 仮面ライダースカイターボ プラモデル": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453146.4327059
+  },
+  "SHODO-O 仮面ライダー3 掌動 フルコンプ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453152.9227219
+  },
+  "装動 ゼッツ 8体 まとめ売り": {
+    "median_price": 4000,
+    "sample_count": 3,
+    "updated_at": 1796453168.3053885
+  },
+  "装動 リバイス 9体 まとめ売り": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796453181.7604802
+  },
+  "SHODO OUTSIDER 掌動 アウトサイダー": {
+    "median_price": 2050,
+    "sample_count": 28,
+    "updated_at": 1796453199.9118402
+  },
+  "S.H.Figuarts 仮面ライダービルド 仮面ライダークローズ": {
+    "median_price": 8030,
+    "sample_count": 34,
+    "updated_at": 1796453220.0350673
+  },
+  "S.H.Figuarts 仮面ライダーV3": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453227.8337705
+  },
+  "装動 セイバー 12体 まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453234.3701959
+  },
+  "SO-DO CHRONICLE 仮面ライダー555 オートバジン": {
+    "median_price": 6820,
+    "sample_count": 19,
+    "updated_at": 1796453240.5648704
+  },
+  "S.H.Figuarts真骨彫製法 仮面ライダー新1号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796453247.9003916
+  },
+  "真骨彫 仮面ライダービースト": {
+    "median_price": 7903,
+    "sample_count": 34,
+    "updated_at": 1796453261.5463321
+  },
+  "SO-DO CHRONICLE 仮面ライダー555 サイドバッシャー": {
+    "median_price": 12631,
+    "sample_count": 12,
+    "updated_at": 1796453275.9935563
+  },
+  "Blokees 仮面ライダー レジェンド クラス": {
+    "median_price": 8000,
+    "sample_count": 13,
+    "updated_at": 1796453282.4046748
+  },
+  "S.H.Figuarts 仮面ライダーオーズ プトティラ コンボ": {
+    "median_price": 6900,
+    "sample_count": 35,
+    "updated_at": 1796453290.0422533
   }
 }
