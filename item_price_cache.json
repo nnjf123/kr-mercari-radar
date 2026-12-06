@@ -8292,7 +8292,7 @@
   "S.I.C. 極魂 ウルフオルフェノク フィギュア": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796265734.7701993
+    "updated_at": 1796591287.9728174
   },
   "装動 仮面ライダー龍騎 フィギュア 2体セット": {
     "median_price": null,
@@ -18578,5 +18578,25 @@
     "median_price": 9500,
     "sample_count": 9,
     "updated_at": 1796588191.5263755
+  },
+  "装動 仮面ライダーリバイス 仮面ライダーリバイ レックスゲノム": {
+    "median_price": 1100,
+    "sample_count": 19,
+    "updated_at": 1796591272.3877857
+  },
+  "ウルトラマン ミニフィギュア 5体セット CONVERGE": {
+    "median_price": 9890,
+    "sample_count": 2,
+    "updated_at": 1796591278.6509264
+  },
+  "SO-DO CHRONICLE 仮面ライダー鎧武 2箱セット": {
+    "median_price": 2195,
+    "sample_count": 21,
+    "updated_at": 1796591283.0327406
+  },
+  "即発送 Blokees 仮面ライダーエグゼイド 群星S": {
+    "median_price": 2399,
+    "sample_count": 5,
+    "updated_at": 1796591294.2786238
   }
 }
