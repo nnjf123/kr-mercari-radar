@@ -5862,7 +5862,7 @@
   "HDM創絶仮面ライダークウガ フィギュア セット 食玩": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796142974.4403992
+    "updated_at": 1796581116.2198749
   },
   "S.H.Figuarts 仮面ライダー 滅 スティングスコーピオン": {
     "median_price": 5527,
@@ -14042,7 +14042,7 @@
   "フィギュアーツ ガシャコンパラブレイガン": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796460934.9298594
+    "updated_at": 1796581104.205755
   },
   "仮面ライダー マスクコレクション フォーゼ・電王・響鬼シリーズ6点セット": {
     "median_price": null,
@@ -18493,5 +18493,35 @@
     "median_price": 19555,
     "sample_count": 35,
     "updated_at": 1796577795.1073494
+  },
+  "S.H.Figuarts 仮面ライダーオーズ タトバコンボ": {
+    "median_price": 3740,
+    "sample_count": 34,
+    "updated_at": 1796581110.662804
+  },
+  "テイルズオブデスティニー リオン・マグナス ぴたぬい": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796581122.6694357
+  },
+  "S.H.Figuarts ハイパーシンケンレッド 侍戦隊シンケンジャー 魂ウェブ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796581131.068235
+  },
+  "一番くじ 仮面ライダー ビルド ネガ電王": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796581138.2656558
+  },
+  "S.I.C. 仮面ライダー W ダブル": {
+    "median_price": 6915,
+    "sample_count": 18,
+    "updated_at": 1796581147.5309353
+  },
+  "装着変身EX ミラーモンスターズ03 仮面ライダー龍騎": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796581153.3809693
   }
 }
