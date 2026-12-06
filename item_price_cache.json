@@ -3402,7 +3402,7 @@
   "コンバージ 仮面ライダー鎧武 3体セット 武神鎧武": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796051162.0284693
+    "updated_at": 1796594605.3403764
   },
   "ＨＤＭ創絶 仮面ライダー クウガ ライジングアルティメット": {
     "median_price": 1570,
@@ -3557,7 +3557,7 @@
   "CONVERGE KAMEN RIDER 仮面ライダー電王": {
     "median_price": 2154,
     "sample_count": 28,
-    "updated_at": 1796347692.157615
+    "updated_at": 1796594612.0146604
   },
   "フィギュア 仮面ライダーザビー 装着変身 超合金": {
     "median_price": 3819,
@@ -5992,7 +5992,7 @@
   "仮面ライダー電王 HS-D HDM創絶 まとめ売り": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796149963.9059098
+    "updated_at": 1796594618.7555008
   },
   "フィギュアーツ ホークアイ エンドゲーム": {
     "median_price": null,
@@ -18598,5 +18598,20 @@
     "median_price": 2399,
     "sample_count": 5,
     "updated_at": 1796591294.2786238
+  },
+  "仮面ライダーウィザード フレイムドラゴン S.H.Figuarts": {
+    "median_price": 12500,
+    "sample_count": 35,
+    "updated_at": 1796594625.4572854
+  },
+  "S.H.Figuarts 仮面ライダークウガ ライジングドラゴン・ペガサスセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796594631.3767684
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーファイズ": {
+    "median_price": 13820,
+    "sample_count": 34,
+    "updated_at": 1796594637.7176058
   }
 }
