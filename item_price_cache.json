@@ -3982,7 +3982,7 @@
   "フィギュアーツ 仮面ライダーギャレン ジャックフォーム プレミアム": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796424256.914253
+    "updated_at": 1796588174.2905598
   },
   "フィギュアーツ 仮面ライダーブレイド ジャックフォーム": {
     "median_price": 7000,
@@ -3997,7 +3997,7 @@
   "フィギュアーツ 仮面ライダーバロン レモンエナジーアームズ 魂ネイション": {
     "median_price": 3710,
     "sample_count": 5,
-    "updated_at": 1796347709.9116056
+    "updated_at": 1796588168.3090007
   },
   "フィギュアーツ 仮面ライダー鎧武 パイン バロン": {
     "median_price": null,
@@ -5797,7 +5797,7 @@
   "石ノ森ヒーロー・イナズマン ハカイダー": {
     "median_price": 1600,
     "sample_count": 5,
-    "updated_at": 1796479458.0621884
+    "updated_at": 1796588154.245995
   },
   "仮面ライダーディケイド フィギュア まとめ売り6体": {
     "median_price": null,
@@ -8552,7 +8552,7 @@
   "MOTION REVIVE SERIES 仮面ライダー2": {
     "median_price": 2380,
     "sample_count": 20,
-    "updated_at": 1796390424.7246776
+    "updated_at": 1796588186.3657188
   },
   "S1199 S.H.Figuarts 仮面ライダー 映司グリード": {
     "median_price": null,
@@ -18553,5 +18553,30 @@
     "median_price": 16900,
     "sample_count": 33,
     "updated_at": 1796584779.3588898
+  },
+  "shodo-o ジョーカー 仮面ライダーブレイド 2体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796588147.4460256
+  },
+  "装動セイバー": {
+    "median_price": 1800,
+    "sample_count": 31,
+    "updated_at": 1796588158.2184958
+  },
+  "超合金 ウルトラマンタロウ 円盤 マゼラン": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796588164.5360873
+  },
+  "フィギュアーツ 仮面ライダーシグルド チェリーエナジーアームズ": {
+    "median_price": 5388,
+    "sample_count": 11,
+    "updated_at": 1796588180.896335
+  },
+  "SHODO SUPER 百獣戦隊ガオレンジャー 狼鬼": {
+    "median_price": 9500,
+    "sample_count": 9,
+    "updated_at": 1796588191.5263755
   }
 }
