@@ -3307,7 +3307,7 @@
   "掌動EXCEEDフォーゼ マシンマッシグラー❹ ❺セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796051022.145732
+    "updated_at": 1796584736.1166854
   },
   "HDM創絶 仮面ライダー アギト": {
     "median_price": null,
@@ -5535,9 +5535,9 @@
     "updated_at": 1796282965.4387295
   },
   "一番くじ 仮面ライダーマイス ゼッツ A賞": {
-    "median_price": 6499,
+    "median_price": 7200,
     "sample_count": 34,
-    "updated_at": 1796378403.181875
+    "updated_at": 1796584751.9531848
   },
   "装動 仮面ライダーマイス 仮面ライダーダット A・Bセット": {
     "median_price": 1622,
@@ -8050,9 +8050,9 @@
     "updated_at": 1796249594.8351443
   },
   "エクセレントモデル マクロスF クラン・クラン アーマードVer.": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796249600.4889245
+    "median_price": 6105,
+    "sample_count": 6,
+    "updated_at": 1796584758.4843106
   },
   "仮面ライダーエデン S.H.Figuarts ゼロワン REAL": {
     "median_price": null,
@@ -18523,5 +18523,35 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796581153.3809693
+  },
+  "装動 仮面ライダージオウ バールクス": {
+    "median_price": 1849,
+    "sample_count": 16,
+    "updated_at": 1796584742.6784346
+  },
+  "装動 仮面ライダージオウ RIDE9 仮面ライダーキルバス": {
+    "median_price": 2283,
+    "sample_count": 4,
+    "updated_at": 1796584747.6834075
+  },
+  "S.H.Figuarts キン肉マン 悪魔将軍 フィギュア": {
+    "median_price": 10000,
+    "sample_count": 35,
+    "updated_at": 1796584764.7974644
+  },
+  "真骨彫 仮面ライダー響鬼 20th Anniversary": {
+    "median_price": 8999,
+    "sample_count": 30,
+    "updated_at": 1796584769.3760428
+  },
+  "s.h.figuarts 真骨彫製法 仮面ライダー王蛇": {
+    "median_price": 15000,
+    "sample_count": 35,
+    "updated_at": 1796584775.3341935
+  },
+  "S.H.Figuarts 超古代戦士クウガ": {
+    "median_price": 16900,
+    "sample_count": 33,
+    "updated_at": 1796584779.3588898
   }
 }
