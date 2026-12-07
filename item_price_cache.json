@@ -1020,9 +1020,9 @@
     "updated_at": 1796664080.0561182
   },
   "一番くじ 仮面ライダー A賞 C賞": {
-    "median_price": 20999,
-    "sample_count": 32,
-    "updated_at": 1796333142.5740714
+    "median_price": 19980,
+    "sample_count": 35,
+    "updated_at": 1796680768.447053
   },
   "S.H.Figuarts 仮面ライダーパラドクス": {
     "median_price": null,
@@ -1145,9 +1145,9 @@
     "updated_at": 1796494711.1747189
   },
   "一番くじ 仮面ライダーマイス ゼッツ B賞": {
-    "median_price": 5999,
-    "sample_count": 34,
-    "updated_at": 1796553053.6276956
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680774.0118978
   },
   "一番くじ 仮面ライダーゼッツエクスドリーム C賞": {
     "median_price": 3374,
@@ -5535,9 +5535,9 @@
     "updated_at": 1796282965.4387295
   },
   "一番くじ 仮面ライダーマイス ゼッツ A賞": {
-    "median_price": 7200,
-    "sample_count": 34,
-    "updated_at": 1796584751.9531848
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680806.821264
   },
   "装動 仮面ライダーマイス 仮面ライダーダット A・Bセット": {
     "median_price": 1622,
@@ -9470,9 +9470,9 @@
     "updated_at": 1796482651.7504735
   },
   "S.H.Figuarts 仮面ライダーフォーゼ マシンマッシグラー": {
-    "median_price": 4977,
-    "sample_count": 18,
-    "updated_at": 1796325790.962914
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680716.5538154
   },
   "魂STAGE ACT HUMANOID 10個セット": {
     "median_price": 2500,
@@ -13040,9 +13040,9 @@
     "updated_at": 1796437370.6565583
   },
   "食玩 トレーディングフィギュア 全6種セット SHODO-O": {
-    "median_price": 3500,
-    "sample_count": 2,
-    "updated_at": 1796552986.457938
+    "median_price": 4410,
+    "sample_count": 15,
+    "updated_at": 1796680722.5728512
   },
   "仮面ライダーマスクブリスターチャームコレクション2 5種 未開品 メルカリ便": {
     "median_price": null,
@@ -15745,9 +15745,9 @@
     "updated_at": 1796664012.8276134
   },
   "掌動 SHODO-X 仮面ライダーブレイド フィギュア": {
-    "median_price": 5499,
-    "sample_count": 15,
-    "updated_at": 1796510951.9562607
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680761.5412436
   },
   "RAH BM仮面ライダー響鬼フィギュア 一ヶ所難あり": {
     "median_price": null,
@@ -16060,9 +16060,9 @@
     "updated_at": 1796522000.1104033
   },
   "昭和レトロ ロボットジャンク品 まとめ売り": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796522006.62434
+    "median_price": 3615,
+    "sample_count": 32,
+    "updated_at": 1796680710.0620704
   },
   "掌動駆 SHODO-X の第4弾 仮面ライダー龍騎": {
     "median_price": null,
@@ -18400,9 +18400,9 @@
     "updated_at": 1796574388.5930274
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーファイズ 555": {
-    "median_price": 14000,
+    "median_price": 14250,
     "sample_count": 34,
-    "updated_at": 1796574393.3194096
+    "updated_at": 1796680786.453421
   },
   "仮面ライダー V3 結城丈二 RAH": {
     "median_price": 10800,
@@ -20963,5 +20963,40 @@
     "median_price": 16833,
     "sample_count": 34,
     "updated_at": 1796677145.703485
+  },
+  "プラモデル ジャンク まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680728.4202611
+  },
+  "掌動仮面ライダー 5種セット バイク付き": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680735.3707323
+  },
+  "S.H.Figuarts ウルトラマンノア リペイント": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680743.693376
+  },
+  "MODEROID オーディアン 組み立て済": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680755.294871
+  },
+  "真骨彫 仮面ライダーオーズ タトバコンボ": {
+    "median_price": 9600,
+    "sample_count": 33,
+    "updated_at": 1796680780.7158802
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーダークカブト ライダーフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680793.6414046
+  },
+  "S.H.Figuarts 仮面ライダーメタルビルド グリスブリザード": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796680800.4980385
   }
 }
