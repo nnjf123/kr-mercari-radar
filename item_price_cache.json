@@ -1017,7 +1017,7 @@
   "一番くじ 仮面ライダーマイス A賞 B賞": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796482736.54664
+    "updated_at": 1796664080.0561182
   },
   "一番くじ 仮面ライダー A賞 C賞": {
     "median_price": 20999,
@@ -1907,7 +1907,7 @@
   "フィギュア S.H.Figuarts 仮面ライダーグリスパーフェクトキングダム ビルド": {
     "median_price": 7700,
     "sample_count": 31,
-    "updated_at": 1796016386.5475388
+    "updated_at": 1796664050.395958
   },
   "DG ウルトラマン2 ウルトラマンベリアル": {
     "median_price": 2349,
@@ -3955,9 +3955,9 @@
     "updated_at": 1796062912.001653
   },
   "S.H.Figuarts 仮面ライダー1号 本郷猛 THE": {
-    "median_price": 15480,
+    "median_price": 15500,
     "sample_count": 35,
-    "updated_at": 1796410161.8634682
+    "updated_at": 1796664086.4045084
   },
   "S.I.C.匠魂 Vol.9 仮面ライダー2号 単品": {
     "median_price": null,
@@ -6940,9 +6940,9 @@
     "updated_at": 1796194792.965073
   },
   "フィギュア 仮面ライダー王蛇 仮面ライダー龍騎 ライダー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796194797.2493892
+    "median_price": 15000,
+    "sample_count": 23,
+    "updated_at": 1796664070.927431
   },
   "S.H.フィギュアーツ カルミラ": {
     "median_price": 9900,
@@ -9430,9 +9430,9 @@
     "updated_at": 1796325733.4506946
   },
   "S.H.Figuarts 仮面ライダーバロン レモンエナジーアームズ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796325739.993603
+    "median_price": 3710,
+    "sample_count": 35,
+    "updated_at": 1796664000.3346617
   },
   "SHODO-X 仮面ライダー 1 仮面ライダー": {
     "median_price": 2349,
@@ -15742,7 +15742,7 @@
   "S.H.フィギュアーツ 仮面ライダー 本郷猛": {
     "median_price": 13770,
     "sample_count": 33,
-    "updated_at": 1796510944.4704251
+    "updated_at": 1796664012.8276134
   },
   "掌動 SHODO-X 仮面ライダーブレイド フィギュア": {
     "median_price": 5499,
@@ -18255,9 +18255,9 @@
     "updated_at": 1796570733.6331508
   },
   "ワーコレ仮面ライダー16体セット": {
-    "median_price": 6740,
-    "sample_count": 6,
-    "updated_at": 1796570738.8403618
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664030.8340247
   },
   "フィギュア アートワークスモンスターズ センチピードオルフェノク 仮面ライダー555": {
     "median_price": 7195,
@@ -20573,5 +20573,65 @@
     "median_price": 23170,
     "sample_count": 15,
     "updated_at": 1796660123.8574512
+  },
+  "SHODO-X 仮面ライダービルド ハザードフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796663980.6654363
+  },
+  "仮面ライダーファイズ オートバジン フィギュア 品": {
+    "median_price": 6100,
+    "sample_count": 33,
+    "updated_at": 1796663987.0074873
+  },
+  "掌動アウトサイダーズ カリス ワイルドカリス レンゲル": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796663990.8865156
+  },
+  "掌動 仮面ライダーオーズ まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664006.0037887
+  },
+  "S.H.Figuarts 仮面ライダーヴァレン チョコドンフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664018.241057
+  },
+  "お値下げ中 仮面ライダーオーズ アンク 人間態": {
+    "median_price": 9361,
+    "sample_count": 34,
+    "updated_at": 1796664025.1566792
+  },
+  "PLAMATEA ガッツ 狂戦士の甲冑Ver. ベルセルク": {
+    "median_price": 10800,
+    "sample_count": 27,
+    "updated_at": 1796664037.317766
+  },
+  "S.H.Figuarts 仮面ライダーオーガ フィギュアーツ 555": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664043.788277
+  },
+  "真骨彫 フィギュアーツ 仮面ライダー 旧2号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664055.6580026
+  },
+  "フィギュア王 13冊 ホビージャパン 2冊": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664061.7518408
+  },
+  "S.H.Figuarts 真骨彫仮面ライダー響鬼20th Anniversary": {
+    "median_price": 9000,
+    "sample_count": 31,
+    "updated_at": 1796664074.8135488
+  },
+  "S.H.Figuarts 仮面ライダーアマゾンオメガ アマゾンアルファ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796664091.9493089
   }
 }
