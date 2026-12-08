@@ -10942,7 +10942,7 @@
   "フィギュア S.H.Figuarts バトルホッパー 仮面ライダーBLACK": {
     "median_price": 9130,
     "sample_count": 33,
-    "updated_at": 1796378381.3035674
+    "updated_at": 1796759644.851585
   },
   "SPIRITS S.H.Figuarts 仮面ライダーエグゼイド 檀黎斗神": {
     "median_price": null,
@@ -16067,7 +16067,7 @@
   "掌動駆 SHODO-X の第4弾 仮面ライダー龍騎": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796522013.721939
+    "updated_at": 1796759626.1510305
   },
   "S.H.Figuarts 覚悟のススメ 強化外骨格 零": {
     "median_price": 5125,
@@ -19745,9 +19745,9 @@
     "updated_at": 1796637734.32356
   },
   "ポピー 平和の戦士ピースメーカー 仮面ライダーアマゾン 仮面ライダーアマゾン": {
-    "median_price": null,
-    "sample_count": 1,
-    "updated_at": 1796637738.7823403
+    "median_price": 5800,
+    "sample_count": 27,
+    "updated_at": 1796759605.5842407
   },
   "バンプレスト WCF 仮面ライダー vol.5": {
     "median_price": null,
@@ -23143,5 +23143,55 @@
     "median_price": 2649,
     "sample_count": 34,
     "updated_at": 1796755207.2002175
+  },
+  "フィギュア サイクロン号 仮面ライダー 仮面ライダーシリーズ": {
+    "median_price": 5527,
+    "sample_count": 32,
+    "updated_at": 1796759597.7595837
+  },
+  "フィギュア 仮面ライダーアギト 仮面ライダーアギト 仮面ライダーシリーズ": {
+    "median_price": 5800,
+    "sample_count": 27,
+    "updated_at": 1796759601.8013022
+  },
+  "フィギュア 仮面ライダーダークカブト ライダーフォーム 仮面ライダーカブト": {
+    "median_price": 6500,
+    "sample_count": 29,
+    "updated_at": 1796759609.9530995
+  },
+  "フィギュア 仮面ライダー1号 仮面ライダー 仮面ライダーシリーズ": {
+    "median_price": 2750,
+    "sample_count": 24,
+    "updated_at": 1796759616.8154795
+  },
+  "フィギュア ロボライダー 仮面ライダーBLACK RX": {
+    "median_price": 5766,
+    "sample_count": 26,
+    "updated_at": 1796759621.5588377
+  },
+  "超合金 装着変身4 仮面ライダーG3-X": {
+    "median_price": 6380,
+    "sample_count": 17,
+    "updated_at": 1796759634.7014537
+  },
+  "マスコレプレミアム 仮面ライダーアギト 未確認生命体対策班セット フィギュア": {
+    "median_price": 7041,
+    "sample_count": 4,
+    "updated_at": 1796759641.2350612
+  },
+  "S.H.Figuarts シン・仮面ライダー 第2号アップグレードパッケージ": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796759649.1977336
+  },
+  "S.I.C.仮面ライダー龍騎 VOL.23 龍騎サバイブ VOL.25": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796759655.0189104
+  },
+  "HG1 144 ジークアクス3体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796759661.216484
   }
 }
