@@ -1712,7 +1712,7 @@
   "REAL ACTION HEROES RAH220": {
     "median_price": 4975,
     "sample_count": 26,
-    "updated_at": 1796651897.1029031
+    "updated_at": 1796755192.0388896
   },
   "仮面ライダー ワーコレ vol.1 ガタキリバ": {
     "median_price": 3511,
@@ -7270,9 +7270,9 @@
     "updated_at": 1796212488.1132135
   },
   "仮面ライダーV3 ハリケーン フィギュア": {
-    "median_price": 5527,
-    "sample_count": 32,
-    "updated_at": 1796212494.648042
+    "median_price": 5225,
+    "sample_count": 30,
+    "updated_at": 1796755196.1286263
   },
   "仮面ライダー コンバージ 仮面ライダー響鬼 威吹鬼": {
     "median_price": 2400,
@@ -20545,9 +20545,9 @@
     "updated_at": 1796660075.995791
   },
   "SO-DO CHRONICLE 仮面ライダー剣 フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796660082.90625
+    "median_price": 4327,
+    "sample_count": 28,
+    "updated_at": 1796755202.2373915
   },
   "ポピニカ 秘密戦隊ゴレンジャー アカレンジャー バイク": {
     "median_price": 9666,
@@ -23138,5 +23138,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796751803.0219567
+  },
+  "S.H.Figuarts 超サイヤ人孫悟空 怒りの戦士": {
+    "median_price": 2649,
+    "sample_count": 34,
+    "updated_at": 1796755207.2002175
   }
 }
