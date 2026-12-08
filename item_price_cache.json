@@ -1815,9 +1815,9 @@
     "updated_at": 1796549390.6047385
   },
   "フィギュアライズスタンダード 仮面ライダージオウ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796457957.774241
+    "median_price": 2969,
+    "sample_count": 34,
+    "updated_at": 1796705427.682973
   },
   "一番くじ 機動戦士ガンダム00 エクシアヘッドディスプレイ賞": {
     "median_price": 4435,
@@ -4697,7 +4697,7 @@
   "フィギュア S.H.Figuarts 仮面ライダードライブ タイプスピード": {
     "median_price": 5139,
     "sample_count": 34,
-    "updated_at": 1796612379.4729185
+    "updated_at": 1796705472.1001573
   },
   "S.I.C.仮面ライダー アマゾン ジャングラー": {
     "median_price": 6750,
@@ -6227,7 +6227,7 @@
   "装着変身EX ミラーモンスターズ02": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796163950.7215328
+    "updated_at": 1796705595.5471828
   },
   "S.H.Figuarts 仮面ライダーヴァレン チョコドンフォー厶": {
     "median_price": null,
@@ -6532,7 +6532,7 @@
   "MODEROIDスーパーグランゾート": {
     "median_price": 6306,
     "sample_count": 34,
-    "updated_at": 1796178896.2704139
+    "updated_at": 1796705518.2420442
   },
   "S.H.Figuarts ウルトラマンベリアル Clear Color": {
     "median_price": 5234,
@@ -6585,9 +6585,9 @@
     "updated_at": 1796178962.1117861
   },
   "SO-DO CHRONICLE 仮面ライダーアギト A・Bセット": {
-    "median_price": 1945,
+    "median_price": 1900,
     "sample_count": 34,
-    "updated_at": 1796186673.4825494
+    "updated_at": 1796705371.8507676
   },
   "装動 仮面ライダー セイバー リバイス": {
     "median_price": 1600,
@@ -8925,9 +8925,9 @@
     "updated_at": 1796449572.7016716
   },
   "フィギュア S.H.Figuarts 仮面ライダー シン・仮面ライダー": {
-    "median_price": 6960,
-    "sample_count": 20,
-    "updated_at": 1796293072.8354118
+    "median_price": 6270,
+    "sample_count": 35,
+    "updated_at": 1796705514.1304073
   },
   "CONVERGE KAMEN RIDER -BLACK": {
     "median_price": 3000,
@@ -9945,9 +9945,9 @@
     "updated_at": 1796347885.2653422
   },
   "S.H.Figuarts 仮面ライダーアギト グランドフォーム": {
-    "median_price": 8888,
+    "median_price": 8999,
     "sample_count": 35,
-    "updated_at": 1796574303.8746996
+    "updated_at": 1796705602.4606023
   },
   "S.H.Figuarts 仮面ライダー G3-X G4": {
     "median_price": 11000,
@@ -11475,9 +11475,9 @@
     "updated_at": 1796390404.4332561
   },
   "仮面ライダーBLACK RX 英雄勇像 フィギュア": {
-    "median_price": 3300,
-    "sample_count": 33,
-    "updated_at": 1796553009.4132178
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705464.920206
   },
   "SPIRITS S.H.Figuarts 仮面ライダーギーツ 仮面ライダージーン": {
     "median_price": null,
@@ -12862,7 +12862,7 @@
   "S.H.Figuarts 仮面ライダー鎧武 オレンジアームズ": {
     "median_price": 8580,
     "sample_count": 35,
-    "updated_at": 1796616515.0864835
+    "updated_at": 1796705652.7720296
   },
   "S.H.Figuarts 仮面ライダーZO フィギュア": {
     "median_price": null,
@@ -15157,7 +15157,7 @@
   "真骨彫製法 仮面ライダー2号 付属頭部": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796603624.2615693
+    "updated_at": 1796705408.6120346
   },
   "仮面ライダー電王 リュウタロスイマジン S.H.Figuarts": {
     "median_price": null,
@@ -15780,9 +15780,9 @@
     "updated_at": 1796513510.2805955
   },
   "ミニ四駆 MSフレキNO1": {
-    "median_price": 2000,
-    "sample_count": 8,
-    "updated_at": 1796513518.30039
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705377.3455167
   },
   "仮面ライダービルド 一番くじラストワンフィギュア": {
     "median_price": 3900,
@@ -15886,8 +15886,8 @@
   },
   "S.H.Figuarts 仮面ライダーポッピー ときめきクライシス": {
     "median_price": 6666,
-    "sample_count": 29,
-    "updated_at": 1796516476.994698
+    "sample_count": 31,
+    "updated_at": 1796705589.2200282
   },
   "TAF 仮面ライダーケイ 重塗装 リペイント": {
     "median_price": null,
@@ -21558,5 +21558,170 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796701294.7807372
+  },
+  "仮面ライダー 一番くじ ダブル W": {
+    "median_price": 2950,
+    "sample_count": 27,
+    "updated_at": 1796705384.0493371
+  },
+  "ミニプラ 勇動 ゴジュウジャー まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705391.0975919
+  },
+  "シン・仮面ライダー 英雄勇像 フィギュア": {
+    "median_price": 2650,
+    "sample_count": 33,
+    "updated_at": 1796705397.2520003
+  },
+  "シン仮面ライダープラモデル": {
+    "median_price": 3222,
+    "sample_count": 33,
+    "updated_at": 1796705404.1285086
+  },
+  "フィギュア S.H.Figuarts EX 仮面ライダー": {
+    "median_price": 10850,
+    "sample_count": 32,
+    "updated_at": 1796705414.7422912
+  },
+  "フィギュア 仮面ライダー1号 仮面ライダー 英雄勇像": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705420.6235845
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーカブト 仮面ライダーカブト": {
+    "median_price": 11500,
+    "sample_count": 32,
+    "updated_at": 1796705436.083442
+  },
+  "S1232 TAMASHII NATIONS S.H.フィギュアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705446.4062917
+  },
+  "S.H.Figuarts 仮面ライダー龍騎 仮面ライダー龍騎 ブランク体": {
+    "median_price": 4070,
+    "sample_count": 17,
+    "updated_at": 1796705452.6230502
+  },
+  "ライダーマスクコレクション仮面ライダークウガ ライジング": {
+    "median_price": 6100,
+    "sample_count": 9,
+    "updated_at": 1796705460.413106
+  },
+  "S1235 TAMASHII NATIONS S.H.フィギュアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705479.4038985
+  },
+  "S1233 TAMASHII NATIONS S.H.フィギュアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705485.7697403
+  },
+  "SDガンダム 武者烈伝 プラモデル 3点セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705496.761082
+  },
+  "S1234 TAMASHII NATIONS S.H.フィギュアーツ仮面ライダークウガ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705507.0538535
+  },
+  "SO-DO CHRONICLE マリカ ピーチエナジーアームズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705524.7578835
+  },
+  "魂STAGE ACT HUMANOID 16個セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705531.1454575
+  },
+  "S.H.Figuarts 秋月信彦 限定 仮面ライダーBLACK": {
+    "median_price": 6468,
+    "sample_count": 14,
+    "updated_at": 1796705539.605058
+  },
+  "S.I.C. 極魂 サイドバッシャー 仮面ライダーファイズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705546.5239506
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーアギレラ クイーンビーゲノム": {
+    "median_price": 5968,
+    "sample_count": 35,
+    "updated_at": 1796705553.449791
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーゼロワン ライジングホッパー": {
+    "median_price": 4650,
+    "sample_count": 35,
+    "updated_at": 1796705558.8307114
+  },
+  "S.H.Figuarts 仮面ライダー鎧武 オレンジアームズ -20": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705563.709086
+  },
+  "A賞 仮面ライダーゼッツ フィジカムインパクト MASTERLISE": {
+    "median_price": 6000,
+    "sample_count": 35,
+    "updated_at": 1796705570.3872933
+  },
+  "ゴ・バダー・バ 仮面ライダークウガ アートワークス モンスターズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705575.6470754
+  },
+  "S.H.Figuarts 新サイクロン号 仮面ライダー 仮面ライダー1号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705582.1395524
+  },
+  "S.H.Figuartsラクス クライン パイロットスーツVer.": {
+    "median_price": 7000,
+    "sample_count": 35,
+    "updated_at": 1796705606.7064304
+  },
+  "フィギュア S.H.Figuarts 仮面ライダー新1号 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705614.7395353
+  },
+  "S.H.Figuarts 仮面ライダーバッファ フィーバーゾンビフォーム": {
+    "median_price": 11150,
+    "sample_count": 32,
+    "updated_at": 1796705621.3412411
+  },
+  "仮面ライダークウガ マスコレ フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705628.1261537
+  },
+  "S.H.Figuarts 仮面ライダーバッファ ゾンビフォーム 限定": {
+    "median_price": 10490,
+    "sample_count": 34,
+    "updated_at": 1796705634.5456114
+  },
+  "仮面ライダー 装動 フィギュア 大量まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705640.627998
+  },
+  "S.H.Figuarts 仮面ライダービターガヴ マーブルブレイクッキーフォーム 限定": {
+    "median_price": 8677,
+    "sample_count": 4,
+    "updated_at": 1796705647.0495362
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダークウガ マイティフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796705656.606424
+  },
+  "装動 仮面ライダー ゼロワン フィギュア": {
+    "median_price": 1837,
+    "sample_count": 27,
+    "updated_at": 1796705663.2460954
   }
 }
