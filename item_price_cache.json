@@ -3982,7 +3982,7 @@
   "フィギュアーツ 仮面ライダーギャレン ジャックフォーム プレミアム": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796588174.2905598
+    "updated_at": 1796763137.0406396
   },
   "フィギュアーツ 仮面ライダーブレイド ジャックフォーム": {
     "median_price": 7000,
@@ -4170,9 +4170,9 @@
     "updated_at": 1796078472.2994728
   },
   "フィギュア 仮面ライダーV3 装着変身 超合金": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796600579.3465466
+    "median_price": 3571,
+    "sample_count": 22,
+    "updated_at": 1796763165.6931624
   },
   "S.H.Figuarts カオスデュークモン CHAOSDUKEMON": {
     "median_price": 7500,
@@ -4230,9 +4230,9 @@
     "updated_at": 1796078537.2075696
   },
   "フィギュア S.H.Figuarts Vマシーン 仮面ライダースーパー1": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796078544.1247435
+    "median_price": 18693,
+    "sample_count": 24,
+    "updated_at": 1796763191.627989
   },
   "掌動-XX 仮面ライダーW EX SHODO": {
     "median_price": null,
@@ -9662,7 +9662,7 @@
   "S.H.Figuarts 仮面ライダーシグルド チェリーエナジーアームズ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796339738.927685
+    "updated_at": 1796763185.404949
   },
   "S.H.Figuarts 仮面ライダーバロン レモンエナジーアームズ フィギュア": {
     "median_price": 3710,
@@ -16407,7 +16407,7 @@
   "S.H.Figuarts 仮面ライダーカブト ハイパーフォーム 匿名配送": {
     "median_price": 20550,
     "sample_count": 2,
-    "updated_at": 1796529461.7803702
+    "updated_at": 1796763159.431968
   },
   "S.I.C. VOL.20 アナザーアギト アギト": {
     "median_price": 4400,
@@ -20300,9 +20300,9 @@
     "updated_at": 1796652079.3237288
   },
   "メディコム・トイ RAH450 リアルアクションヒーローズ 第11期": {
-    "median_price": null,
-    "sample_count": 1,
-    "updated_at": 1796652085.5700355
+    "median_price": 4480,
+    "sample_count": 5,
+    "updated_at": 1796763152.0139542
   },
   "食玩 トレーディングフィギュア 3.仮面ライダーカブト CONVERGE": {
     "median_price": 1333,
@@ -23193,5 +23193,30 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796759661.216484
+  },
+  "Figure-rise Standard シン・仮面ライダー プラモデル": {
+    "median_price": 2785,
+    "sample_count": 34,
+    "updated_at": 1796763132.9426384
+  },
+  "仮面ライダードライブ タイプスピード まとめ割引有り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796763143.7565897
+  },
+  "S.H.Figuarts 仮面ライダーデットヒートマッハ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796763171.640292
+  },
+  "S.H.Figuarts 仮面ライダースペクター": {
+    "median_price": 4070,
+    "sample_count": 33,
+    "updated_at": 1796763178.5648396
+  },
+  "S.H.Figuarts 仮面ライダーガヴケーキングフォームまとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796763199.1615045
   }
 }
