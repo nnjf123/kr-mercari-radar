@@ -685,9 +685,9 @@
     "updated_at": 1796461090.505306
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーギルス": {
-    "median_price": 14450,
-    "sample_count": 18,
-    "updated_at": 1795983291.248972
+    "median_price": 13200,
+    "sample_count": 35,
+    "updated_at": 1796687959.2176704
   },
   "掌動 shodo X 仮面ライダーアギト": {
     "median_price": 3800,
@@ -4322,7 +4322,7 @@
   "ステルスレイダー ハイパーヨーヨー 超速スピナー コロコロコミック": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796082360.1755617
+    "updated_at": 1796687881.8149335
   },
   "仮面ライダー響鬼 トドロキ 超合金 フィギュア": {
     "median_price": null,
@@ -6900,9 +6900,9 @@
     "updated_at": 1796194741.9025362
   },
   "ウルトラマン フィギュア 現状品 まとめ売り": {
-    "median_price": 5099,
-    "sample_count": 18,
-    "updated_at": 1796194748.6111329
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796687898.1128163
   },
   "S.H.Figuarts 仮面ライダーセイバー ブレイブドラゴン フィギュアーツ": {
     "median_price": 5431,
@@ -6961,8 +6961,8 @@
   },
   "真骨彫製法 仮面ライダー響鬼 20th Anniversary": {
     "median_price": 9000,
-    "sample_count": 33,
-    "updated_at": 1796364269.3850787
+    "sample_count": 31,
+    "updated_at": 1796687934.1510494
   },
   "激安S.H.Figuarts 真骨彫製法 仮面ライダー響鬼 20th": {
     "median_price": null,
@@ -8315,9 +8315,9 @@
     "updated_at": 1796265768.8038461
   },
   "LUFFY s PIRATE MARK": {
-    "median_price": 2800,
-    "sample_count": 33,
-    "updated_at": 1796265775.1443853
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796687848.9646888
   },
   "装動 仮面ライダーゼッツ AGT5 6種セット": {
     "median_price": 4770,
@@ -10432,7 +10432,7 @@
   "ベイブレード コロコロコミック ベイゴマ 銀": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796364211.7707665
+    "updated_at": 1796687919.5182369
   },
   "SIC仮面ライダー1号とサイクロン": {
     "median_price": 4500,
@@ -15542,7 +15542,7 @@
   "アートワークスモンスターズ ン・ダグバ・ゼバ ダグバ 仮面ライダー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796491787.6141622
+    "updated_at": 1796687963.3714457
   },
   "3F レトロ 6LED クリップライト": {
     "median_price": null,
@@ -17912,7 +17912,7 @@
   "メガハウス アメリカンバトルドーム ver.ホワイト": {
     "median_price": 4299,
     "sample_count": 29,
-    "updated_at": 1796564525.5592704
+    "updated_at": 1796687868.0248735
   },
   "三国伝 黄蓋グフ 合体武装6種 他2体": {
     "median_price": null,
@@ -21058,5 +21058,70 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796684555.3071766
+  },
+  "47匠魂Vol.4 キカイダー サイドマシンA": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796687831.163472
+  },
+  "匠魂Vol.5 ハカイダーバイク": {
+    "median_price": 2600,
+    "sample_count": 23,
+    "updated_at": 1796687839.8864088
+  },
+  "匠魂Vol.4 ビジンダー サイドマシンB": {
+    "median_price": 1921,
+    "sample_count": 10,
+    "updated_at": 1796687844.2349596
+  },
+  "フィギュア 仮面ライダーファイズ アクセルフォーム 超合金": {
+    "median_price": 4500,
+    "sample_count": 11,
+    "updated_at": 1796687856.096509
+  },
+  "勇者伝説ブレイブガム ジェイデッカーセット": {
+    "median_price": 3750,
+    "sample_count": 20,
+    "updated_at": 1796687862.2738824
+  },
+  "HGシリーズ 仮面ライダー classic 弐": {
+    "median_price": 1477,
+    "sample_count": 10,
+    "updated_at": 1796687874.835844
+  },
+  "Figma 仮面ライダーオニキス 仮面ライダーリュウガ": {
+    "median_price": 6300,
+    "sample_count": 8,
+    "updated_at": 1796687892.039267
+  },
+  "S.H.Figuarts 仮面ライダーリバイ バイス 2点セット": {
+    "median_price": 7233,
+    "sample_count": 8,
+    "updated_at": 1796687905.050899
+  },
+  "仮面ライダーV3 S.H.Figuarts ハリケーン アクションフィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796687913.1811607
+  },
+  "S.H.Figuarts フィギュアーツ 仮面ライダーサイガ オーガ": {
+    "median_price": 17074,
+    "sample_count": 4,
+    "updated_at": 1796687927.5299907
+  },
+  "仮面ライダーV3 S.H.Figuarts ライダーマン アクションフィギュア": {
+    "median_price": 10516,
+    "sample_count": 4,
+    "updated_at": 1796687940.7266414
+  },
+  "ドックタグ ストリートファイター キーホルダー 平成初期": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796687946.4426706
+  },
+  "S.H.Figuarts ブラックサン BLACK SUN": {
+    "median_price": 9848,
+    "sample_count": 34,
+    "updated_at": 1796687953.1428993
   }
 }
