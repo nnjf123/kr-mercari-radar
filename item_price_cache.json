@@ -11087,7 +11087,7 @@
   "仮面ライダー フィギュアライズ プラモデル まとめ": {
     "median_price": 5800,
     "sample_count": 31,
-    "updated_at": 1796646407.777944
+    "updated_at": 1796766850.6116862
   },
   "装動 仮面ライダーゼッツ AGT1 Feat.装動": {
     "median_price": 1380,
@@ -17690,9 +17690,9 @@
     "updated_at": 1796655976.2793553
   },
   "ビーファイターカブトＤＸポピニカシリーズ超重甲機ネオビートマシンセット": {
-    "median_price": 2883,
-    "sample_count": 2,
-    "updated_at": 1796559867.3952334
+    "median_price": 3300,
+    "sample_count": 3,
+    "updated_at": 1796766838.6615925
   },
   "SHODO 仮面ライダーデルタ ライオトルーパーセット": {
     "median_price": null,
@@ -18347,7 +18347,7 @@
   "仮面ライダーメディコムトイＲＡＨシリーズ": {
     "median_price": 7341,
     "sample_count": 28,
-    "updated_at": 1796574298.360505
+    "updated_at": 1796766859.3396494
   },
   "S.H.Figuarts マシンハードボイルダー ガードチェイサー ドレイク": {
     "median_price": null,
@@ -23218,5 +23218,25 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796763199.1615045
+  },
+  "シン・仮面ライダー1号 掌動 XX 単品": {
+    "median_price": 2900,
+    "sample_count": 4,
+    "updated_at": 1796766846.2356298
+  },
+  "S.H.Figuarts 仮面ライダー剣 仮面ライダーギャレン": {
+    "median_price": 5170,
+    "sample_count": 35,
+    "updated_at": 1796766854.8991477
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーオーズ ラトラーターコンボ": {
+    "median_price": 9627,
+    "sample_count": 30,
+    "updated_at": 1796766866.122159
+  },
+  "S.H.Figuarts シャドームーン": {
+    "median_price": 7370,
+    "sample_count": 35,
+    "updated_at": 1796766873.089239
   }
 }
