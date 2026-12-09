@@ -557,7 +557,7 @@
   "フィギュア S.H.Figuarts メズール 仮面ライダーオーズ": {
     "median_price": 7508,
     "sample_count": 14,
-    "updated_at": 1796709148.3398812
+    "updated_at": 1796844862.9298763
   },
   "未開 S.H.Figuarts ｼｮｯｶｰ戦闘員 地獄の昭和怪人ｴﾃﾞｨｼｮﾝ": {
     "median_price": 8920,
@@ -3317,7 +3317,7 @@
   "SHODO 掌動 仮面ライダークウガ マイティフォーム": {
     "median_price": 5500,
     "sample_count": 22,
-    "updated_at": 1796739585.6090047
+    "updated_at": 1796844809.9180355
   },
   "SHODO-O 仮面ライダー6 全6種セット": {
     "median_price": 4800,
@@ -5265,9 +5265,9 @@
     "updated_at": 1796770665.4403262
   },
   "一番くじ 仮面ライダー ゼッツ ガヴ": {
-    "median_price": 5000,
-    "sample_count": 26,
-    "updated_at": 1796734592.226401
+    "median_price": 5050,
+    "sample_count": 24,
+    "updated_at": 1796844827.9448242
   },
   "アルティメットソリッド 仮面ライダー改 全6種": {
     "median_price": 2290,
@@ -5780,9 +5780,9 @@
     "updated_at": 1796142836.3536801
   },
   "トレーディングフィギュア 仮面ライダークウガ アルティメットフォーム ダークアイズver.": {
-    "median_price": 2427,
-    "sample_count": 12,
-    "updated_at": 1796748034.9980662
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1796844814.2608676
   },
   "一番くじ 機動戦士ガンダム A賞 シャア胸像型バンク": {
     "median_price": null,
@@ -9262,7 +9262,7 @@
   "ウルトラマンネクサス サウンドブラストショット ポピー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796655900.7999136
+    "updated_at": 1796844820.6735034
   },
   "SHODO-X 仮面ライダーパラドクス": {
     "median_price": null,
@@ -15510,9 +15510,9 @@
     "updated_at": 1796491747.1750839
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーアギト 25th": {
-    "median_price": 9540,
+    "median_price": 9590,
     "sample_count": 34,
-    "updated_at": 1796491753.0210495
+    "updated_at": 1796844879.6076772
   },
   "1 6リアルアクションヒーローズ 仮面ライダーアギト 津上翔一": {
     "median_price": null,
@@ -21290,9 +21290,9 @@
     "updated_at": 1796696832.266594
   },
   "SHODO-X 仮面ライダー14 仮面ライダーフォーゼ ベースステイツ": {
-    "median_price": 1437,
+    "median_price": 1337,
     "sample_count": 18,
-    "updated_at": 1796696838.8418565
+    "updated_at": 1796844803.7028356
   },
   "トレーディングフィギュア 仮面ライダー2号 サイクロン2号 特撮メカコレクション": {
     "median_price": null,
@@ -24808,5 +24808,60 @@
     "median_price": 16527,
     "sample_count": 34,
     "updated_at": 1796839936.5880473
+  },
+  "仮面ライダー新1号 フィギュアーツ フィギュア S.H.Figuarts": {
+    "median_price": 8665,
+    "sample_count": 29,
+    "updated_at": 1796844833.4359057
+  },
+  "figma 仮面ライダーナイト フィギュア 龍騎": {
+    "median_price": 4500,
+    "sample_count": 17,
+    "updated_at": 1796844837.2565484
+  },
+  "ショッカーライダー フィギュア 英雄勇像 とるモ限定": {
+    "median_price": 5400,
+    "sample_count": 5,
+    "updated_at": 1796844842.8608487
+  },
+  "コンバージ 仮面ライダー G3-X": {
+    "median_price": 3300,
+    "sample_count": 35,
+    "updated_at": 1796844847.126526
+  },
+  "RE4 エイダ フックショット": {
+    "median_price": 5499,
+    "sample_count": 5,
+    "updated_at": 1796844852.7830734
+  },
+  "S.H.フィギュアーツ 仮面ライダーエグゼイド アクションゲーマーレベル2": {
+    "median_price": 6414,
+    "sample_count": 30,
+    "updated_at": 1796844857.010596
+  },
+  "S.I.C. 仮面ライダー響鬼": {
+    "median_price": 2090,
+    "sample_count": 31,
+    "updated_at": 1796844867.5863678
+  },
+  "昭和レトロ テナント 幟 駄菓子屋": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796844871.4831781
+  },
+  "マーベルレジェンド グリーンゴブリン フィギュア ノーウェイホーム": {
+    "median_price": 12000,
+    "sample_count": 32,
+    "updated_at": 1796844883.9105766
+  },
+  "RMW 仮面ライダークウガ マイティーフォーム 1": {
+    "median_price": 8499,
+    "sample_count": 5,
+    "updated_at": 1796844889.2353997
+  },
+  "レインボー造型 1 5スケール RMW": {
+    "median_price": 13105,
+    "sample_count": 8,
+    "updated_at": 1796844892.9276404
   }
 }
