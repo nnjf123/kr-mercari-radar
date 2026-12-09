@@ -1222,7 +1222,7 @@
   "タミヤ ミニ四駆 イグニシオン 完成品": {
     "median_price": 4750,
     "sample_count": 4,
-    "updated_at": 1796004152.3304896
+    "updated_at": 1796849221.9369884
   },
   "フィギュア S.H.Figuarts 仮面ライダーオーズ サゴーゾ": {
     "median_price": null,
@@ -12397,7 +12397,7 @@
   "仮面ライダーBLACK GU Tシャツ 白": {
     "median_price": 2555,
     "sample_count": 3,
-    "updated_at": 1796417361.570309
+    "updated_at": 1796849207.8528016
   },
   "HG ガンレオン スーパーロボット大戦ＯＧ": {
     "median_price": 6635,
@@ -18387,7 +18387,7 @@
   "復刻版ポピニカ ジェットパイルダー号 マジンガーZ ジャンボマシンダー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796677123.1001654
+    "updated_at": 1796849248.9629438
   },
   "カプセル超合金ポピーPART3 全5種コンプセット 品": {
     "median_price": null,
@@ -21805,9 +21805,9 @@
     "updated_at": 1796709054.9444985
   },
   "RAH 仮面ライダー旧1号 033": {
-    "median_price": 5650,
-    "sample_count": 10,
-    "updated_at": 1796709061.5663888
+    "median_price": 3500,
+    "sample_count": 4,
+    "updated_at": 1796849214.358904
   },
   "フィギュア S.H.Figuarts アズ 仮面ライダーゼロワン": {
     "median_price": null,
@@ -24863,5 +24863,45 @@
     "median_price": 13105,
     "sample_count": 8,
     "updated_at": 1796844892.9276404
+  },
+  "フィギュア S.H.Figuarts GMライダーセット": {
+    "median_price": 5670,
+    "sample_count": 32,
+    "updated_at": 1796849203.825761
+  },
+  "ガンダムSEED 一番くじ 胸像 フリーダムガンダム": {
+    "median_price": 4547,
+    "sample_count": 34,
+    "updated_at": 1796849218.0782592
+  },
+  "s.h.フィギュアーツ ブーストライカー": {
+    "median_price": 8000,
+    "sample_count": 11,
+    "updated_at": 1796849227.079696
+  },
+  "S.H.Figuarts フィギュアーツ アンク": {
+    "median_price": 5929,
+    "sample_count": 32,
+    "updated_at": 1796849232.134803
+  },
+  "SO-DO CHRONICLE仮面ライダーギャレン レンゲルキングフォームセット": {
+    "median_price": 14221,
+    "sample_count": 32,
+    "updated_at": 1796849237.4682257
+  },
+  "S.H.Figuarts 仮面ライダーパンクジャック": {
+    "median_price": 7100,
+    "sample_count": 32,
+    "updated_at": 1796849241.743707
+  },
+  "S.H.Figuarts 仮面ライダーゼッツ カタストロム フィギュアーツ": {
+    "median_price": 10472,
+    "sample_count": 2,
+    "updated_at": 1796849255.2073705
+  },
+  "魂ネイションS.H.Figuarts真骨彫仮面ライダー1号": {
+    "median_price": 13650,
+    "sample_count": 34,
+    "updated_at": 1796849261.8776877
   }
 }
