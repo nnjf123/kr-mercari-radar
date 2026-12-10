@@ -417,7 +417,7 @@
   "トレーディングフィギュア デネブイマジン Motion Revive": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796821067.2192152
+    "updated_at": 1796938753.735684
   },
   "モーションリヴァイヴ4 仮面ライダー斬鬼 響鬼 フィギュア": {
     "median_price": null,
@@ -620,9 +620,9 @@
     "updated_at": 1795974249.528284
   },
   "SMP 勇者王ガオガイガー クリアカラーVer.": {
-    "median_price": 5024,
-    "sample_count": 12,
-    "updated_at": 1795976194.3561523
+    "median_price": 4883,
+    "sample_count": 11,
+    "updated_at": 1796938786.7333622
   },
   "フィギュア S.H.Figuarts 仮面ライダー新1号 50th": {
     "median_price": 8200,
@@ -4536,8 +4536,8 @@
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダー響鬼 20th": {
     "median_price": 9000,
-    "sample_count": 32,
-    "updated_at": 1796600672.6781943
+    "sample_count": 31,
+    "updated_at": 1796938806.3199277
   },
   "仮面ライダー マスクコレクション マスコレ 16体セット": {
     "median_price": null,
@@ -14922,7 +14922,7 @@
   "SIC匠魂 仮面ライダー ヒビキ・イブキ・電王ロッド": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796821137.0280626
+    "updated_at": 1796938760.228069
   },
   "ラビット 様 リクエスト 2点": {
     "median_price": 3373,
@@ -17275,9 +17275,9 @@
     "updated_at": 1796549386.9263608
   },
   "SO-DO": {
-    "median_price": 8500,
-    "sample_count": 29,
-    "updated_at": 1796815107.8099415
+    "median_price": 3932,
+    "sample_count": 33,
+    "updated_at": 1796938747.9468775
   },
   "一番くじ 仮面ライダーセイバーA賞WORLDLISE仮面ライダーセイバー": {
     "median_price": null,
@@ -21120,9 +21120,9 @@
     "updated_at": 1796687946.4426706
   },
   "S.H.Figuarts ブラックサン BLACK SUN": {
-    "median_price": 9848,
-    "sample_count": 34,
-    "updated_at": 1796687953.1428993
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796938818.1976066
   },
   "SPIRITS 英雄勇像 仮面ライダーゼロワン 仮面ライダーゼロワン": {
     "median_price": null,
@@ -24187,7 +24187,7 @@
   "ドラゴンボールZ HG 12 フリーザ": {
     "median_price": 3200,
     "sample_count": 13,
-    "updated_at": 1796808143.1705968
+    "updated_at": 1796938769.6930664
   },
   "装動 ゲンム 無双ゲーマー AB": {
     "median_price": 1200,
@@ -26498,5 +26498,40 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1796933855.5793161
+  },
+  "ポピニカ トライチェイサー2000 カラー違いの2体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796938774.6377776
+  },
+  "たか様 リクエスト 5点 まとめ商品": {
+    "median_price": 4148,
+    "sample_count": 33,
+    "updated_at": 1796938782.2307348
+  },
+  "仮面ライダーギーツ リボルブチェンジフィギュア 一部欠品 まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1796938792.8153887
+  },
+  "真骨彫 仮面ライダー ファイズ アクセルフォーム風": {
+    "median_price": 10500,
+    "sample_count": 9,
+    "updated_at": 1796938799.6054773
+  },
+  "S.H.Figuarts サイクロン号 シン・仮面ライダー 限定": {
+    "median_price": 6316,
+    "sample_count": 35,
+    "updated_at": 1796938810.8070529
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダー龍騎": {
+    "median_price": 13190,
+    "sample_count": 34,
+    "updated_at": 1796938824.9889688
+  },
+  "S.H.Figuarts 仮面ライダーギーツⅨ": {
+    "median_price": 16527,
+    "sample_count": 34,
+    "updated_at": 1796938831.564016
   }
 }
