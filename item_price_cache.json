@@ -547,7 +547,7 @@
   "S.H.Figuarts ショッカー戦闘員 地獄の昭和怪人エディション": {
     "median_price": 6270,
     "sample_count": 35,
-    "updated_at": 1796646482.453326
+    "updated_at": 1797101075.0362487
   },
   "S.H.Figuarts 仮面ライダーブラック": {
     "median_price": 8030,
@@ -955,9 +955,9 @@
     "updated_at": 1795995221.4467695
   },
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ ラストワン賞": {
-    "median_price": 15000,
+    "median_price": 14000,
     "sample_count": 35,
-    "updated_at": 1796684561.7761111
+    "updated_at": 1797101099.5488315
   },
   "装動 仮面ライダーセイバー Book1 3": {
     "median_price": null,
@@ -2580,9 +2580,9 @@
     "updated_at": 1796033252.0815897
   },
   "フィギュア S.H.Figuarts ライドストライカー ジカンギレード": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796876204.8042214
+    "median_price": 6280,
+    "sample_count": 33,
+    "updated_at": 1797101093.7493827
   },
   "装動仮面ライダーゼッツ ロードスリーブースター Ａ Ｂ": {
     "median_price": 3249,
@@ -14552,7 +14552,7 @@
   "SIC匠魂 フィギュアまとめ売り アカレンジャー・ライダーマン": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796821223.7688706
+    "updated_at": 1797101068.6607757
   },
   "フィギュアーツ 仮面ライダーウォズギンガファイナリー用 高発色シール": {
     "median_price": null,
@@ -16260,9 +16260,9 @@
     "updated_at": 1796525726.5756063
   },
   "一番くじ デジモン B賞 インペリアルドラモン": {
-    "median_price": 7666,
+    "median_price": 7500,
     "sample_count": 33,
-    "updated_at": 1796525731.6037805
+    "updated_at": 1797101083.819554
   },
   "シン・仮面ライダー 一番くじ フィギュア グッズセット": {
     "median_price": 3289,
@@ -25702,7 +25702,7 @@
   "トレーディングフィギュア 仮面ライダースーパー1 アルティメットソリッド 仮面ライダー4": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796896451.4708831
+    "updated_at": 1797101054.7355378
   },
   "80626B SHODO仮面ライダーOUTSIDER 3 ゴ・ガドル・バ": {
     "median_price": null,
@@ -30273,5 +30273,25 @@
     "median_price": 13000,
     "sample_count": 35,
     "updated_at": 1797097851.2959156
+  },
+  "魂ネイションズ限定 S.H.フィギュアーツ 武装チェイサーセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797101061.423686
+  },
+  "仮面ライダー ガンバライジング 7th Anniversary": {
+    "median_price": 2000,
+    "sample_count": 5,
+    "updated_at": 1797101080.0742917
+  },
+  "ART WORKS MONSTERS コーカサスビートルアンデッド": {
+    "median_price": 6600,
+    "sample_count": 13,
+    "updated_at": 1797101089.7338645
+  },
+  "S.H.Figuarts ティガダーク": {
+    "median_price": 17500,
+    "sample_count": 35,
+    "updated_at": 1797101103.8277323
   }
 }
