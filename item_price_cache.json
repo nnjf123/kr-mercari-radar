@@ -572,7 +572,7 @@
   "S.H.フィギュアーツ ショッカー戦闘員 地獄の昭和怪人エディション": {
     "median_price": 6859,
     "sample_count": 6,
-    "updated_at": 1796778761.1697774
+    "updated_at": 1797199300.28234
   },
   "30. S.H.Figuarts ショッカー戦闘員 地獄の昭和怪人エディション": {
     "median_price": null,
@@ -4410,9 +4410,9 @@
     "updated_at": 1796082474.2783666
   },
   "S.H.Figuarts 仮面ライダークウガ グローイングフォーム": {
-    "median_price": 9400,
+    "median_price": 9000,
     "sample_count": 31,
-    "updated_at": 1797093797.0869558
+    "updated_at": 1797199320.3892143
   },
   "SO-DO CHRONICLE 仮面ライダーカブト2": {
     "median_price": 2310,
@@ -15990,9 +15990,9 @@
     "updated_at": 1796521877.719026
   },
   "BLOKEES 聖闘士星矢 第1弾 群星版": {
-    "median_price": 2699,
-    "sample_count": 34,
-    "updated_at": 1796521889.287779
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797199306.802483
   },
   "デフォルメクス ライナーフォーム": {
     "median_price": 1869,
@@ -28095,9 +28095,9 @@
     "updated_at": 1797015078.0629895
   },
   "仮面ライダーBLACK 装着変身シリーズEX バトルホッパー アクロバッター": {
-    "median_price": 7200,
-    "sample_count": 8,
-    "updated_at": 1797015082.539192
+    "median_price": 6900,
+    "sample_count": 7,
+    "updated_at": 1797199313.7400236
   },
   "SIC 仮面ライダーW 仮面ライダーW サイクロンジョーカー": {
     "median_price": 6999,
@@ -32353,5 +32353,50 @@
     "median_price": 8750,
     "sample_count": 6,
     "updated_at": 1797195634.727429
+  },
+  "仮面ライダークウガ トライチェイサー2000 フィギュア": {
+    "median_price": 8444,
+    "sample_count": 32,
+    "updated_at": 1797199274.1664014
+  },
+  "figma 仮面ライダー フィギュア": {
+    "median_price": 5000,
+    "sample_count": 30,
+    "updated_at": 1797199278.6702106
+  },
+  "レトロ ゴレンジャー 大ぎゃくてんゲーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797199282.5538616
+  },
+  "S.H.Figuarts 仮面ライダージオウ": {
+    "median_price": 8030,
+    "sample_count": 33,
+    "updated_at": 1797199288.5547998
+  },
+  "フィギュア 仮面ライダーBLACK 装着変身 超合金": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797199293.7453537
+  },
+  "フィギュアーツ 真骨彫 仮面ライダー 真アギト展": {
+    "median_price": 19200,
+    "sample_count": 33,
+    "updated_at": 1797199324.855116
+  },
+  "Mythic Legions ミシックレギオンズ 6インチ": {
+    "median_price": 12800,
+    "sample_count": 9,
+    "updated_at": 1797199332.1062784
+  },
+  "S.H.Figuarts 仮面ライダー クローズエボル": {
+    "median_price": 10230,
+    "sample_count": 34,
+    "updated_at": 1797199336.6577756
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーオーズ タジャドル": {
+    "median_price": 13100,
+    "sample_count": 34,
+    "updated_at": 1797199342.501261
   }
 }
