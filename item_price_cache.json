@@ -705,9 +705,9 @@
     "updated_at": 1795986299.837718
   },
   "一番くじ 仮面ライダーマイス A賞 MASTERLISE": {
-    "median_price": 4999,
-    "sample_count": 35,
-    "updated_at": 1797043512.0601172
+    "median_price": 4660,
+    "sample_count": 34,
+    "updated_at": 1797195597.1342192
   },
   "スーパーロボット 超合金 グレンラガン": {
     "median_price": 8850,
@@ -3942,7 +3942,7 @@
   "DG 仮面ライダー1 ブラック将軍 左腕ドリルver": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796522156.258578
+    "updated_at": 1797195612.3052285
   },
   "SHODO-X 仮面ライダーアギト 新たなる目覚め プレミアム": {
     "median_price": 11700,
@@ -9355,9 +9355,9 @@
     "updated_at": 1796744436.421642
   },
   "フィギュア 仮面ライダー龍騎サバイブ 仮面ライダー龍騎 ライダー": {
-    "median_price": 3000,
-    "sample_count": 27,
-    "updated_at": 1797075761.97162
+    "median_price": 3750,
+    "sample_count": 24,
+    "updated_at": 1797195571.4601145
   },
   "牙狼 GARO イクイップ プロップ": {
     "median_price": 4000,
@@ -9917,7 +9917,7 @@
   "フィギュア S.H.Figuarts シャドーチェイサー 仮面ライダー剣": {
     "median_price": 5552,
     "sample_count": 18,
-    "updated_at": 1797089069.804325
+    "updated_at": 1797195602.8837168
   },
   "JOE BAR TEAM Kawasaki": {
     "median_price": 7250,
@@ -15595,9 +15595,9 @@
     "updated_at": 1796498355.4653513
   },
   "Motion Revive Series 仮面ライダー電王": {
-    "median_price": 2350,
-    "sample_count": 16,
-    "updated_at": 1796834757.0030928
+    "median_price": 1447,
+    "sample_count": 12,
+    "updated_at": 1797195593.2631423
   },
   "装動 仮面ライダーゼッツ エクスドリーム ノクス": {
     "median_price": 4770,
@@ -16395,9 +16395,9 @@
     "updated_at": 1796529440.849106
   },
   "S.H.Figuarts ゴーカイシルバー 海賊戦隊ゴーカイジャー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796529447.712295
+    "median_price": 4950,
+    "sample_count": 24,
+    "updated_at": 1797195579.3927944
   },
   "マスコレ 1号桜島 ショッカー首領 アポロガイスト": {
     "median_price": null,
@@ -18445,9 +18445,9 @@
     "updated_at": 1796673868.1292892
   },
   "フィギュア ミラーモンスターズ02 装着変身EX 仮面ライダー龍騎": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796853343.331801
+    "median_price": 6766,
+    "sample_count": 10,
+    "updated_at": 1797195618.930942
   },
   "S.H.Figuarts 真骨彫製法仮面ライダーカブト 10thフィギュアーツ": {
     "median_price": null,
@@ -27397,7 +27397,7 @@
   "英雄勇像 スカイライダー A 仮面ライダー": {
     "median_price": 3800,
     "sample_count": 7,
-    "updated_at": 1796980356.1823192
+    "updated_at": 1797195585.6152763
   },
   "S.H.Figuarts 仮面NEW電王 ストライクフォーム トリロジーVer": {
     "median_price": null,
@@ -28712,7 +28712,7 @@
   "S.H.Figuarts 仮面ライダーガタック バイク ガタックエクステンダー": {
     "median_price": 10648,
     "sample_count": 5,
-    "updated_at": 1797036677.1951225
+    "updated_at": 1797195607.2591908
   },
   "S.H.Figuarts真骨彫製法仮面ライダー響鬼20th Anniversar": {
     "median_price": 9000,
@@ -30287,7 +30287,7 @@
   "ART WORKS MONSTERS コーカサスビートルアンデッド": {
     "median_price": 6600,
     "sample_count": 13,
-    "updated_at": 1797101089.7338645
+    "updated_at": 1797195625.4843442
   },
   "S.H.Figuarts ティガダーク": {
     "median_price": 17500,
@@ -32338,5 +32338,20 @@
     "median_price": 8040,
     "sample_count": 29,
     "updated_at": 1797192329.6962054
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ A賞B賞": {
+    "median_price": 8950,
+    "sample_count": 33,
+    "updated_at": 1797195575.1844094
+  },
+  "仮面ライダー電王 3倍遊べる かるた": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797195629.2008598
+  },
+  "Figure-rise Standard 仮面ライダー電王 4体セット": {
+    "median_price": 8750,
+    "sample_count": 6,
+    "updated_at": 1797195634.727429
   }
 }
