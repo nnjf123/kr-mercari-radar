@@ -5305,9 +5305,9 @@
     "updated_at": 1796119626.352646
   },
   "プラモデル Figure-rise Standard 仮面ライダーディケイド": {
-    "median_price": 4500,
-    "sample_count": 33,
-    "updated_at": 1796637930.8649251
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797187530.8017771
   },
   "figma 仮面ライダーナイト フィギュア 仮面ライダー龍騎": {
     "median_price": 4473,
@@ -5832,7 +5832,7 @@
   "プラモデル Figure-rise Standard 仮面ライダーW": {
     "median_price": 3500,
     "sample_count": 35,
-    "updated_at": 1796998805.4740777
+    "updated_at": 1797187537.061771
   },
   "超メルカリ市限定価格 フィギュア まとめ売り": {
     "median_price": 8138,
@@ -7397,7 +7397,7 @@
   "クランキン 仮面ライダー フィギュア": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796960304.9122455
+    "updated_at": 1797187521.660484
   },
   "フィギュア 仮面ライダーオーズ タジャドルコンボ 一番くじ仮面ライダーシリーズ": {
     "median_price": 1900,
@@ -25665,9 +25665,9 @@
     "updated_at": 1796889212.2306085
   },
   "Figure-rise Standard 仮面ライダークウガ": {
-    "median_price": 5521,
-    "sample_count": 31,
-    "updated_at": 1796889216.6430082
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797187546.7599406
   },
   "S1269 S.H.フィギュアーツ 仮面ライダー龍騎 仮面ライダーガイ": {
     "median_price": null,
@@ -29480,9 +29480,9 @@
     "updated_at": 1797071312.0751634
   },
   "Zガンダム ZZガンダム バルバトス等 ガンダム": {
-    "median_price": 11850,
-    "sample_count": 4,
-    "updated_at": 1797071317.2172823
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797187514.6355207
   },
   "メカコレクション 仮面ライダーシリーズ 新サイクロン号": {
     "median_price": 1829,
@@ -32263,5 +32263,25 @@
     "median_price": 19000,
     "sample_count": 28,
     "updated_at": 1797184266.440589
+  },
+  "未組立 HGUC 黒い三連星 ザクI": {
+    "median_price": 2980,
+    "sample_count": 35,
+    "updated_at": 1797187542.4758115
+  },
+  "S.H.Figuarts 仮面ライダー鎧武 仮面ライダーバロン レモンエナジーアームズ": {
+    "median_price": 3783,
+    "sample_count": 35,
+    "updated_at": 1797187553.917039
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダーアギト グランドフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797187560.2772133
+  },
+  "S.H.Figuarts チェン刑事 ジャッキーチェン ポリスストーリー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797187567.2550366
   }
 }
