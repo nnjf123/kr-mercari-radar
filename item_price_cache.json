@@ -10475,9 +10475,9 @@
     "updated_at": 1796364276.4315422
   },
   "怪獣 キングギドラ フィギュア ゴジラ": {
-    "median_price": 2939,
-    "sample_count": 34,
-    "updated_at": 1796774370.5703952
+    "median_price": 3299,
+    "sample_count": 32,
+    "updated_at": 1797206643.6303074
   },
   "装動 仮面ライダーゼッツ ハートオブインパクト 9": {
     "median_price": null,
@@ -18440,9 +18440,9 @@
     "updated_at": 1796577730.5215235
   },
   "HDM 創絶 仮面ライダー フィギュア": {
-    "median_price": 1239,
+    "median_price": 1265,
     "sample_count": 22,
-    "updated_at": 1796673868.1292892
+    "updated_at": 1797206663.8673327
   },
   "フィギュア ミラーモンスターズ02 装着変身EX 仮面ライダー龍騎": {
     "median_price": 6766,
@@ -19177,7 +19177,7 @@
   "S.H.Figuarts 仮面ライダーリバイス フィギュアポージングミニブック": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796616414.0006158
+    "updated_at": 1797206619.6638522
   },
   "BLOKEES 仮面ライダービルド シークレット 日本未発売": {
     "median_price": null,
@@ -21117,7 +21117,7 @@
   "ドックタグ ストリートファイター キーホルダー 平成初期": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796687946.4426706
+    "updated_at": 1797206655.832771
   },
   "S.H.Figuarts ブラックサン BLACK SUN": {
     "median_price": null,
@@ -32483,5 +32483,50 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797203231.6314962
+  },
+  "タミヤ ミニ四駆 ライキリ クリアボディセット": {
+    "median_price": 1490,
+    "sample_count": 18,
+    "updated_at": 1797206606.876229
+  },
+  "装動 仮面ライダー ティグル AB": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797206613.2707987
+  },
+  "デビルマン ジンメン S.I.C. キカイダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797206625.8227773
+  },
+  "一番くじ カイジ ラストワン 沼": {
+    "median_price": 9500,
+    "sample_count": 34,
+    "updated_at": 1797206632.3666866
+  },
+  "真骨彫製法 仮面ライダーバロン バナナアームズ 鎧武": {
+    "median_price": 7392,
+    "sample_count": 35,
+    "updated_at": 1797206639.368781
+  },
+  "S.I.C. 仮面ライダーオーズ プトティラコンボ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797206648.9067469
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダーディケイド コンプリートフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797206670.8609326
+  },
+  "装動仮面ライダーマイス 合計20個まとめ売り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797206677.3612309
+  },
+  "S.H.F仮面ライダーエグゼイド ムテキゲーマー 平成ジェネレーションズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797206683.9580116
   }
 }
