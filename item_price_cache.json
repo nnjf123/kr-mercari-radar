@@ -12717,7 +12717,7 @@
   "1993忍者戦隊カクレンジャー ニンジャブラック フィギュア": {
     "median_price": 2200,
     "sample_count": 5,
-    "updated_at": 1796427990.7928395
+    "updated_at": 1797368247.5390196
   },
   "仮面ライダー デフォルメフィギュア 12体セット 一番くじ": {
     "median_price": null,
@@ -15790,9 +15790,9 @@
     "updated_at": 1796513524.6489863
   },
   "値下げ 仮面ライダー電王 ウラタロス フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797135621.495091
+    "median_price": 1799,
+    "sample_count": 20,
+    "updated_at": 1797368242.8225749
   },
   "一番くじ ドラゴンボールZ ギニュー特戦隊 フィギュア": {
     "median_price": 5499,
@@ -27382,7 +27382,7 @@
   "仮面ライダーオーズ タトバコンボ 仮面ライダーオーズ OOO": {
     "median_price": 3382,
     "sample_count": 23,
-    "updated_at": 1797212530.2842934
+    "updated_at": 1797368253.830366
   },
   "英雄勇像 仮面ライダーBLACK RX フィギュア": {
     "median_price": 3600,
@@ -35153,5 +35153,70 @@
     "median_price": 8999,
     "sample_count": 17,
     "updated_at": 1797363824.6296384
+  },
+  "トレーディングフィギュア 蜘蛛男 特撮ヒーローズ 仮面ライダー": {
+    "median_price": 1988,
+    "sample_count": 2,
+    "updated_at": 1797368222.019242
+  },
+  "KAMEsan 様 リクエスト 2点": {
+    "median_price": 1600,
+    "sample_count": 15,
+    "updated_at": 1797368225.7841222
+  },
+  "S.I.C. VOL.29 仮面ライダーファイズブラスターフォーム": {
+    "median_price": 5790,
+    "sample_count": 16,
+    "updated_at": 1797368232.9225638
+  },
+  "トレーディングフィギュア 蜂女 特撮ヒーローズ 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797368236.9753046
+  },
+  "特撮メカコレクション ライダーマシンロニクル 全5種コンプリートセット⑯": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797368258.0190377
+  },
+  "18D S.I.C.仮面ライダークウガ VOL.13": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797368265.7555633
+  },
+  "掌動EXCEED 仮面ライダーカブト セット": {
+    "median_price": 3700,
+    "sample_count": 28,
+    "updated_at": 1797368273.9311056
+  },
+  "限定 S.H.Figuarts 仮面ライダーゼロドライブ": {
+    "median_price": 5945,
+    "sample_count": 6,
+    "updated_at": 1797368278.2932632
+  },
+  "仮面ライダー アマゾン フィギュア ポピニカ": {
+    "median_price": 2100,
+    "sample_count": 20,
+    "updated_at": 1797368284.6862423
+  },
+  "特大 アメリカンバイク ハーレー ブリキ": {
+    "median_price": 6400,
+    "sample_count": 3,
+    "updated_at": 1797368290.817062
+  },
+  "S.H.Figuarts 仮面ライダー まとめ売り": {
+    "median_price": 18500,
+    "sample_count": 30,
+    "updated_at": 1797368294.5509453
+  },
+  "TAMASHII NATIONS S.H.フィギュアーツ 仮面ライダービルド": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797368298.4991922
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ A賞C賞ラストワン賞": {
+    "median_price": 23666,
+    "sample_count": 16,
+    "updated_at": 1797368304.5113246
   }
 }
