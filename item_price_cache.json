@@ -350,9 +350,9 @@
     "updated_at": 1797270714.2495131
   },
   "食玩 トレーディングフィギュア 仮面ライダーカブト ライダーフォーム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1795973111.3006465
+    "median_price": 1460,
+    "sample_count": 23,
+    "updated_at": 1797372451.7799444
   },
   "トレーディングフィギュア ナスカ・ドーパント DG 仮面ライダーシリーズ": {
     "median_price": null,
@@ -557,7 +557,7 @@
   "フィギュア S.H.Figuarts メズール 仮面ライダーオーズ": {
     "median_price": 7999,
     "sample_count": 15,
-    "updated_at": 1797270930.6910267
+    "updated_at": 1797372498.9188168
   },
   "未開 S.H.Figuarts ｼｮｯｶｰ戦闘員 地獄の昭和怪人ｴﾃﾞｨｼｮﾝ": {
     "median_price": 8920,
@@ -4692,7 +4692,7 @@
   "貴重 仮面ライダーアギト 装着変身 アクション３怪人セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797264447.2283149
+    "updated_at": 1797372464.0219388
   },
   "フィギュア S.H.Figuarts 仮面ライダードライブ タイプスピード": {
     "median_price": null,
@@ -5292,7 +5292,7 @@
   "一番くじ 仮面ライダー MY-TH B賞": {
     "median_price": 3600,
     "sample_count": 25,
-    "updated_at": 1797270825.8808117
+    "updated_at": 1797372447.7346387
   },
   "仮面ライダーアクセル フィギュアーツ ダブル フィギュア": {
     "median_price": 6700,
@@ -10220,9 +10220,9 @@
     "updated_at": 1796360055.8838825
   },
   "アルティメットソリッド サイクロン2号 Ver THE": {
-    "median_price": 4345,
-    "sample_count": 8,
-    "updated_at": 1796360063.4332874
+    "median_price": 4620,
+    "sample_count": 27,
+    "updated_at": 1797372479.0740511
   },
   "SPIRITS S.H.Figuarts 仮面ライダー 令和": {
     "median_price": null,
@@ -26482,7 +26482,7 @@
   "ポピー製 ライダーマン・V3・アマゾン・仮面ライダー1号": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796933834.2081573
+    "updated_at": 1797372485.554247
   },
   "超合金魂GX-101X ワンエイト ONE EIGHT": {
     "median_price": 17800,
@@ -26912,7 +26912,7 @@
   "ライダーマスクコレクション 5点セット": {
     "median_price": 2222,
     "sample_count": 13,
-    "updated_at": 1796960262.976416
+    "updated_at": 1797372441.811645
   },
   "ライダーマスクコレクション 3体セット カブト ガタック": {
     "median_price": null,
@@ -28072,7 +28072,7 @@
   "アニメ系CD 仮面ライダークウガ 25th Anniversary": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797015015.4244347
+    "updated_at": 1797372471.389065
   },
   "S.H.Figuarts ウルトラマンオーブオリジン オーブダーク": {
     "median_price": 6645,
@@ -31117,7 +31117,7 @@
   "一番くじ 仮面ライダー マイス B賞": {
     "median_price": 5111,
     "sample_count": 33,
-    "updated_at": 1797143588.768162
+    "updated_at": 1797372459.4756262
   },
   "仮面ライダーアクションフィギュア 仮面ライダードォーン": {
     "median_price": 4000,
@@ -35218,5 +35218,60 @@
     "median_price": 23666,
     "sample_count": 16,
     "updated_at": 1797368304.5113246
+  },
+  "装動 仮面ライダーゼロワン 仮面ライダー1型 完成セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797372397.524361
+  },
+  "装動 仮面ライダーゼロワン 仮面ライダー001 完成セット": {
+    "median_price": 2027,
+    "sample_count": 4,
+    "updated_at": 1797372403.5244112
+  },
+  "装動 仮面ライダーゼロワン フレイミングタイガー完成セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797372410.0261347
+  },
+  "装動 仮面ライダーゼロワン フレイミングタイガー 完成セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797372416.371658
+  },
+  "装動 仮面ライダーゼロワン バイティングシャーク完成セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797372422.4203646
+  },
+  "創動 仮面ライダービルド ファントムビルド完成セット": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797372430.196125
+  },
+  "装動 仮面ライダーゼロワン フリージングベアー完成セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797372433.9091663
+  },
+  "装動ゼッツAGT5 仮面ライダーノクス ミッドナイトシャドウ": {
+    "median_price": 2100,
+    "sample_count": 35,
+    "updated_at": 1797372455.453575
+  },
+  "アニメ キャラクター グッズ ノンジャンル": {
+    "median_price": 5500,
+    "sample_count": 35,
+    "updated_at": 1797372493.5188622
+  },
+  "一番くじ 仮面ライダーマイス ゼッツ フィギュア": {
+    "median_price": 11150,
+    "sample_count": 34,
+    "updated_at": 1797372507.5680642
+  },
+  "S.H.フィギュアーツ シン・仮面ライダー サイクロン号 2個セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797372511.2395675
   }
 }
