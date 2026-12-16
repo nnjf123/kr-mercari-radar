@@ -6080,9 +6080,9 @@
     "updated_at": 1797301239.5672433
   },
   "S.H.Figuarts 仮面ライダーファイズ ブラスターフォーム": {
-    "median_price": 7650,
+    "median_price": 7350,
     "sample_count": 34,
-    "updated_at": 1796896577.5239847
+    "updated_at": 1797447568.7817175
   },
   "S.H.Figuarts ウルトラマンノア": {
     "median_price": 18500,
@@ -29402,7 +29402,7 @@
   "英雄勇像 仮面ライダー1号 フィギュア プライズ": {
     "median_price": 3343,
     "sample_count": 28,
-    "updated_at": 1797276039.6564233
+    "updated_at": 1797447572.7787924
   },
   "SHODO 掌動 仮面ライダーVS オーズ": {
     "median_price": null,
@@ -32327,7 +32327,7 @@
   "おもちゃ ダークカブトゼクター 仮面ライダーカブト": {
     "median_price": 23824,
     "sample_count": 2,
-    "updated_at": 1797192308.6329374
+    "updated_at": 1797447585.0939486
   },
   "SHODO仮面ライダーシリーズ 18点セット": {
     "median_price": null,
@@ -37208,5 +37208,30 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797444337.8588984
+  },
+  "S.H.Figuarts 仮面ライダーフォーゼ フィギュアーツ": {
+    "median_price": 4140,
+    "sample_count": 34,
+    "updated_at": 1797447565.0882328
+  },
+  "マスクコレクション 15体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797447578.5130289
+  },
+  "仮面ライダーギーツ リボルブチェンジセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797447590.9894946
+  },
+  "仮面ライダー ワールドコレクタブルフィギュア 昭和ライダーセット": {
+    "median_price": 7000,
+    "sample_count": 19,
+    "updated_at": 1797447597.721886
+  },
+  "仮面ライダーギーツIX フィギュアーツ": {
+    "median_price": 16850,
+    "sample_count": 34,
+    "updated_at": 1797447603.5140738
   }
 }
