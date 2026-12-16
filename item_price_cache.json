@@ -767,7 +767,7 @@
   "S.H.Figuarts 仮面ライダーリバイ レックスゲノム": {
     "median_price": 3490,
     "sample_count": 28,
-    "updated_at": 1797352623.547362
+    "updated_at": 1797452339.043604
   },
   "S.H.Figuarts 仮面ライダーエターナル": {
     "median_price": null,
@@ -830,9 +830,9 @@
     "updated_at": 1797334003.2128575
   },
   "一番くじ 仮面ライダーマイス B賞 フィギュア": {
-    "median_price": 5099,
+    "median_price": 5600,
     "sample_count": 33,
-    "updated_at": 1797352613.5001316
+    "updated_at": 1797452332.3974147
   },
   "掌動 SHODO-XX 仮面ライダー 09": {
     "median_price": 1666,
@@ -4310,9 +4310,9 @@
     "updated_at": 1796739716.984537
   },
   "S.H.Figuarts 仮面ライダーデモンズ スパイダーゲノム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796082347.399108
+    "median_price": 4500,
+    "sample_count": 35,
+    "updated_at": 1797452350.7989962
   },
   "S.H.Figuarts 仮面ライダーレーザーターボ バイクゲーマーレベル0": {
     "median_price": 4892,
@@ -22685,9 +22685,9 @@
     "updated_at": 1797097722.9330165
   },
   "創絶 アルティメットソリッド 仮面ライダーまとめ売り": {
-    "median_price": 3750,
-    "sample_count": 12,
-    "updated_at": 1797192284.261009
+    "median_price": 3250,
+    "sample_count": 5,
+    "updated_at": 1797452347.079548
   },
   "装動 仮面ライダーギーツ まとめ売り ジャンク品": {
     "median_price": 6000,
@@ -37238,5 +37238,20 @@
     "median_price": null,
     "sample_count": 1,
     "updated_at": 1797449755.51111
+  },
+  "フィギュア S.I.C. 極魂 仮面ライダークウガ": {
+    "median_price": 4840,
+    "sample_count": 35,
+    "updated_at": 1797452342.9705894
+  },
+  "仮面ライダー マスクコレクション 7体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797452357.9400694
+  },
+  "仮面ライダークウガ タイタンフォーム 55th Anniversary": {
+    "median_price": 14000,
+    "sample_count": 3,
+    "updated_at": 1797452364.9238987
   }
 }
