@@ -562,7 +562,7 @@
   "未開 S.H.Figuarts ｼｮｯｶｰ戦闘員 地獄の昭和怪人ｴﾃﾞｨｼｮﾝ": {
     "median_price": 8920,
     "sample_count": 2,
-    "updated_at": 1797089137.4085479
+    "updated_at": 1797449768.1223705
   },
   "限定 S.H.Figuarts メズール 仮面ライダーオーズ": {
     "median_price": 8175,
@@ -23252,7 +23252,7 @@
   "アニメ系CD 仮面ライダーアギト 25th Anniversary": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797294907.341033
+    "updated_at": 1797449761.5649815
   },
   "S.H.Figuarts 仮面ライダーグリドン ライチアームズ": {
     "median_price": 3777,
@@ -37233,5 +37233,10 @@
     "median_price": 16850,
     "sample_count": 34,
     "updated_at": 1797447603.5140738
+  },
+  "ポピー 平和の戦士ピースメーカー 仮面ライダー 仮面ライダーアマゾン": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797449755.51111
   }
 }
