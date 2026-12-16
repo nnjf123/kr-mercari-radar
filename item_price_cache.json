@@ -625,9 +625,9 @@
     "updated_at": 1797290353.5575242
   },
   "フィギュア S.H.Figuarts 仮面ライダー新1号 50th": {
-    "median_price": 8200,
-    "sample_count": 35,
-    "updated_at": 1795976198.7723992
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797439043.9082928
   },
   "コンバージ仮面ライダー ジーニーアスフォーム ブラックホールフォーム": {
     "median_price": null,
@@ -2135,9 +2135,9 @@
     "updated_at": 1796021882.689358
   },
   "食玩 トレーディングフィギュア 仮面ライダーカブト ハイパーフォーム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796980181.0256007
+    "median_price": 1478,
+    "sample_count": 22,
+    "updated_at": 1797438981.7419333
   },
   "CONVERGE KAMEN RIDER オルタナティブ・ゼロ": {
     "median_price": 1705,
@@ -4315,9 +4315,9 @@
     "updated_at": 1796082347.399108
   },
   "S.H.Figuarts 仮面ライダーレーザーターボ バイクゲーマーレベル0": {
-    "median_price": 4809,
+    "median_price": 4892,
     "sample_count": 35,
-    "updated_at": 1797079531.8057725
+    "updated_at": 1797439039.9917986
   },
   "ステルスレイダー ハイパーヨーヨー 超速スピナー コロコロコミック": {
     "median_price": null,
@@ -9347,7 +9347,7 @@
   "食玩 トレーディングフィギュア マシントルネイダーセット SHODO-X": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797175735.573794
+    "updated_at": 1797439012.388469
   },
   "ONE PIECE LUFFY S": {
     "median_price": 2899,
@@ -9380,9 +9380,9 @@
     "updated_at": 1797417469.8672173
   },
   "食玩 トレーディングフィギュア スカイターボセット SHODO-X": {
-    "median_price": 1087,
+    "median_price": 1174,
     "sample_count": 15,
-    "updated_at": 1797307292.0398023
+    "updated_at": 1797438991.3476672
   },
   "仮面ライダーアマゾンズ モグラアマゾン Tシャツ Mサイズ": {
     "median_price": null,
@@ -11050,9 +11050,9 @@
     "updated_at": 1796381974.6437197
   },
   "フィギュア 仮面ライダーアギト グランドフォーム 通常カラー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797333939.031117
+    "median_price": 2707,
+    "sample_count": 17,
+    "updated_at": 1797439000.19593
   },
   "AI調べ S.I.C. 匠魂 VOL.9": {
     "median_price": null,
@@ -18250,9 +18250,9 @@
     "updated_at": 1797307400.592207
   },
   "フィギュア S.H.Figuarts 仮面ライダー迅 バーニングファルコン": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797071381.3508189
+    "median_price": 5527,
+    "sample_count": 34,
+    "updated_at": 1797439033.7273455
   },
   "ワーコレ仮面ライダー16体セット": {
     "median_price": null,
@@ -30090,9 +30090,9 @@
     "updated_at": 1797093634.7261171
   },
   "一番くじ D賞 S.H.Figuarts バルタン星人クリアカラー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797093670.0181937
+    "median_price": 4810,
+    "sample_count": 26,
+    "updated_at": 1797439029.5689433
   },
   "S.H.Figuarts クワガタオージャー キングオージャー": {
     "median_price": 5720,
@@ -34657,7 +34657,7 @@
   "食玩 トレーディングフィギュア アクロバッター SHODO-X": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797333846.7990794
+    "updated_at": 1797438987.1928413
   },
   "装動 仮面ライダーセイバー Book8 仮面ライダー最光エックスソードマン": {
     "median_price": null,
@@ -34860,9 +34860,9 @@
     "updated_at": 1797346704.6611698
   },
   "フィギュア まとめ売り": {
-    "median_price": 3980,
-    "sample_count": 33,
-    "updated_at": 1797346717.5278053
+    "median_price": 3249,
+    "sample_count": 30,
+    "updated_at": 1797439007.6953664
   },
   "VITESSE 1 43 ランボルギーニ": {
     "median_price": null,
@@ -37098,5 +37098,55 @@
     "median_price": 15000,
     "sample_count": 33,
     "updated_at": 1797437010.9303212
+  },
+  "装動 仮面ライダーマイス ヴァンケン sodo": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797438974.4654925
+  },
+  "S.H.Figuarts 仮面ライダー武神鎧武 ブラッドオレンジアーム": {
+    "median_price": 4635,
+    "sample_count": 6,
+    "updated_at": 1797438996.1107745
+  },
+  "装動 仮面ライダーマイス ムトン ダット": {
+    "median_price": 1888,
+    "sample_count": 7,
+    "updated_at": 1797439019.9300709
+  },
+  "装動仮面ライダーギーツエントリーボディ 5": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797439025.3480759
+  },
+  "変形可能 鋼鉄浪漫製造所 超機列伝 ゲッター燼鬼": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797439050.0272512
+  },
+  "Figure-rise Standard 仮面ライダーダークカブト": {
+    "median_price": 8490,
+    "sample_count": 16,
+    "updated_at": 1797439055.679466
+  },
+  "S.I.C. 仮面ライダー龍玄 ブドウアームズ": {
+    "median_price": 8580,
+    "sample_count": 7,
+    "updated_at": 1797439059.293107
+  },
+  "S.H.Figuarts 仮面ライダーエグゼイド ムテキゲーマー": {
+    "median_price": 11323,
+    "sample_count": 34,
+    "updated_at": 1797439063.5492187
+  },
+  "S.H.Figuarts フィギュアーツ 仮面ライダークロスセイバー": {
+    "median_price": 13242,
+    "sample_count": 32,
+    "updated_at": 1797439068.2869096
+  },
+  "仮面ライダークウガ ペガサスフォーム 55th Anniversary": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797439073.0890994
   }
 }
