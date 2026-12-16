@@ -15390,9 +15390,9 @@
     "updated_at": 1796488489.3916676
   },
   "SO-DO CHRONICLE 装動 仮面ライダー電王": {
-    "median_price": 3666,
-    "sample_count": 34,
-    "updated_at": 1797135646.7700224
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454974.695571
   },
   "キャラウィール 仮面ライダーアマゾン ジャングラー 品": {
     "median_price": null,
@@ -15822,7 +15822,7 @@
   "S.H.Figuarts 仮面ライダービルド トライアルフォーム": {
     "median_price": 5449,
     "sample_count": 34,
-    "updated_at": 1797015071.457502
+    "updated_at": 1797454968.588831
   },
   "一番くじ 仮面ライダー龍騎 A賞 ラストワン賞セット": {
     "median_price": 8800,
@@ -37253,5 +37253,40 @@
     "median_price": 14000,
     "sample_count": 3,
     "updated_at": 1797452364.9238987
+  },
+  "仮面ライダー響鬼 仮面ライダーイブキキット 音撃管烈風 音撃鳴鳴風": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454925.004683
+  },
+  "S.H.Figuarts 仮面ライダー鎧武 サクラハリケーン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454935.6667597
+  },
+  "S.H.Figuarts イーヴィルトリガー フィギュアーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454942.2424088
+  },
+  "S.H.Figuarts 仮面ライダー龍騎 ドラグレッダー": {
+    "median_price": 11111,
+    "sample_count": 13,
+    "updated_at": 1797454948.2876542
+  },
+  "S.H.Figuarts 仮面ライダー新1号 新サイクロン号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454954.9441621
+  },
+  "S.H.Figuarts 仮面ライダー新2号 新サイクロン号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454961.9049113
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダー王蛇 セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797454981.9478264
   }
 }
