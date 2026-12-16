@@ -1335,9 +1335,9 @@
     "updated_at": 1796007604.2486033
   },
   "BLOKEESプラモデルフィギュア ロックマン CC02 ロックマンゼロ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797226088.855592
+    "median_price": 3300,
+    "sample_count": 2,
+    "updated_at": 1797462241.1491845
   },
   "BLOKEES プラモデル フィギュア ロックマンCC02ロックマンゼロ": {
     "median_price": null,
@@ -3537,7 +3537,7 @@
   "フィギュア ハリケーン 仮面ライダーV3 ポピニカ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797339967.6432765
+    "updated_at": 1797462234.3322392
   },
   "トレーディングフィギュア 仮面ライダークウガ アルティメットフォーム DG": {
     "median_price": null,
@@ -6470,9 +6470,9 @@
     "updated_at": 1796178787.347401
   },
   "BLOKEES ロックマン CC02 ロックマンゼロ": {
-    "median_price": 3300,
-    "sample_count": 14,
-    "updated_at": 1797226076.0647902
+    "median_price": 3499,
+    "sample_count": 4,
+    "updated_at": 1797462247.1043708
   },
   "仮面ライダー ワーコレ フィギュア": {
     "median_price": 2450,
@@ -8460,9 +8460,9 @@
     "updated_at": 1797015045.2703347
   },
   "フィギュア アートワークスモンスターズ ウルフオルフェノク 仮面ライダー555": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797281586.948929
+    "median_price": 8800,
+    "sample_count": 15,
+    "updated_at": 1797462257.811719
   },
   "注意 箱単品 真骨彫 仮面ライダーアギト": {
     "median_price": null,
@@ -28095,9 +28095,9 @@
     "updated_at": 1797015078.0629895
   },
   "仮面ライダーBLACK 装着変身シリーズEX バトルホッパー アクロバッター": {
-    "median_price": 6900,
-    "sample_count": 7,
-    "updated_at": 1797199313.7400236
+    "median_price": 6650,
+    "sample_count": 6,
+    "updated_at": 1797462275.338724
   },
   "SIC 仮面ライダーW 仮面ライダーW サイクロンジョーカー": {
     "median_price": 6999,
@@ -37328,5 +37328,20 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797459790.6543603
+  },
+  "S.H.フィギュアーツ 仮面ライダーイクサ 2体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797462251.5331497
+  },
+  "C賞 ペルソナ4 主人公 MASTERLISE": {
+    "median_price": 8222,
+    "sample_count": 33,
+    "updated_at": 1797462264.2834327
+  },
+  "s.h.figuarts 真骨彫製法 仮面ライダー響鬼 20th": {
+    "median_price": 9000,
+    "sample_count": 31,
+    "updated_at": 1797462268.8627353
   }
 }
