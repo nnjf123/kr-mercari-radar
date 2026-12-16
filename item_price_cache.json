@@ -15340,9 +15340,9 @@
     "updated_at": 1796485642.962583
   },
   "RMW 仮面ライダー 旧1号 1": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796485649.6130297
+    "median_price": 24970,
+    "sample_count": 15,
+    "updated_at": 1797457211.488384
   },
   "KAYOU 仮面ライダーゼッツ S賞オルデルム フィギュア": {
     "median_price": null,
@@ -19225,9 +19225,9 @@
     "updated_at": 1796616488.9564462
   },
   "S.H.Figuarts 仮面ライダー1号 桜島Ver.": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796960453.1112876
+    "median_price": 7800,
+    "sample_count": 35,
+    "updated_at": 1797457201.6754556
   },
   "ガンダムアッセンブル ガンダム シャア専用ザクⅡ 初音ミクカラー": {
     "median_price": null,
@@ -23235,9 +23235,9 @@
     "updated_at": 1797402651.364999
   },
   "S.H.Figuarts シャドームーン": {
-    "median_price": 7370,
+    "median_price": 7500,
     "sample_count": 35,
-    "updated_at": 1797270953.992705
+    "updated_at": 1797457195.4303138
   },
   "仮面ライダー 50thディフォルメクス1": {
     "median_price": 2949,
@@ -30572,7 +30572,7 @@
   "S.H.Figuarts 真骨彫 仮面ライダーアギト 25th": {
     "median_price": 9688,
     "sample_count": 34,
-    "updated_at": 1797118480.5204384
+    "updated_at": 1797457206.3481092
   },
   "ブルービート フィギュア 重甲ビーファイター カブト": {
     "median_price": 3800,
@@ -31772,7 +31772,7 @@
   "機動戦士Gundam GQuuuuuuX ヘッド型スピーカー": {
     "median_price": 2500,
     "sample_count": 29,
-    "updated_at": 1797171387.0505552
+    "updated_at": 1797457187.0500424
   },
   "メガハウス おばけシューター パニック シューティングゲーム": {
     "median_price": null,
@@ -37288,5 +37288,15 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797454981.9478264
+  },
+  "装動ガッチャード ギーツ 2 仮面ライダークロスギーツ": {
+    "median_price": 3663,
+    "sample_count": 7,
+    "updated_at": 1797457191.0112545
+  },
+  "RAH GENESIS No.780 仮面ライダｰアマゾンネオアルファ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797457215.5090148
   }
 }
