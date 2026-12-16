@@ -1235,9 +1235,9 @@
     "updated_at": 1796004164.306805
   },
   "一番くじ 仮面ライダーマイス A賞 B賞セット": {
-    "median_price": 11799,
-    "sample_count": 33,
-    "updated_at": 1796004171.2442942
+    "median_price": 7299,
+    "sample_count": 34,
+    "updated_at": 1797459759.6079533
   },
   "S.H.Figuarts 仮面ライダーガッチャード スチームホッパー 可動フィギュア": {
     "median_price": 6123,
@@ -15752,7 +15752,7 @@
   "RAH BM仮面ライダー響鬼フィギュア 一ヶ所難あり": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796510975.5237565
+    "updated_at": 1797459771.7294118
   },
   "ライダーマスクコレクションvol.6 ガタック ハイパーフォーム カブト": {
     "median_price": null,
@@ -23462,7 +23462,7 @@
   "フィギュアーツ 仮面ライダーギーツ マグナムブーストフォーム エントリーフォーム": {
     "median_price": 9888,
     "sample_count": 23,
-    "updated_at": 1797118458.3366776
+    "updated_at": 1797459765.0253813
   },
   "S.H.Figuarts 人造人間21号 ドラゴンボール": {
     "median_price": null,
@@ -23507,7 +23507,7 @@
   "S.H.Figuartsカイザーベリアル": {
     "median_price": 14000,
     "sample_count": 34,
-    "updated_at": 1796778855.939507
+    "updated_at": 1797459783.9609227
   },
   "S.H.Figuarts 仮面ライダーウィザード フレイムスタイ": {
     "median_price": null,
@@ -26087,7 +26087,7 @@
   "ワールドコレクタブルフィギュア 仮面ライダーゼクロス": {
     "median_price": 1650,
     "sample_count": 6,
-    "updated_at": 1796916188.9717712
+    "updated_at": 1797459728.8638148
   },
   "装動 仮面ライダーガッチャード ギーツIX": {
     "median_price": 2225,
@@ -31150,9 +31150,9 @@
     "updated_at": 1797257349.695674
   },
   "SHODO 仮面ライダーカブト グリラスワーム": {
-    "median_price": 1800,
-    "sample_count": 19,
-    "updated_at": 1797151072.2871816
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797459722.1414833
   },
   "仮面ライダーカブト武器合体 ガタックダブルカリバー ガタックカリバー ポピー": {
     "median_price": null,
@@ -37298,5 +37298,35 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797457215.5090148
+  },
+  "ディンゴネク三世様 リクエスト 2点 まとめ商品": {
+    "median_price": 4500,
+    "sample_count": 4,
+    "updated_at": 1797459734.7930229
+  },
+  "shodo-x 仮面ライダーアギトトリニティーフォーム マシントルネイダーセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797459739.141945
+  },
+  "超合金 メカゴジラ2003 メッキバージョン GD-45M": {
+    "median_price": 13452,
+    "sample_count": 4,
+    "updated_at": 1797459747.4697993
+  },
+  "1995年 仮面ライダー1号 マスク型 デジタル腕時計": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797459752.707114
+  },
+  "ペルソナ一番くじ B賞 ペルソナ3主人公フィギュア": {
+    "median_price": 12000,
+    "sample_count": 33,
+    "updated_at": 1797459779.8583674
+  },
+  "S.H.Figuarts ギーツ マグナムブーストフォーム ナッジスパロウ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797459790.6543603
   }
 }
