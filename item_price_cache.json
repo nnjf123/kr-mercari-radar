@@ -9132,7 +9132,7 @@
   "Figuarts ZERO スミロドンドーパント 仮面ライダーW": {
     "median_price": 3999,
     "sample_count": 9,
-    "updated_at": 1796828169.6303165
+    "updated_at": 1797548698.297308
   },
   "一番くじ 仮面ライダーゼッツ B賞 フィギュア": {
     "median_price": 5999,
@@ -9887,7 +9887,7 @@
   "S.H.Figuarts 仮面ライダーゼロノス デネブイマジン 2体セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796347821.1493943
+    "updated_at": 1797548712.4259026
   },
   "S.H.Figuarts ツーカイザー 機界戦隊ゼンカイジャー": {
     "median_price": 6675,
@@ -15417,7 +15417,7 @@
   "仮面ライダーBLACK 消しゴム フィギュア 14体まとめ売り": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796577658.244485
+    "updated_at": 1797548691.5000923
   },
   "SHODO-O 仮面ライダー8 フィギュア 掌動": {
     "median_price": 2800,
@@ -39448,5 +39448,30 @@
     "median_price": 3250,
     "sample_count": 30,
     "updated_at": 1797546739.6220677
+  },
+  "FMCS 04 仮面ライダーメテオ マシンメテオスター": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797548685.2998855
+  },
+  "一番くじ ビルド A賞 ラビットタンクフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797548705.424374
+  },
+  "装動 仮面ライダーマイス EGZ2 1箱": {
+    "median_price": 9950,
+    "sample_count": 17,
+    "updated_at": 1797548719.7597675
+  },
+  "S.H.Figuarts ウルトラマンネクサス アンファンス": {
+    "median_price": 10280,
+    "sample_count": 35,
+    "updated_at": 1797548726.848546
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダーギルス": {
+    "median_price": 11277,
+    "sample_count": 34,
+    "updated_at": 1797548732.9950578
   }
 }
