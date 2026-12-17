@@ -3827,7 +3827,7 @@
   "RMW 仮面ライダー 新1号 レインボー造型企画": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797381763.6209915
+    "updated_at": 1797544421.0309892
   },
   "デンセンマン リアルアクションヒーローズ RAH フィギュア": {
     "median_price": 15000,
@@ -6030,9 +6030,9 @@
     "updated_at": 1796150018.9654021
   },
   "ART WORKS MONSTERS クレインオルフェノク": {
-    "median_price": 15160,
-    "sample_count": 23,
-    "updated_at": 1796933827.5595455
+    "median_price": 6820,
+    "sample_count": 11,
+    "updated_at": 1797544401.7858872
   },
   "マスコレ 平成ライダー ライダーマスクコレクション マスカーワールド": {
     "median_price": null,
@@ -18910,9 +18910,9 @@
     "updated_at": 1797333931.6768591
   },
   "仮面ライダーファイズ オートバジン フィギュア": {
-    "median_price": 9999,
-    "sample_count": 33,
-    "updated_at": 1797032918.368233
+    "median_price": 10114,
+    "sample_count": 32,
+    "updated_at": 1797544396.8252273
   },
   "S.H.Figuarts ギルス ギルスレイダー セット": {
     "median_price": 5999,
@@ -25702,7 +25702,7 @@
   "トレーディングフィギュア 仮面ライダースーパー1 アルティメットソリッド 仮面ライダー4": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797385881.2970393
+    "updated_at": 1797544389.956728
   },
   "80626B SHODO仮面ライダーOUTSIDER 3 ゴ・ガドル・バ": {
     "median_price": null,
@@ -32392,7 +32392,7 @@
   "S.H.Figuarts 仮面ライダー クローズエボル": {
     "median_price": 10230,
     "sample_count": 34,
-    "updated_at": 1797199336.6577756
+    "updated_at": 1797544427.4025276
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーオーズ タジャドル": {
     "median_price": 13100,
@@ -39428,5 +39428,20 @@
     "median_price": 15225,
     "sample_count": 34,
     "updated_at": 1797541906.7102911
+  },
+  "S.H.Figuarts 仮面ライダーディケイド 真骨彫": {
+    "median_price": 9100,
+    "sample_count": 16,
+    "updated_at": 1797544406.0794759
+  },
+  "S.I.C. 仮面ライダー1号 サイクロン フィギュア": {
+    "median_price": 4200,
+    "sample_count": 33,
+    "updated_at": 1797544411.7434218
+  },
+  "SO-DO CHRONICLE 仮面ライダーカブト2 10個入り": {
+    "median_price": 11399,
+    "sample_count": 4,
+    "updated_at": 1797544415.8561568
   }
 }
