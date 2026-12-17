@@ -10310,9 +10310,9 @@
     "updated_at": 1796360173.7017636
   },
   "装動マイスEGZ1 仮面ライダーマオウ": {
-    "median_price": 2558,
-    "sample_count": 35,
-    "updated_at": 1796363973.589541
+    "median_price": 4682,
+    "sample_count": 34,
+    "updated_at": 1797466669.0751467
   },
   "装動マイスEGZ1 仮面ライダーダット": {
     "median_price": 1650,
@@ -21275,9 +21275,9 @@
     "updated_at": 1797377754.6151462
   },
   "S.H.Figuarts 仮面ライダーエスパーダ ランプドアランジーナ": {
-    "median_price": 11000,
+    "median_price": 10999,
     "sample_count": 30,
-    "updated_at": 1796691995.9928992
+    "updated_at": 1797466759.7679865
   },
   "RAH ライダーマン S.H.F. 新サイクロン号": {
     "median_price": null,
@@ -25822,7 +25822,7 @@
   "S.H.Figuarts 仮面ライダーブレイブ 平成ジェネレーションズエディション": {
     "median_price": 5480,
     "sample_count": 11,
-    "updated_at": 1796896714.2519305
+    "updated_at": 1797466721.740763
   },
   "SPIRITS S.H.Figuarts 仮面ライダーゼロワン 仮面ライダーバルキリー": {
     "median_price": null,
@@ -27965,9 +27965,9 @@
     "updated_at": 1797420947.8030877
   },
   "S.H.Figuarts 仮面ライダー電王 超クライマックスフォーム": {
-    "median_price": 5422,
-    "sample_count": 26,
-    "updated_at": 1797313379.2505686
+    "median_price": 5500,
+    "sample_count": 25,
+    "updated_at": 1797466748.5285695
   },
   "S.H.Figuarts 仮面ライダーゲイツ ゲンムアーマー": {
     "median_price": 4693,
@@ -28072,7 +28072,7 @@
   "アニメ系CD 仮面ライダークウガ 25th Anniversary": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797372471.389065
+    "updated_at": 1797466728.2939696
   },
   "S.H.Figuarts ウルトラマンオーブオリジン オーブダーク": {
     "median_price": 6645,
@@ -33770,9 +33770,9 @@
     "updated_at": 1797285699.9118602
   },
   "創動 仮面ライダービルド マシンビルダー A・Bセット": {
-    "median_price": 1200,
-    "sample_count": 3,
-    "updated_at": 1797290205.0920634
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466684.6410677
   },
   "トレーディングフィギュア 仮面ライダークウガ アルティメットフォーム デフォルメフィギュア": {
     "median_price": null,
@@ -34300,9 +34300,9 @@
     "updated_at": 1797313263.798318
   },
   "SO-DO CHRONICLE 仮面ライダーブレイド 剣": {
-    "median_price": 4000,
-    "sample_count": 31,
-    "updated_at": 1797313272.9382231
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466690.6476192
   },
   "装動 仮面ライダーゼロワン AI01 ライジングホッパー": {
     "median_price": 5549,
@@ -37378,5 +37378,60 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797464281.4397602
+  },
+  "S.H.Figuarts セルシ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466662.7400327
+  },
+  "装動 仮面ライダーマイス EGZ2 ムトン": {
+    "median_price": 3511,
+    "sample_count": 32,
+    "updated_at": 1797466674.6192431
+  },
+  "装動ギーツID3 仮面ライダーパンクジャック モンスターフォーム": {
+    "median_price": 1561,
+    "sample_count": 20,
+    "updated_at": 1797466679.3553996
+  },
+  "装動マイス EGZ2 仮面ライダーティグル": {
+    "median_price": 4048,
+    "sample_count": 34,
+    "updated_at": 1797466696.7393227
+  },
+  "仮面ライダーアマゾン フィギュア バイク": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466701.71997
+  },
+  "S.H.Figuarts デカレッド デカレンジャー": {
+    "median_price": 8354,
+    "sample_count": 34,
+    "updated_at": 1797466708.7663999
+  },
+  "カプセル超合金 3種セット ポピー マジンガーZ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466715.1074908
+  },
+  "フィギュアーツZERO 竈門炭治郎 水の呼吸 Special": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466735.1655514
+  },
+  "S.H.Figuarts 仮面ライダーネガ電王": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466741.8700325
+  },
+  "REAL ACTION HEROES 仮面ライダー": {
+    "median_price": 9000,
+    "sample_count": 29,
+    "updated_at": 1797466755.5922756
+  },
+  "スーパーロボット超合金 マジンガーZ グレートマジンガー 武器セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797466766.8492088
   }
 }
