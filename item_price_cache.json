@@ -5465,9 +5465,9 @@
     "updated_at": 1796127046.5537052
   },
   "S.H.Figuarts 仮面ライダーガヴ ポッピングミフォーム": {
-    "median_price": 12250,
-    "sample_count": 34,
-    "updated_at": 1796998889.3553216
+    "median_price": 12800,
+    "sample_count": 33,
+    "updated_at": 1797534038.194657
   },
   "装動 仮面ライダーマオウ ダット ゼッツ": {
     "median_price": 6666,
@@ -6665,9 +6665,9 @@
     "updated_at": 1796186789.1223562
   },
   "フィギュア 仮面ライダーガヴ ポッピングミフォーム 一番くじ": {
-    "median_price": 3444,
+    "median_price": 3499,
     "sample_count": 34,
-    "updated_at": 1797428173.9364367
+    "updated_at": 1797534033.7537482
   },
   "品 特別仕様 タミヤ ミニ四駆": {
     "median_price": 2975,
@@ -8870,9 +8870,9 @@
     "updated_at": 1796292973.4391453
   },
   "R M 1 仮面ライダー龍騎": {
-    "median_price": 3490,
-    "sample_count": 24,
-    "updated_at": 1796437421.221385
+    "median_price": 3480,
+    "sample_count": 25,
+    "updated_at": 1797534053.357992
   },
   "S.H.Figuarts 仮面ライダーギーツ 布製マフラー 長短セット": {
     "median_price": 5800,
@@ -12855,9 +12855,9 @@
     "updated_at": 1796431743.9323468
   },
   "S.H.Figuarts 仮面ライダーバロン バナナアームズ": {
-    "median_price": 5720,
-    "sample_count": 35,
-    "updated_at": 1796431756.5001023
+    "median_price": 4260,
+    "sample_count": 26,
+    "updated_at": 1797534042.8649938
   },
   "S.H.Figuarts 仮面ライダー鎧武 オレンジアームズ": {
     "median_price": 9000,
@@ -15947,7 +15947,7 @@
   "S.H.Figuarts 真骨彫製法 仮面ライダーカイザ": {
     "median_price": 15000,
     "sample_count": 33,
-    "updated_at": 1797434774.184301
+    "updated_at": 1797534072.0868099
   },
   "S.H.Figuarts クモオーグ シン・仮面ライダー 開封品": {
     "median_price": 14800,
@@ -26720,9 +26720,9 @@
     "updated_at": 1796947876.0128803
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダー1号": {
-    "median_price": 7900,
+    "median_price": 7800,
     "sample_count": 33,
-    "updated_at": 1797114728.4754493
+    "updated_at": 1797534057.33789
   },
   "S.H.Figuarts ヘルライジングホッパー ゼロツー": {
     "median_price": null,
@@ -39363,5 +39363,30 @@
     "median_price": 1600,
     "sample_count": 27,
     "updated_at": 1797530939.3158062
+  },
+  "装動 SODO 仮面ライダーマイス ケイ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797534021.0990467
+  },
+  "装動 SODO CHRONICLE 仮面ライダーアギト": {
+    "median_price": 2847,
+    "sample_count": 29,
+    "updated_at": 1797534027.8020213
+  },
+  "装動 コードゼロイダー 3セット ゼッツ": {
+    "median_price": 2888,
+    "sample_count": 33,
+    "updated_at": 1797534049.207344
+  },
+  "鬼滅の刃 猗窩座 S.H.Figuarts フィギュア": {
+    "median_price": 8999,
+    "sample_count": 35,
+    "updated_at": 1797534061.4280348
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダーギルス アギト": {
+    "median_price": 11111,
+    "sample_count": 27,
+    "updated_at": 1797534067.8840108
   }
 }
