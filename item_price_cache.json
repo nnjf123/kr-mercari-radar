@@ -1785,9 +1785,9 @@
     "updated_at": 1796016240.870998
   },
   "一番くじ 仮面ライダーW 登場編 ビッグマスク賞": {
-    "median_price": 2999,
-    "sample_count": 25,
-    "updated_at": 1797358043.786962
+    "median_price": 2615,
+    "sample_count": 10,
+    "updated_at": 1797536460.5618777
   },
   "ポピー 仮面ライダーVS強敵ネオショッカー付属 仮面ライダー スカイライダー": {
     "median_price": 4070,
@@ -16477,7 +16477,7 @@
   "仮面ライダーアギト 英雄勇像 グランドフォーム A": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797276074.6422665
+    "updated_at": 1797536471.5824816
   },
   "開封 S.H.Figuarts 新サイクロン号 栄光の昭和ライダーエディション": {
     "median_price": 8074,
@@ -28297,7 +28297,7 @@
   "S.H.Figuarts ウルトラマンレグロス ラベル貼り無し": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797020264.2200756
+    "updated_at": 1797536480.5395646
   },
   "仮面ライダー ワールドコレクタブル フィギュア 50体": {
     "median_price": 17777,
@@ -30291,8 +30291,8 @@
   },
   "S.H.Figuarts ティガダーク": {
     "median_price": 17500,
-    "sample_count": 35,
-    "updated_at": 1797394756.3717456
+    "sample_count": 34,
+    "updated_at": 1797536488.6537094
   },
   "ライダーマスクコレクション 仮面ライダーW アクセル 2体セット": {
     "median_price": null,
@@ -36905,9 +36905,9 @@
     "updated_at": 1797431484.2605
   },
   "仮面ライダーカリス グッズセット": {
-    "median_price": 2300,
-    "sample_count": 18,
-    "updated_at": 1797431493.8536263
+    "median_price": 2100,
+    "sample_count": 17,
+    "updated_at": 1797536476.7866144
   },
   "S.H.Figuarts カルミラ": {
     "median_price": 10530,
@@ -39388,5 +39388,10 @@
     "median_price": 11111,
     "sample_count": 27,
     "updated_at": 1797534067.8840108
+  },
+  "ワールドコレクタブルフィギュア 仮面ライダー新1号 新2号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797536464.4950774
   }
 }
