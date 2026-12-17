@@ -11575,9 +11575,9 @@
     "updated_at": 1796395107.8767498
   },
   "MSフレキ モーターホルダー 硬 駆動効率UP": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797319551.3807442
+    "median_price": 4465,
+    "sample_count": 21,
+    "updated_at": 1797550606.4783068
   },
   "SHODO ウルトラマン VS 第1弾": {
     "median_price": 1350,
@@ -11605,9 +11605,9 @@
     "updated_at": 1796395160.7417326
   },
   "3 min projectシリーズ 強攻異人": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797118362.285855
+    "median_price": 1500,
+    "sample_count": 17,
+    "updated_at": 1797550599.4138992
   },
   "SHODO-X 仮面ライダーファイズ オートバジン セット": {
     "median_price": 5527,
@@ -17312,7 +17312,7 @@
   "SDガンダム Gジェネレーション キュベレイトリプルコレクション 完成品": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796552912.2756608
+    "updated_at": 1797550621.9473526
   },
   "june no様 リクエスト 2点": {
     "median_price": 1924,
@@ -23915,9 +23915,9 @@
     "updated_at": 1796794292.0349336
   },
   "仮面ライダー コンバージ 仮面ライダードライブ 仮面ライダーW": {
-    "median_price": 3195,
-    "sample_count": 8,
-    "updated_at": 1796794298.1850462
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797550646.9155838
   },
   "フィギュア S.H.Figuarts ハードボイルダー 仮面ライダーW": {
     "median_price": 6820,
@@ -26635,9 +26635,9 @@
     "updated_at": 1796947744.0205321
   },
   "FW GUNDAM CONVERGE ８弾": {
-    "median_price": 2500,
-    "sample_count": 31,
-    "updated_at": 1796947747.8864222
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797550640.0172193
   },
   "FW GUNDAM CONVERGE ４弾": {
     "median_price": 2466,
@@ -27417,7 +27417,7 @@
   "FW GUNDAM CONVERGE １６弾全種": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796980389.9642425
+    "updated_at": 1797550628.6045716
   },
   "一番くじ 仮面ライダーガヴ ラストワン賞 フィギュア": {
     "median_price": null,
@@ -39473,5 +39473,35 @@
     "median_price": 11277,
     "sample_count": 34,
     "updated_at": 1797548732.9950578
+  },
+  "SHFiguarts 仮面ライダー シグルド チェリーエナジーアームズ": {
+    "median_price": 4350,
+    "sample_count": 28,
+    "updated_at": 1797550611.9040437
+  },
+  "匠の技 マイスター・スピリッツ Vino ビーノ": {
+    "median_price": 1490,
+    "sample_count": 3,
+    "updated_at": 1797550616.2496023
+  },
+  "S.H.Figuarts 仮面ライダーバロン": {
+    "median_price": 3200,
+    "sample_count": 35,
+    "updated_at": 1797550653.5694628
+  },
+  "装動 マイス ドラゴンライジング 2セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797550659.4726522
+  },
+  "S.H.Figuarts 仮面ライダーギルス 真骨彫製法": {
+    "median_price": 11277,
+    "sample_count": 34,
+    "updated_at": 1797550666.1431525
+  },
+  "S.H.Figuarts 仮面ライダークロスセイバー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797550672.1786819
   }
 }
