@@ -3470,9 +3470,9 @@
     "updated_at": 1796973292.616969
   },
   "仮面ライダー剣 4人ライダー カード": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797257424.691236
+    "median_price": 3449,
+    "sample_count": 18,
+    "updated_at": 1797530907.674932
   },
   "フィギュアーツ 仮面ライダー フォーゼ マシンマッシグラー": {
     "median_price": 3500,
@@ -8470,9 +8470,9 @@
     "updated_at": 1796273952.7685282
   },
   "装動 仮面ライダーマイス ダット A・Bセット": {
-    "median_price": 1682,
+    "median_price": 1999,
     "sample_count": 34,
-    "updated_at": 1797358017.6799793
+    "updated_at": 1797530901.2776444
   },
   "装動 仮面ライダーゼロワン アークワン 2種セット": {
     "median_price": null,
@@ -18090,9 +18090,9 @@
     "updated_at": 1796567806.6154375
   },
   "S.H.Figuarts ONEPIECE モンキー・D・ルフィ": {
-    "median_price": 7780,
+    "median_price": 8120,
     "sample_count": 33,
-    "updated_at": 1796567814.9877872
+    "updated_at": 1797530928.3017914
   },
   "S.I.C.匠魂 仮面ライダー２号 THE FIRST": {
     "median_price": 4200,
@@ -27752,7 +27752,7 @@
   "バイオハンター・シルバ アルティメットソリッド ダークヒーローズ2": {
     "median_price": 2850,
     "sample_count": 8,
-    "updated_at": 1797339929.5303462
+    "updated_at": 1797530917.0631406
   },
   "装動 仮面ライダーガヴ ゼッツ 6種セット": {
     "median_price": 4155,
@@ -28335,9 +28335,9 @@
     "updated_at": 1797497409.1054938
   },
   "ART WORKS MONSTERS アークオルフェノク": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797024485.2297568
+    "median_price": 5500,
+    "sample_count": 21,
+    "updated_at": 1797530950.2216554
   },
   "トランスフォーマー オプティマスプライム ボイスチェンジャー バトルバージョン": {
     "median_price": null,
@@ -32777,7 +32777,7 @@
   "G.M.G. COLLECTION シャア・アズナブル GMG": {
     "median_price": 4700,
     "sample_count": 5,
-    "updated_at": 1797436958.7738597
+    "updated_at": 1797530945.7672057
   },
   "Figure-rise Standard 仮面ライダークウガ アルティメット": {
     "median_price": 7000,
@@ -36262,7 +36262,7 @@
   "ポピニカ クウガ 仮面ライダークウガ ビートチェイサー2000": {
     "median_price": 5480,
     "sample_count": 3,
-    "updated_at": 1797410584.466169
+    "updated_at": 1797530935.5523283
   },
   "ドラゴンボール超 ワールドコレクタブルフィギュア ソルベ タゴマ": {
     "median_price": null,
@@ -39343,5 +39343,25 @@
     "median_price": 9000,
     "sample_count": 31,
     "updated_at": 1797528782.414554
+  },
+  "装動 仮面ライダーマイス マオウ A・Bセット": {
+    "median_price": 3605,
+    "sample_count": 34,
+    "updated_at": 1797530895.9003594
+  },
+  "Shodo 仮面ライダーエボル ブラックホールフォーム": {
+    "median_price": 1650,
+    "sample_count": 23,
+    "updated_at": 1797530911.7614014
+  },
+  "装動 仮面ライダーマイス EGZ2 ティグル": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797530921.6431708
+  },
+  "仮面ライダー電王 イマジン フィギュア 4体セット": {
+    "median_price": 1600,
+    "sample_count": 27,
+    "updated_at": 1797530939.3158062
   }
 }
