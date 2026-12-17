@@ -12607,7 +12607,7 @@
   "S.H.Figuarts IMIT-ULTRAMAN": {
     "median_price": 9777,
     "sample_count": 11,
-    "updated_at": 1796424376.3141081
+    "updated_at": 1797541900.5853257
   },
   "S.H.フィギュアーツ 仮面ライダーギーツⅨ": {
     "median_price": 16666,
@@ -28462,7 +28462,7 @@
   "ブラック・ウィドウ タスクマスター フィギュアーツ 2体セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797029005.425205
+    "updated_at": 1797541884.5389676
   },
   "ウィングマン フィギュア プレミアム": {
     "median_price": 7500,
@@ -34922,7 +34922,7 @@
   "S.H.Figuarts 仮面ライダークローズ": {
     "median_price": 8000,
     "sample_count": 33,
-    "updated_at": 1797346839.6008825
+    "updated_at": 1797541890.6493769
   },
   "装動 SO-DO CHRONICLE 仮面ライダー555": {
     "median_price": 2600,
@@ -36350,9 +36350,9 @@
     "updated_at": 1797414059.4640834
   },
   "ウルトラマンダイナ ポピニカ ガッツイーグルγ号 1997年": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797414065.5872066
+    "median_price": 6000,
+    "sample_count": 3,
+    "updated_at": 1797541864.609418
   },
   "装動 so-do chronicle 仮面ライダーカブト": {
     "median_price": 2800,
@@ -39393,5 +39393,40 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797536464.4950774
+  },
+  "装動ギーツ ハクビ グルービー ブッチー": {
+    "median_price": 1440,
+    "sample_count": 19,
+    "updated_at": 1797541855.109275
+  },
+  "装動ギーツID4 オプションセット": {
+    "median_price": 2000,
+    "sample_count": 16,
+    "updated_at": 1797541859.0746927
+  },
+  "仮面ライダーセイバー フィギュア 一番くじA賞": {
+    "median_price": 3362,
+    "sample_count": 34,
+    "updated_at": 1797541869.0090697
+  },
+  "装動クロニクル 電王 ライナーフォーム": {
+    "median_price": 3338,
+    "sample_count": 18,
+    "updated_at": 1797541875.3621972
+  },
+  "一番くじ 仮面ライダー BLISTERED MUSEUM": {
+    "median_price": 5299,
+    "sample_count": 33,
+    "updated_at": 1797541879.505162
+  },
+  "S.H.Figuarts アイアンマン マーク4": {
+    "median_price": 6840,
+    "sample_count": 35,
+    "updated_at": 1797541896.8372393
+  },
+  "真骨彫製法 仮面ライダー1号 THE FIRST": {
+    "median_price": 15225,
+    "sample_count": 34,
+    "updated_at": 1797541906.7102911
   }
 }
