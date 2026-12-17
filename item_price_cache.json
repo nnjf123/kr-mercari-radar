@@ -4500,9 +4500,9 @@
     "updated_at": 1797377674.0815356
   },
   "フィギュア 仮面ライダーオーズ タジャドルコンボ 仮面ライダーOOO": {
-    "median_price": 9730,
-    "sample_count": 32,
-    "updated_at": 1796574232.068509
+    "median_price": 11499,
+    "sample_count": 31,
+    "updated_at": 1797546722.05566
   },
   "食玩 トレーディングフィギュア 全6種セット SO-DO": {
     "median_price": null,
@@ -18432,7 +18432,7 @@
   "フィギュア S.H.Figuarts 仮面ライダー第2 1号": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797377716.5434518
+    "updated_at": 1797546732.3215559
   },
   "SIC 仮面ライダージョーカー": {
     "median_price": 7370,
@@ -26582,7 +26582,7 @@
   "ドムヘッド 塗装済完成品 キャンディ塗装 ガンプラ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796947675.2212343
+    "updated_at": 1797546713.3533828
   },
   "装着変身 仮面ライダー電王 プラットフォーム モモタロスイマジン": {
     "median_price": 3000,
@@ -33840,9 +33840,9 @@
     "updated_at": 1797290369.8923995
   },
   "ONE PIECE BASE SHOP": {
-    "median_price": 4499,
-    "sample_count": 34,
-    "updated_at": 1797421024.479061
+    "median_price": 2599,
+    "sample_count": 31,
+    "updated_at": 1797546728.0217485
   },
   "掌動-EXceed 仮面ライダー1": {
     "median_price": 3096,
@@ -39443,5 +39443,10 @@
     "median_price": 11399,
     "sample_count": 4,
     "updated_at": 1797544415.8561568
+  },
+  "ライダーマスクディスプレイ 仮面ライダー旧1号": {
+    "median_price": 3250,
+    "sample_count": 30,
+    "updated_at": 1797546739.6220677
   }
 }
