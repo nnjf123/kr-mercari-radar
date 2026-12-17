@@ -10825,9 +10825,9 @@
     "updated_at": 1796508176.726673
   },
   "フィギュア S.H.Figuarts マシンウィンガー 仮面ライダーウィザード": {
-    "median_price": 5000,
-    "sample_count": 21,
-    "updated_at": 1797358093.0795696
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797528764.2761312
   },
   "食玩 トレーディングフィギュア SHODO-O シン・仮面ライダー": {
     "median_price": 6840,
@@ -26307,7 +26307,7 @@
   "品 タマゴラス リス 卵型フィギュア": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796922666.5300534
+    "updated_at": 1797528757.564988
   },
   "S.H.Figuarts カザリ 仮面ライダーオーズ OOO": {
     "median_price": 5830,
@@ -31207,7 +31207,7 @@
   "英雄勇像 ウルトラマンメビウス メビウスバーニングブレイブ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797339922.6588838
+    "updated_at": 1797528732.4480107
   },
   "装着変身5 仮面ライダーアギト シャイニングフォーム": {
     "median_price": null,
@@ -36645,9 +36645,9 @@
     "updated_at": 1797423666.007506
   },
   "装着変身シリーズ 仮面ライダークウガ 仮面ライダークウガ ライジングフォームセット": {
-    "median_price": 3700,
-    "sample_count": 27,
-    "updated_at": 1797423694.31302
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797528750.8233259
   },
   "S.H.Figuarts 仮面ライダーブレイド ジャンク品": {
     "median_price": null,
@@ -36832,7 +36832,7 @@
   "fw15様マスコレまとめ売り一号THE FIRST一号スーパー1 アマゾンオメガ": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797428164.1340692
+    "updated_at": 1797528738.9973762
   },
   "装動 ゼッツカタストロム オルデルム 仮面ライダーゼッツ": {
     "median_price": 2599,
@@ -39323,5 +39323,25 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797526804.0451972
+  },
+  "S.H.Figuarts 仮面ライダークウガ ペガサス タイタン": {
+    "median_price": 29250,
+    "sample_count": 12,
+    "updated_at": 1797528744.369673
+  },
+  "ACADEMY TOBOT X": {
+    "median_price": 5067,
+    "sample_count": 6,
+    "updated_at": 1797528770.508375
+  },
+  "超合金魂 GX-08MA アフロダイA マジンガー": {
+    "median_price": 10500,
+    "sample_count": 9,
+    "updated_at": 1797528776.1064594
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダー 響鬼": {
+    "median_price": 9000,
+    "sample_count": 31,
+    "updated_at": 1797528782.414554
   }
 }
