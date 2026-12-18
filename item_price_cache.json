@@ -892,7 +892,7 @@
   "S.H.Figuarts 仮面ライダーギーツIX": {
     "median_price": 16650,
     "sample_count": 32,
-    "updated_at": 1797391948.7689147
+    "updated_at": 1797556500.50892
   },
   "装動 仮面ライダーガヴ ベイク ビターガヴ": {
     "median_price": null,
@@ -2885,9 +2885,9 @@
     "updated_at": 1796041651.853451
   },
   "仮面ライダーアルティメットソリッドサイクロン2号": {
-    "median_price": 4345,
-    "sample_count": 20,
-    "updated_at": 1797381654.2808938
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797556428.007541
   },
   "仮面ライダーマイス": {
     "median_price": 2333,
@@ -4377,7 +4377,7 @@
   "ドラゴンクエスト 名古屋限定 ちいさなメダル": {
     "median_price": 3499,
     "sample_count": 5,
-    "updated_at": 1796082431.38543
+    "updated_at": 1797556447.1232936
   },
   "S.H.Figuarts仮面ライダーローグ": {
     "median_price": 7000,
@@ -8407,7 +8407,7 @@
   "獣拳戦隊ゲキレンジャー ゲキヌンチャク": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796265903.145386
+    "updated_at": 1797556440.3136594
   },
   "S.H.Figuarts ジャグラス ジャグラー": {
     "median_price": 8587,
@@ -23455,9 +23455,9 @@
     "updated_at": 1796778780.2310052
   },
   "S.I.C. 仮面ライダーオーズ タトバコンボ": {
-    "median_price": 8500,
-    "sample_count": 31,
-    "updated_at": 1797122548.4228406
+    "median_price": 8750,
+    "sample_count": 32,
+    "updated_at": 1797556465.3354685
   },
   "フィギュアーツ 仮面ライダーギーツ マグナムブーストフォーム エントリーフォーム": {
     "median_price": 9888,
@@ -27662,7 +27662,7 @@
   "Figure-rise Standard 仮面ライダーアギト グランドフォーム": {
     "median_price": 4000,
     "sample_count": 33,
-    "updated_at": 1796991967.1181443
+    "updated_at": 1797556434.7662208
   },
   "S.H.Figuarts 仮面ライダードライブ 超魔進チェイサー": {
     "median_price": 4070,
@@ -28082,7 +28082,7 @@
   "Figure-rise Standard 仮面ライダー龍騎 プラモデル": {
     "median_price": 5700,
     "sample_count": 34,
-    "updated_at": 1797015040.3037205
+    "updated_at": 1797556459.5006213
   },
   "S.H.Figuarts 仮面ライダーBLACK 真骨彫製法": {
     "median_price": 9000,
@@ -37020,9 +37020,9 @@
     "updated_at": 1797434769.8435678
   },
   "掌動-XX 仮面ライダー3 仮面ライダーキバ エンペラーフォーム": {
-    "median_price": 2700,
-    "sample_count": 9,
-    "updated_at": 1797436862.0417998
+    "median_price": 1878,
+    "sample_count": 17,
+    "updated_at": 1797556409.605171
   },
   "SHODO仮面ライダーVS 結成 悪の軍団 ショッカーライダー": {
     "median_price": 1200,
@@ -37327,7 +37327,7 @@
   "S.H.Figuarts ギーツ マグナムブーストフォーム ナッジスパロウ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797459790.6543603
+    "updated_at": 1797556493.251453
   },
   "S.H.フィギュアーツ 仮面ライダーイクサ 2体セット": {
     "median_price": null,
@@ -39523,5 +39523,50 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797552891.8294966
+  },
+  "SHフィギュアーツ ガンガンセイバー ガンガンハンド": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797556402.6138856
+  },
+  "Space Marine Doors x2": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797556415.6003618
+  },
+  "装動 仮面ライダーギーツ ID4 オプションセット": {
+    "median_price": 1999,
+    "sample_count": 12,
+    "updated_at": 1797556421.7362647
+  },
+  "S.H.Figuarts 仮面ライダードライブ タイプフォーミュラ フィギュア・山城店": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797556452.6043127
+  },
+  "メディコム・トイ RAH220 仮面ライダーストロンガー 仮面ストロンガー": {
+    "median_price": 8895,
+    "sample_count": 6,
+    "updated_at": 1797556469.4966953
+  },
+  "仮面ライダーマイス 装動 EGZ2 フルコンプセット": {
+    "median_price": 12000,
+    "sample_count": 4,
+    "updated_at": 1797556475.532161
+  },
+  "装動 仮面ライダーカブト ワーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797556480.0505013
+  },
+  "S.H.Figuarts 浜田雅功 松本人志": {
+    "median_price": 9400,
+    "sample_count": 35,
+    "updated_at": 1797556486.3501754
+  },
+  "S.H.Figtuarts ゾディアーツ5体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797556506.0585587
   }
 }
