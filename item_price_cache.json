@@ -8460,9 +8460,9 @@
     "updated_at": 1797015045.2703347
   },
   "フィギュア アートワークスモンスターズ ウルフオルフェノク 仮面ライダー555": {
-    "median_price": 8800,
-    "sample_count": 15,
-    "updated_at": 1797462257.811719
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797631666.5505662
   },
   "注意 箱単品 真骨彫 仮面ライダーアギト": {
     "median_price": null,
@@ -12102,7 +12102,7 @@
   "S.H.Figuarts 仮面ライダーオーズ タマシーコンボ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796406509.988711
+    "updated_at": 1797631653.9042292
   },
   "S.H.Figuarts 仮面ライダーフォーゼ コズミックステイツ": {
     "median_price": 5999,
@@ -36350,9 +36350,9 @@
     "updated_at": 1797627130.7748868
   },
   "ウルトラマンダイナ ポピニカ ガッツイーグルγ号 1997年": {
-    "median_price": 6000,
-    "sample_count": 3,
-    "updated_at": 1797541864.609418
+    "median_price": 5500,
+    "sample_count": 6,
+    "updated_at": 1797631646.6908224
   },
   "装動 so-do chronicle 仮面ライダーカブト": {
     "median_price": 2800,
@@ -41418,5 +41418,25 @@
     "median_price": 11790,
     "sample_count": 2,
     "updated_at": 1797629557.3453739
+  },
+  "S.H.Figuarts 仮面ライダーバロン レモンエナジーアームズ 仮面ラ": {
+    "median_price": 2838,
+    "sample_count": 2,
+    "updated_at": 1797631660.137308
+  },
+  "仮面ライダー新1号 sic フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797631673.0468454
+  },
+  "仮面ライダー龍騎 フィギュア セット R": {
+    "median_price": 4527,
+    "sample_count": 34,
+    "updated_at": 1797631679.8961017
+  },
+  "ダイアクロン ダイアバトルスV2 初回生産限定版": {
+    "median_price": 14450,
+    "sample_count": 6,
+    "updated_at": 1797631686.3408043
   }
 }
