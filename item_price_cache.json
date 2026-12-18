@@ -3542,7 +3542,7 @@
   "トレーディングフィギュア 仮面ライダークウガ アルティメットフォーム DG": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797381621.8788123
+    "updated_at": 1797552836.031971
   },
   "RAH220 死神カメレオン メディコムトイ タイムハウス仮面ライダー": {
     "median_price": null,
@@ -4625,9 +4625,9 @@
     "updated_at": 1796696934.4905107
   },
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ C賞": {
-    "median_price": 5924,
-    "sample_count": 34,
-    "updated_at": 1797319724.3999202
+    "median_price": 5555,
+    "sample_count": 33,
+    "updated_at": 1797552851.736498
   },
   "S1158 S.H.Figuarts 仮面ライダークウガ ライジングマイティフォーム": {
     "median_price": null,
@@ -5745,9 +5745,9 @@
     "updated_at": 1796135263.7222035
   },
   "ハカイダー": {
-    "median_price": 3500,
+    "median_price": 4000,
     "sample_count": 29,
-    "updated_at": 1797339939.6321392
+    "updated_at": 1797552842.3951933
   },
   "掌動EXCEED 仮面ライダーオーズ タジャドル アンク": {
     "median_price": 2900,
@@ -9627,7 +9627,7 @@
   "カルビー 仮面ライダーチップスR カード トレカ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796333200.517195
+    "updated_at": 1797552885.0252266
   },
   "RMW レインボー造形 仮面ライダーアマゾン 1": {
     "median_price": null,
@@ -12317,7 +12317,7 @@
   "仮面ライダー龍騎 装着変身EX ミラーモンスターズ01 ギガゼール欠品": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797436952.4719834
+    "updated_at": 1797552860.696453
   },
   "真骨彫 仮面ライダー新1号 通常版": {
     "median_price": 7000,
@@ -35125,9 +35125,9 @@
     "updated_at": 1797363789.2173793
   },
   "仮面ライダー旧1号サイクロン号": {
-    "median_price": 2199,
-    "sample_count": 26,
-    "updated_at": 1797363799.7122545
+    "median_price": 2500,
+    "sample_count": 27,
+    "updated_at": 1797552874.8189664
   },
   "仮面ライダーゼロワン シャイニングアサルトホッパー S.H.Figuarts": {
     "median_price": 8024,
@@ -36400,9 +36400,9 @@
     "updated_at": 1797414166.2959151
   },
   "掌動 仮面ライダーエグゼイド 7種セット": {
-    "median_price": 4980,
-    "sample_count": 7,
-    "updated_at": 1797414173.1303053
+    "median_price": 3601,
+    "sample_count": 2,
+    "updated_at": 1797552856.9529989
   },
   "S.H.Figuarts メフィラス": {
     "median_price": 6270,
@@ -39503,5 +39503,25 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797550672.1786819
+  },
+  "ポケットヒーロー SD仮面ライダー ライダーマシン": {
+    "median_price": 4070,
+    "sample_count": 33,
+    "updated_at": 1797552847.9098423
+  },
+  "SIC 仮面ライダー電王ライナーフォーム ゼロノス・ゼロスフォーム SIC045": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797552868.3497345
+  },
+  "メディコムトイ RMW 仮面ライダークウガ 1": {
+    "median_price": 10354,
+    "sample_count": 2,
+    "updated_at": 1797552880.7127259
+  },
+  "仮面ライダーアギト 津上翔一 リアルアクションヒーローズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797552891.8294966
   }
 }
