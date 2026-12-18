@@ -29942,7 +29942,7 @@
   "仮面ライダー マスクコレクション・貯金箱 7個セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797481852.1540456
+    "updated_at": 1797624548.496834
   },
   "キングダム 一番くじ 王騎の矛定規 B賞": {
     "median_price": 3000,
@@ -32327,7 +32327,7 @@
   "おもちゃ ダークカブトゼクター 仮面ライダーカブト": {
     "median_price": 23824,
     "sample_count": 2,
-    "updated_at": 1797447585.0939486
+    "updated_at": 1797624559.1927373
   },
   "SHODO仮面ライダーシリーズ 18点セット": {
     "median_price": null,
@@ -41383,5 +41383,10 @@
     "median_price": 13166,
     "sample_count": 34,
     "updated_at": 1797621777.0212958
+  },
+  "プラモデル ガンダム ガンプラ MG": {
+    "median_price": 6000,
+    "sample_count": 33,
+    "updated_at": 1797624555.0752196
   }
 }
