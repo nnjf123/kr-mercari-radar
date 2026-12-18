@@ -9040,9 +9040,9 @@
     "updated_at": 1797079381.7057083
   },
   "SO-DO CHRONICLEシリーズ 仮面ライダーガタック ハイパーフォーム": {
-    "median_price": 5220,
+    "median_price": 5950,
     "sample_count": 11,
-    "updated_at": 1796521882.4054775
+    "updated_at": 1797637818.3334348
   },
   "一番くじ 仮面ライダークウガ DEFORME-X 50th": {
     "median_price": 2011,
@@ -10475,9 +10475,9 @@
     "updated_at": 1796364276.4315422
   },
   "怪獣 キングギドラ フィギュア ゴジラ": {
-    "median_price": 3299,
-    "sample_count": 32,
-    "updated_at": 1797206643.6303074
+    "median_price": 3999,
+    "sample_count": 29,
+    "updated_at": 1797637841.2658043
   },
   "装動 仮面ライダーゼッツ ハートオブインパクト 9": {
     "median_price": null,
@@ -19442,7 +19442,7 @@
   "食玩 トレーディングフィギュア 1.仮面ライダー王蛇 SHODO-O": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796626468.09107
+    "updated_at": 1797637822.7373939
   },
   "装動 仮面ライダーリバイス by2 フルコンプ14箱セット": {
     "median_price": null,
@@ -32302,7 +32302,7 @@
   "アートワークスモンスターズ リミテッド 仮面ライダーライアサバイブ": {
     "median_price": 7040,
     "sample_count": 2,
-    "updated_at": 1797508584.6980348
+    "updated_at": 1797637835.3305407
   },
   "仮面ライダー倶楽部 カッとびライダー 3種 ストロンガー": {
     "median_price": null,
@@ -41478,5 +41478,20 @@
     "median_price": 14372,
     "sample_count": 28,
     "updated_at": 1797635955.2905812
+  },
+  "装動 仮面ライダーゼロワン セイバー フィギュア": {
+    "median_price": 1999,
+    "sample_count": 25,
+    "updated_at": 1797637830.974449
+  },
+  "仮面ライダー龍騎 一番くじ A賞 仮面ライダー龍騎": {
+    "median_price": 3250,
+    "sample_count": 28,
+    "updated_at": 1797637845.7846692
+  },
+  "フィギュア S.H.Figuarts 仮面ライダーゼロワン メタルクラスタホッパー": {
+    "median_price": 10500,
+    "sample_count": 35,
+    "updated_at": 1797637852.980884
   }
 }
