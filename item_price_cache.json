@@ -417,7 +417,7 @@
   "トレーディングフィギュア デネブイマジン Motion Revive": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797526699.4818795
+    "updated_at": 1797614028.6684518
   },
   "モーションリヴァイヴ4 仮面ライダー斬鬼 響鬼 フィギュア": {
     "median_price": null,
@@ -530,9 +530,9 @@
     "updated_at": 1796382045.5669692
   },
   "仮面ライダー フィギュア4体セット": {
-    "median_price": 4000,
+    "median_price": 4100,
     "sample_count": 25,
-    "updated_at": 1797084832.579343
+    "updated_at": 1797614043.8732276
   },
   "S.H.Figuartsクレイドールドーパント": {
     "median_price": 3190,
@@ -6095,9 +6095,9 @@
     "updated_at": 1796157776.4577622
   },
   "一番くじ R D 仮面ライダー": {
-    "median_price": 2307,
+    "median_price": 2310,
     "sample_count": 34,
-    "updated_at": 1796301550.1805098
+    "updated_at": 1797614069.3905056
   },
   "掌動ーXX仮面ライダーディケイド": {
     "median_price": 1044,
@@ -6612,7 +6612,7 @@
   "仮面ライダー響鬼 HGシリーズ５個 アルティメットソリッド２個": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797497296.6790113
+    "updated_at": 1797614021.909089
   },
   "一番くじ 仮面ライダーセイバー A賞 SOFVICS": {
     "median_price": 1700,
@@ -9805,9 +9805,9 @@
     "updated_at": 1796347664.4381511
   },
   "S.I.C. 極魂 仮面ライダーブレイド ジャックフォーム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796980160.3556435
+    "median_price": 2300,
+    "sample_count": 22,
+    "updated_at": 1797614037.3260293
   },
   "SHODO X 掌動 仮面ライダー12": {
     "median_price": 2055,
@@ -17097,7 +17097,7 @@
   "SO-DO CHRONICLE 双動 仮面ライダーW": {
     "median_price": 4785,
     "sample_count": 34,
-    "updated_at": 1797014911.6744363
+    "updated_at": 1797614015.2706904
   },
   "ポピー ポピニカ PA-51 レッドマシーン": {
     "median_price": 2980,
@@ -34120,9 +34120,9 @@
     "updated_at": 1797399629.996491
   },
   "未組立 T.M.R. ハイネ専用デスティニー 1": {
-    "median_price": null,
-    "sample_count": 1,
-    "updated_at": 1797524005.4918234
+    "median_price": 7980,
+    "sample_count": 3,
+    "updated_at": 1797614048.2428448
   },
   "ポピニカ スーパーマシンシリーズ クルーザー サイクロン": {
     "median_price": 11950,
@@ -41298,5 +41298,25 @@
     "median_price": 19000,
     "sample_count": 32,
     "updated_at": 1797611714.4896212
+  },
+  "Figure-rise Standard 仮面ライダー電王 ソード": {
+    "median_price": 4000,
+    "sample_count": 33,
+    "updated_at": 1797614006.3190243
+  },
+  "仮面ライダービルド ライダーシリーズ ラビットタンクフォーム": {
+    "median_price": 2650,
+    "sample_count": 27,
+    "updated_at": 1797614010.6754353
+  },
+  "S.H.フィギュアーツ 仮面ライダーギルス. 仮面ライダーアギト": {
+    "median_price": 5333,
+    "sample_count": 23,
+    "updated_at": 1797614053.7563298
+  },
+  "限定 S.H.Figuarts アイアンマン マーク5": {
+    "median_price": 10360,
+    "sample_count": 21,
+    "updated_at": 1797614060.5353582
   }
 }
