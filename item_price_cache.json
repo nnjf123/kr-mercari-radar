@@ -14615,9 +14615,9 @@
     "updated_at": 1796943692.2216456
   },
   "S.H.Figuarts 仮面ライダーカブト": {
-    "median_price": 11111,
-    "sample_count": 29,
-    "updated_at": 1796896628.163359
+    "median_price": 7900,
+    "sample_count": 34,
+    "updated_at": 1797629547.8114913
   },
   "昭和レトロ ポピー タカトク オタスケマン": {
     "median_price": null,
@@ -23805,9 +23805,9 @@
     "updated_at": 1796789059.0920007
   },
   "フィギュア RAH450 仮面ライダーアマゾン 仮面ライダーアマゾン": {
-    "median_price": 7631,
-    "sample_count": 10,
-    "updated_at": 1797515358.5371826
+    "median_price": 8697,
+    "sample_count": 20,
+    "updated_at": 1797629552.4321692
   },
   "級 S.H.Figuarts 真骨頂 仮面ライダーカブト": {
     "median_price": null,
@@ -38227,7 +38227,7 @@
   "アルティメットソリッド 仮面ライダーV3他 昭和ライダー4体セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797497336.531219
+    "updated_at": 1797629530.7221327
   },
   "仮面ライダーアクションフィギュア 仮面ライダーゼッツ": {
     "median_price": 3899,
@@ -41398,5 +41398,25 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797627157.9888215
+  },
+  "サンテス様 リクエスト 2点 まとめ商品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797629524.6251054
+  },
+  "S.H.Figuarts 仮面ライダーメテオストーム": {
+    "median_price": 2870,
+    "sample_count": 32,
+    "updated_at": 1797629538.6600509
+  },
+  "S.H.Figuarts 仮面ライダーメテオ フィギュア": {
+    "median_price": 3410,
+    "sample_count": 35,
+    "updated_at": 1797629542.3405297
+  },
+  "S.H.Figuarts ドクター・ドゥーム アベンジャーズ ドゥームズデイ": {
+    "median_price": 11790,
+    "sample_count": 2,
+    "updated_at": 1797629557.3453739
   }
 }
