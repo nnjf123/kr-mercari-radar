@@ -1145,9 +1145,9 @@
     "updated_at": 1797518130.2052004
   },
   "一番くじ 仮面ライダーマイス ゼッツ B賞": {
-    "median_price": 5633,
-    "sample_count": 34,
-    "updated_at": 1797515234.1995335
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797634138.8164024
   },
   "一番くじ 仮面ライダーゼッツエクスドリーム C賞": {
     "median_price": 5111,
@@ -9822,7 +9822,7 @@
   "トレーディングフィギュア 仮面ライダー威吹鬼 Motion Revive": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797410502.1815395
+    "updated_at": 1797634152.1265907
   },
   "ポピー デチョンパ アニメウオッチ 宇宙刑事ギャバン": {
     "median_price": null,
@@ -32825,9 +32825,9 @@
     "updated_at": 1797225950.2137284
   },
   "装動 仮面ライダーマイス egz2 仮面ライダージャオ": {
-    "median_price": 2249,
-    "sample_count": 32,
-    "updated_at": 1797526693.4503632
+    "median_price": 2299,
+    "sample_count": 31,
+    "updated_at": 1797634145.5268235
   },
   "装動 仮面ライダーマイス ドラゴンライジング A": {
     "median_price": 2999,
@@ -37367,7 +37367,7 @@
   "ライダーマン フィギュアーツ": {
     "median_price": 7000,
     "sample_count": 29,
-    "updated_at": 1797464259.407016
+    "updated_at": 1797634158.930458
   },
   "S.H.Figuarts 仮面ライダーウィザード インフィニティースタイル": {
     "median_price": 7325,
@@ -39200,9 +39200,9 @@
     "updated_at": 1797521150.877689
   },
   "S.H.Figuarts 仮面ライダーガヴ ２種": {
-    "median_price": 11980,
-    "sample_count": 34,
-    "updated_at": 1797521155.001426
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797634172.284592
   },
   "S.H.Figuarts フィギュアーツ 仮面ライダーゼッツ カタストロム": {
     "median_price": 14999,
@@ -41438,5 +41438,20 @@
     "median_price": 14450,
     "sample_count": 6,
     "updated_at": 1797631686.3408043
+  },
+  "機動戦士ガンダム フィギュア": {
+    "median_price": 3000,
+    "sample_count": 23,
+    "updated_at": 1797634133.6437252
+  },
+  "真骨彫 カブト 20thVersion": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797634163.5563931
+  },
+  "ドリフターズ ボブルヘッド フィギュア": {
+    "median_price": 8850,
+    "sample_count": 6,
+    "updated_at": 1797634178.7632077
   }
 }
