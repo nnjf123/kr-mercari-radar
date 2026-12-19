@@ -417,7 +417,7 @@
   "トレーディングフィギュア デネブイマジン Motion Revive": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797614028.6684518
+    "updated_at": 1797716841.1699526
   },
   "モーションリヴァイヴ4 仮面ライダー斬鬼 響鬼 フィギュア": {
     "median_price": null,
@@ -940,9 +940,9 @@
     "updated_at": 1797685362.1593359
   },
   "HOMESTAR Classic ウルトラマン 限定原板": {
-    "median_price": 8490,
-    "sample_count": 2,
-    "updated_at": 1796597564.559519
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797716860.3497493
   },
   "s.h.figuarts 仮面ライダーナイト ダークレイダー": {
     "median_price": 24000,
@@ -3840,9 +3840,9 @@
     "updated_at": 1796058603.4889266
   },
   "仮面ライダー フィギュア まとめ売り": {
-    "median_price": 4250,
-    "sample_count": 26,
-    "updated_at": 1796058610.1590068
+    "median_price": 3000,
+    "sample_count": 29,
+    "updated_at": 1797716856.1871746
   },
   "S.H.Figuarts メズール 仮面ライダーオーズ 限定": {
     "median_price": null,
@@ -43553,5 +43553,15 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797714932.6089928
+  },
+  "りょうさん様 リクエスト 2点 まとめ商品": {
+    "median_price": 1480,
+    "sample_count": 27,
+    "updated_at": 1797716849.5391595
+  },
+  "仮面ライダーマイス ゼッツ 一番くじ ラストワンFGH賞": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797716867.113632
   }
 }
