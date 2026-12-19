@@ -1482,7 +1482,7 @@
   "CONVERGE KAMEN RIDER 仮面ライダークウガ": {
     "median_price": 1380,
     "sample_count": 32,
-    "updated_at": 1796011498.7192323
+    "updated_at": 1797723913.099023
   },
   "CONVERGE KAMEN RIDER 仮面ライダーカイザ": {
     "median_price": null,
@@ -1895,9 +1895,9 @@
     "updated_at": 1797381721.4838238
   },
   "食玩 トレーディングフィギュア 全6種セット SHODO-X": {
-    "median_price": 3587,
-    "sample_count": 21,
-    "updated_at": 1797604043.6973014
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797723930.6302521
   },
   "SPIRITS S.H.Figuarts 真骨彫製法 仮面ライダーオーズ": {
     "median_price": 8580,
@@ -41425,9 +41425,9 @@
     "updated_at": 1797631660.137308
   },
   "仮面ライダー新1号 sic フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797631673.0468454
+    "median_price": 4750,
+    "sample_count": 16,
+    "updated_at": 1797723937.400705
   },
   "仮面ライダー龍騎 フィギュア セット R": {
     "median_price": 4527,
@@ -43623,5 +43623,20 @@
     "median_price": 16000,
     "sample_count": 34,
     "updated_at": 1797722253.2535083
+  },
+  "仮面ライダー 装動 2体セット": {
+    "median_price": 2827,
+    "sample_count": 32,
+    "updated_at": 1797723917.2229776
+  },
+  "仮面ライダー1号THEFIRST装着変身超合金": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797723923.9112864
+  },
+  "sic仮面ライダーバロン バナナアームズ": {
+    "median_price": 8900,
+    "sample_count": 2,
+    "updated_at": 1797723943.5345154
   }
 }
