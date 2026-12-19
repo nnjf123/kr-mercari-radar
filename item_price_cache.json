@@ -3827,7 +3827,7 @@
   "RMW 仮面ライダー 新1号 レインボー造型企画": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797544421.0309892
+    "updated_at": 1797698370.3712435
   },
   "デンセンマン リアルアクションヒーローズ RAH フィギュア": {
     "median_price": 15000,
@@ -12930,9 +12930,9 @@
     "updated_at": 1797118453.5943532
   },
   "S.H.Figuarts カイザーベリアル": {
-    "median_price": 14200,
+    "median_price": 14000,
     "sample_count": 34,
-    "updated_at": 1796431866.3068097
+    "updated_at": 1797698390.9119318
   },
   "S.H.フィギュアーツ 真骨彫製法 仮面ライダーウィザード フレイムスタイル": {
     "median_price": null,
@@ -28231,8 +28231,8 @@
   },
   "S.H.Figuarts 仮面ライダークウガ タイタンフォーム": {
     "median_price": 14000,
-    "sample_count": 25,
-    "updated_at": 1797020190.9491842
+    "sample_count": 15,
+    "updated_at": 1797698387.0617204
   },
   "仮面ライダーリバイス コンバージ セット": {
     "median_price": 1877,
@@ -43433,5 +43433,30 @@
     "median_price": 8943,
     "sample_count": 34,
     "updated_at": 1797696288.468654
+  },
+  "掌動 仮面ライダーVS3 一つ目タイタン shodo": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797698343.2788541
+  },
+  "メディコムトイ RAH220 ショッカーライダー2号 フィギュア": {
+    "median_price": 3500,
+    "sample_count": 21,
+    "updated_at": 1797698349.8990405
+  },
+  "AGT2 装動 全10種 ABセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797698357.6778755
+  },
+  "一番くじ ドラゴンボールZ ナメック星編 フリーザフィギュア賞": {
+    "median_price": 6899,
+    "sample_count": 34,
+    "updated_at": 1797698363.6000757
+  },
+  "S.H.Figuarts 仮面ライダークウガ ペガサスフォーム": {
+    "median_price": 16000,
+    "sample_count": 11,
+    "updated_at": 1797698380.9013937
   }
 }
