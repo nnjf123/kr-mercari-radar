@@ -8685,9 +8685,9 @@
     "updated_at": 1796282764.430901
   },
   "マスクコレクション the first the": {
-    "median_price": 2950,
-    "sample_count": 20,
-    "updated_at": 1797055095.5823305
+    "median_price": 3329,
+    "sample_count": 22,
+    "updated_at": 1797706526.6844838
   },
   "仮面ライダー マスクコレクション": {
     "median_price": 2222,
@@ -43508,5 +43508,10 @@
     "median_price": 11000,
     "sample_count": 33,
     "updated_at": 1797704080.8701515
+  },
+  "仮面ライダー龍騎 装着変身 超合金 GD-63": {
+    "median_price": 2780,
+    "sample_count": 7,
+    "updated_at": 1797706531.06374
   }
 }
