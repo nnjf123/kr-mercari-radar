@@ -4765,9 +4765,9 @@
     "updated_at": 1796385676.5986319
   },
   "食玩 トレーディングフィギュア 2.仮面ライダーダークキバ SHODO-O": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797574308.6602476
+    "median_price": 1408,
+    "sample_count": 8,
+    "updated_at": 1797708770.0785527
   },
   "匠魂SPECIAL 2nd 仮面ライダー響鬼": {
     "median_price": 1799,
@@ -28222,7 +28222,7 @@
   "仮面ライダーアギト マシントルネイダー R C": {
     "median_price": 3000,
     "sample_count": 9,
-    "updated_at": 1797020168.800218
+    "updated_at": 1797708775.0345743
   },
   "S.H.Figuarts キョウリュウブルー キョウリュウグリーンセット": {
     "median_price": 8474,
@@ -43513,5 +43513,15 @@
     "median_price": 2780,
     "sample_count": 7,
     "updated_at": 1797706531.06374
+  },
+  "一番くじ ドラゴンボール ラストワン賞 THE": {
+    "median_price": 9260,
+    "sample_count": 34,
+    "updated_at": 1797708780.742344
+  },
+  "SHODO SUPER 邪電戦隊ネジレンジャー フィギュアセット": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797708786.9469867
   }
 }
