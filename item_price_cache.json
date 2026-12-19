@@ -517,7 +517,7 @@
   "フィギュア S.H.Figuarts ン・ダグバ・ゼバ 仮面ライダークウガ": {
     "median_price": 21500,
     "sample_count": 34,
-    "updated_at": 1797589250.897671
+    "updated_at": 1797700621.4783568
   },
   "限定 S.H.Figuartsクレイドールドーパント 仮面ライダーW": {
     "median_price": null,
@@ -3570,9 +3570,9 @@
     "updated_at": 1796054750.2005186
   },
   "食玩 トレーディングフィギュア 全7種セット SHODO-X": {
-    "median_price": 3065,
-    "sample_count": 22,
-    "updated_at": 1797600832.2328968
+    "median_price": 1087,
+    "sample_count": 5,
+    "updated_at": 1797700611.3667529
   },
   "仮面ライダーオーズ 仮面ライダーOOO オーズ 一番くじ仮面ライダーシリーズ-仮面ライダーオーズwith40th編-": {
     "median_price": null,
@@ -22417,7 +22417,7 @@
   "仮面ライダービルド S.H.Figuarts 仮面ライダーローグ フィギュアーツ": {
     "median_price": 7749,
     "sample_count": 24,
-    "updated_at": 1796727026.64978
+    "updated_at": 1797700634.4540117
   },
   "S.I.C. 仮面ライダー1号 サイクロン ハカイダー": {
     "median_price": 8500,
@@ -23210,9 +23210,9 @@
     "updated_at": 1796763171.640292
   },
   "S.H.Figuarts 仮面ライダースペクター": {
-    "median_price": 4070,
+    "median_price": 3800,
     "sample_count": 33,
-    "updated_at": 1797420934.484819
+    "updated_at": 1797700607.5854928
   },
   "S.H.Figuarts 仮面ライダーガヴケーキングフォームまとめ売り": {
     "median_price": null,
@@ -43458,5 +43458,35 @@
     "median_price": 16000,
     "sample_count": 11,
     "updated_at": 1797698380.9013937
+  },
+  "ハローキティ 癒っし 君 コラボ": {
+    "median_price": 1699,
+    "sample_count": 2,
+    "updated_at": 1797700602.1248975
+  },
+  "仮面ライダー フィギュア 5体セット デフォルメクス": {
+    "median_price": 3777,
+    "sample_count": 13,
+    "updated_at": 1797700615.7629817
+  },
+  "ケロロ軍曹プラモコレクション リアルタイプ ギロロロボ タママロボ": {
+    "median_price": 10300,
+    "sample_count": 2,
+    "updated_at": 1797700625.2545855
+  },
+  "ツーカイザー フィギュアーツ": {
+    "median_price": 7200,
+    "sample_count": 22,
+    "updated_at": 1797700629.4142964
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーディエンド": {
+    "median_price": 9800,
+    "sample_count": 33,
+    "updated_at": 1797700638.8512142
+  },
+  "S.H.Figuarts 仮面ライダーサウザー 滅 15th記念": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797700643.7816713
   }
 }
