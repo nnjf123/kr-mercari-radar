@@ -14067,7 +14067,7 @@
   "装着変身 仮面ライダーゾルダ GD-80": {
     "median_price": 3100,
     "sample_count": 12,
-    "updated_at": 1797603937.6171472
+    "updated_at": 1797722195.1532443
   },
   "S.I.C. 極魂 トライチェイサー2000 仮面ライダークウガ": {
     "median_price": 4110,
@@ -24642,7 +24642,7 @@
   "ポピニカ トライチェイサー2000 仮面ライダークウガ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797431407.7537448
+    "updated_at": 1797722201.0708416
   },
   "仮面ライダー装甲響鬼 デフォルメフィギュア 一番くじ 響鬼": {
     "median_price": 1210,
@@ -26665,9 +26665,9 @@
     "updated_at": 1796947785.3491058
   },
   "S.H.Figuarts 仮面ライダーパンクジャック フィーバーモンスター": {
-    "median_price": 7500,
-    "sample_count": 31,
-    "updated_at": 1796947793.4198267
+    "median_price": 2900,
+    "sample_count": 15,
+    "updated_at": 1797722207.4089305
   },
   "SHフィギュアーツ シン仮面ライダー 2セット": {
     "median_price": 15500,
@@ -29827,7 +29827,7 @@
   "フィギュアフィリップ左翔太郎C賞DEFORME-X一番くじ仮面ライダーW風都探偵": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797218728.3665648
+    "updated_at": 1797722179.0612488
   },
   "仮面ライダー フィギュア 4体まとめ売り 一番くじ": {
     "median_price": 2450,
@@ -43583,5 +43583,45 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797720566.3919683
+  },
+  "シン・仮面ライダー クモオーグ フィギュア2点セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797722185.847408
+  },
+  "仮面ライダーゼロワン S.H.Figuarts シャイニングアサルトホッパー フィギュア": {
+    "median_price": 7500,
+    "sample_count": 35,
+    "updated_at": 1797722213.2673597
+  },
+  "仮面ライダーアギト S.I.C. VOL.40 仮面ライダーアギト": {
+    "median_price": 8000,
+    "sample_count": 25,
+    "updated_at": 1797722218.7453687
+  },
+  "仮面ライダーアギト S.H.Figuarts 仮面ライダーアギト シャイニングフォーム": {
+    "median_price": 8580,
+    "sample_count": 35,
+    "updated_at": 1797722227.52717
+  },
+  "S.H.フィギュア ツ S.H.Figuarts 仮面ライダーV3": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797722235.2556994
+  },
+  "仮面ライダーセイバー S.H.Figuarts 仮面ライダーエスパーダ ランプドアランジーナ": {
+    "median_price": 10733,
+    "sample_count": 28,
+    "updated_at": 1797722240.8337638
+  },
+  "仮面ライダー サイクロン号 限定フィギュア 完成品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797722246.8099415
+  },
+  "仮面ライダー555 S.H.Figuarts オートバジン 仮面ライダーファイズ": {
+    "median_price": 16000,
+    "sample_count": 34,
+    "updated_at": 1797722253.2535083
   }
 }
