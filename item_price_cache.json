@@ -19097,7 +19097,7 @@
   "食玩 トレーディングフィギュア 5.仮面ライダー龍騎 CONVERGE": {
     "median_price": 1254,
     "sample_count": 4,
-    "updated_at": 1796986719.9173791
+    "updated_at": 1797710603.2171943
   },
   "コンバージ 仮面ライダー シークレット 仮面ライダークウガ": {
     "median_price": null,
@@ -19120,9 +19120,9 @@
     "updated_at": 1796616308.2637393
   },
   "食玩 トレーディングフィギュア 仮面ライダー新1号 CONVERGE": {
-    "median_price": 6522,
-    "sample_count": 2,
-    "updated_at": 1796853277.0842454
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797710609.0692062
   },
   "スケール不明 爆WGP SUPRA他1点": {
     "median_price": null,
@@ -29637,7 +29637,7 @@
   "S.H.Figuarts 仮面ライダーバース プロトタイプ CLAWsユニット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797270878.9572384
+    "updated_at": 1797710615.286246
   },
   "仮面ライダーアークゼロ 仮面ライダーアークワン": {
     "median_price": 7600,
@@ -43523,5 +43523,15 @@
     "median_price": null,
     "sample_count": 1,
     "updated_at": 1797708786.9469867
+  },
+  "一番くじ シン・エヴァンゲリオン劇場版 エヴァンゲリオン新2号機α B賞": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797710621.4519453
+  },
+  "フィギュアーツ ウルトラマンギンガS ウルトラマンギンガビクトリー": {
+    "median_price": 11800,
+    "sample_count": 31,
+    "updated_at": 1797710627.9419043
   }
 }
