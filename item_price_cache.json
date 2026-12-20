@@ -6675,9 +6675,9 @@
     "updated_at": 1796186801.2366686
   },
   "一番くじ 仮面ライダーW 風都探偵 C賞": {
-    "median_price": 1100,
-    "sample_count": 23,
-    "updated_at": 1797301227.0524633
+    "median_price": 1099,
+    "sample_count": 22,
+    "updated_at": 1797791651.2470593
   },
   "A賞スパイダーマンインテグレーテッドスーツフィギュア": {
     "median_price": 3666,
@@ -8940,9 +8940,9 @@
     "updated_at": 1796293084.2855568
   },
   "フィギュア 仮面ライダーリュウガ 仮面ライダー龍騎 ライダー": {
-    "median_price": 5734,
-    "sample_count": 26,
-    "updated_at": 1797659917.5479662
+    "median_price": 6080,
+    "sample_count": 27,
+    "updated_at": 1797791661.406143
   },
   "追跡補償送 一番くじ仮面ライダーマイスゼッツBDFGH賞5点セット箱": {
     "median_price": null,
@@ -31910,9 +31910,9 @@
     "updated_at": 1797175700.4749415
   },
   "装動 仮面ライダーマイス EGZ2 仮面ライダー": {
-    "median_price": 2299,
-    "sample_count": 30,
-    "updated_at": 1797616125.6559174
+    "median_price": 2794,
+    "sample_count": 34,
+    "updated_at": 1797791647.44177
   },
   "S.I.C. VOL.25 オルタナティブ・ゼロ 仮面ライダーリュウガ": {
     "median_price": 2900,
@@ -35560,9 +35560,9 @@
     "updated_at": 1797389131.0449922
   },
   "S.I.C. 仮面ライダーX 原作Ver. 石ノ森章太郎生誕70周年記念": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797655211.792836
+    "median_price": 8000,
+    "sample_count": 9,
+    "updated_at": 1797791702.4317849
   },
   "装動 仮面ライダーガッチャード6 ドゥームズギーツA・Bセット": {
     "median_price": 1800,
@@ -38317,7 +38317,7 @@
   "SO-DO CHRONICLE 仮面ライダークウガ 仮面ライダークウガ": {
     "median_price": 1800,
     "sample_count": 35,
-    "updated_at": 1797665872.6346574
+    "updated_at": 1797791666.377492
   },
   "SDガンダムBB戦士 No.20 パーフェクトガンダム プラモデル": {
     "median_price": null,
@@ -38587,7 +38587,7 @@
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツＡ賞Ｂ賞E賞": {
     "median_price": 18500,
     "sample_count": 5,
-    "updated_at": 1797506279.708435
+    "updated_at": 1797791671.9905343
   },
   "ライダーマスクコレクション 仮面ライダーW 大量セット": {
     "median_price": 6166,
@@ -41347,7 +41347,7 @@
   "S.H.Figuarts 仮面ライダーファム フィギュア": {
     "median_price": 12999,
     "sample_count": 29,
-    "updated_at": 1797616183.563303
+    "updated_at": 1797791695.9163623
   },
   "真骨彫製法 ティガダーク": {
     "median_price": 17527,
@@ -45623,5 +45623,25 @@
     "median_price": 15500,
     "sample_count": 35,
     "updated_at": 1797789030.2800555
+  },
+  "Figure-rise Standard 響鬼 1号の組み立て済み2体セットです": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797791654.9682136
+  },
+  "マスコレ 仮面ライダー ディケイドセット": {
+    "median_price": 3980,
+    "sample_count": 23,
+    "updated_at": 1797791677.1516812
+  },
+  "S.H.Figuarts オークワガタオージャー マント改造有り": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797791683.4354568
+  },
+  "S.H.Figuartsリアライジングホッパー イズゼロツー フィギュアーツ": {
+    "median_price": 13740,
+    "sample_count": 4,
+    "updated_at": 1797791690.6379645
   }
 }
