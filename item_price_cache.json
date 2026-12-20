@@ -7800,9 +7800,9 @@
     "updated_at": 1796414238.8404155
   },
   "S.H.Figuarts 真骨彫モモタロス 開封品": {
-    "median_price": 6650,
-    "sample_count": 28,
-    "updated_at": 1796235294.1187286
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797789005.354727
   },
   "SPIRITS フィギュアライズスタンダード 仮面ライダーアギト グランドフォーム": {
     "median_price": 3878,
@@ -10327,7 +10327,7 @@
   "SHODO-O 仮面ライダー10 仮面ライダーウィザード 白い魔法使い": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797680061.0408301
+    "updated_at": 1797788974.637266
   },
   "仮面ライダーガヴ ポッピングミフォーム プラモデル 2セット": {
     "median_price": null,
@@ -10590,9 +10590,9 @@
     "updated_at": 1796800630.1637692
   },
   "S.H.Figuarts 仮面ライダーガヴ アメイジングミフォーム": {
-    "median_price": 6914,
-    "sample_count": 34,
-    "updated_at": 1797352767.3102357
+    "median_price": 6949,
+    "sample_count": 33,
+    "updated_at": 1797788998.9143212
   },
   "TAMASHII NATIONS S.H.フィギュアーツ 仮面ライダーゼロワン": {
     "median_price": null,
@@ -13182,7 +13182,7 @@
   "コンバージモーション仮面ライダー オーズコンプ クローズ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796442042.907386
+    "updated_at": 1797788980.8671925
   },
   "SO-DO CHRONICLE 仮面ライダークウガ アルティメットフォーム": {
     "median_price": 3200,
@@ -37175,9 +37175,9 @@
     "updated_at": 1797441819.8816652
   },
   "S.H.Figuarts 仮面ライダービルドジーニアスフォーム": {
-    "median_price": 13000,
+    "median_price": 12500,
     "sample_count": 33,
-    "updated_at": 1797441824.2098746
+    "updated_at": 1797789023.6115425
   },
   "トレーディングフィギュア 全4種セット HG仮面ライダー classic弐": {
     "median_price": null,
@@ -42690,9 +42690,9 @@
     "updated_at": 1797678226.9364238
   },
   "Figure-rise Standard 仮面ライダーW 仮面ライダーW": {
-    "median_price": 3718,
+    "median_price": 3479,
     "sample_count": 35,
-    "updated_at": 1797678260.9650474
+    "updated_at": 1797788987.3639338
   },
   "装動 仮面ライダーゼロワン ザイア": {
     "median_price": null,
@@ -45598,5 +45598,30 @@
     "median_price": null,
     "sample_count": 1,
     "updated_at": 1797785588.5672596
+  },
+  "仮面ライダー クイックビルダーズ フィギュア 3種セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797788968.175817
+  },
+  "S.H.Figuarts アタッシュカリバー 仮面ライダーゼロワン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797788992.1247058
+  },
+  "真骨彫フィギュアーツ 仮面ライダークウガ ン・ダグバ・ゼバ フィギュア": {
+    "median_price": 25400,
+    "sample_count": 33,
+    "updated_at": 1797789012.3008509
+  },
+  "リペイント品 S.H.フィギュアーツ 真骨彫製法 仮面ライダーW": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797789017.5782585
+  },
+  "S.H.Figuarts真骨彫製法 仮面ライダー1号 本郷猛 THE": {
+    "median_price": 15500,
+    "sample_count": 35,
+    "updated_at": 1797789030.2800555
   }
 }
