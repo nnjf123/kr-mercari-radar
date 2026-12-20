@@ -9625,9 +9625,9 @@
     "updated_at": 1797538838.6393774
   },
   "カルビー 仮面ライダーチップスR カード トレカ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797552885.0252266
+    "median_price": 3149,
+    "sample_count": 4,
+    "updated_at": 1797796977.2227163
   },
   "RMW レインボー造形 仮面ライダーアマゾン 1": {
     "median_price": null,
@@ -18360,9 +18360,9 @@
     "updated_at": 1796574317.5117137
   },
   "アートワークスモンスターズ 仮面ライダー555 PartV ウルフオルフェノク": {
-    "median_price": 19532,
-    "sample_count": 9,
-    "updated_at": 1796574324.079873
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797796966.7799568
   },
   "LEGENDBB BB戦士 烈光頑駄無 ガンプラ": {
     "median_price": 23741,
@@ -45648,5 +45648,15 @@
     "median_price": 11468,
     "sample_count": 22,
     "updated_at": 1797794586.8134966
+  },
+  "ウォータースタイル 仮面ライダーウィザードSHFiguarts フィギュアーツU": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797796958.61325
+  },
+  "仮面ライダークウガ 25th Anniversary Ultimate": {
+    "median_price": 8999,
+    "sample_count": 27,
+    "updated_at": 1797796970.926191
   }
 }
