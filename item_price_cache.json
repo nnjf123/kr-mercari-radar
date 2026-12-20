@@ -33667,7 +33667,7 @@
   "装動 プレミアムエディション": {
     "median_price": 4444,
     "sample_count": 35,
-    "updated_at": 1797281576.6769402
+    "updated_at": 1797800207.8585513
   },
   "掌動-XX シン・仮面ライダー 仮面ライダー サイクロン号セット": {
     "median_price": 4000,
@@ -39122,7 +39122,7 @@
   "最終値下げ R M EX仮面ライダー龍騎ブランクフォーム": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797609332.140823
+    "updated_at": 1797800199.954869
   },
   "S.H.Figuarts 仮面ライダーブレン": {
     "median_price": null,
@@ -45658,5 +45658,15 @@
     "median_price": 8999,
     "sample_count": 27,
     "updated_at": 1797796970.926191
+  },
+  "装動ギーツ 仮面ライダーバッファ フィーバーゾンビフォーム": {
+    "median_price": 1699,
+    "sample_count": 32,
+    "updated_at": 1797800196.0232499
+  },
+  "S.H.Figuarts シン・アスカ": {
+    "median_price": 8999,
+    "sample_count": 35,
+    "updated_at": 1797800211.444447
   }
 }
