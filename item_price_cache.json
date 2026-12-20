@@ -730,9 +730,9 @@
     "updated_at": 1795989168.5831404
   },
   "アニメ系CD 仮面ライダーアギト MUSIC SONG": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797676238.4797332
+    "median_price": 1414,
+    "sample_count": 13,
+    "updated_at": 1797781939.1671312
   },
   "装動ゼロワンAI03 仮面ライダー滅スティングスコーピオン": {
     "median_price": 5300,
@@ -2130,9 +2130,9 @@
     "updated_at": 1796839790.2818816
   },
   "sic LIMITED 仮面ライダークウガ ライジングフォーム": {
-    "median_price": 8400,
-    "sample_count": 6,
-    "updated_at": 1797685418.6083019
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782039.244281
   },
   "食玩 トレーディングフィギュア 仮面ライダーカブト ハイパーフォーム": {
     "median_price": 1478,
@@ -6612,7 +6612,7 @@
   "仮面ライダー響鬼 HGシリーズ５個 アルティメットソリッド２個": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797614021.909089
+    "updated_at": 1797781946.9621065
   },
   "一番くじ 仮面ライダーセイバー A賞 SOFVICS": {
     "median_price": 1700,
@@ -29222,7 +29222,7 @@
   "アルティメットソリッド サイクロン2号 Ver.THE FIRST": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797691889.875844
+    "updated_at": 1797781955.896963
   },
   "K a様 装動 仮面ライダーガッチャード": {
     "median_price": null,
@@ -34585,9 +34585,9 @@
     "updated_at": 1797327707.4389343
   },
   "Poppy Playtime アクリルキーホルダー アクキー": {
-    "median_price": 1700,
-    "sample_count": 31,
-    "updated_at": 1797687605.9299135
+    "median_price": 1749,
+    "sample_count": 28,
+    "updated_at": 1797781962.9526992
   },
   "フィギュア S.H.Figuarts 映司グリード 仮面ライダーオーズ": {
     "median_price": 4840,
@@ -40195,9 +40195,9 @@
     "updated_at": 1797578362.317082
   },
   "ポピニカ SGM コネリー07 ウルトラマンダイナ": {
-    "median_price": 9600,
-    "sample_count": 7,
-    "updated_at": 1797578402.123337
+    "median_price": 10800,
+    "sample_count": 4,
+    "updated_at": 1797781983.4549613
   },
   "ドラゴンボールZ ギニュー特戦隊 フィギュア 一番くじ": {
     "median_price": 6000,
@@ -40280,9 +40280,9 @@
     "updated_at": 1797578563.111712
   },
   "ギラファアンデッド フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797578570.0068312
+    "median_price": 7370,
+    "sample_count": 13,
+    "updated_at": 1797782071.6064405
   },
   "S.H.Figuarts 仮面ライダーゲイザー 仮面ライダーギーツ": {
     "median_price": null,
@@ -41875,9 +41875,9 @@
     "updated_at": 1797652737.122775
   },
   "S.H.Figuarts 孫悟空 伝説のスーパーサイヤ人 ゲンキダマツリ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797652741.4534707
+    "median_price": 12500,
+    "sample_count": 35,
+    "updated_at": 1797782084.159419
   },
   "フィギュアライズスタンダード仮面ライダーダブル W プラモデル フィギュア": {
     "median_price": 4889,
@@ -45503,5 +45503,80 @@
     "median_price": 12150,
     "sample_count": 4,
     "updated_at": 1797779788.9680326
+  },
+  "S.H.Figuarts RIDEWATCH STAGE SET": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797781969.626546
+  },
+  "掌動EXCEED shodo仮面ライダーガタック ライダーフォーム": {
+    "median_price": 3141,
+    "sample_count": 14,
+    "updated_at": 1797781976.5667617
+  },
+  "一番くじ E賞 ちょこのっこ 3体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797781987.160135
+  },
+  "仮面ライダーコンバージベルデ他": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797781994.1819272
+  },
+  "1999年 ザ・ライダーマシン 全4種コンプ 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782000.75162
+  },
+  "仮面ライダーコンバージリュウガファムセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782010.2610598
+  },
+  "装動 系 仮面ライダーゼロワン オーズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782018.9045184
+  },
+  "装動 系 仮面ライダービルド ジオウ": {
+    "median_price": 4980,
+    "sample_count": 3,
+    "updated_at": 1797782025.500055
+  },
+  "仮面ライダーガヴ 一番くじ A賞 ポッピングミフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782032.8020802
+  },
+  "仮面ライダーコンバージ龍騎ナイトセット": {
+    "median_price": 2625,
+    "sample_count": 18,
+    "updated_at": 1797782046.1144464
+  },
+  "一番くじ ドラゴンボール超 スーパーヒーロー ガンマ1号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782053.0110419
+  },
+  "一番くじ仮面ライダーマイス ゼッツC賞ゼッツフィギュアD賞ティーカップ風小物入れ": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797782059.9480686
+  },
+  "ミニ四駆 ガンブラスターXTO ウマ娘サトノダイヤモンドモデル 自作デザイン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782065.5421803
+  },
+  "WACKY WOBBLER INVASION OF": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782077.4130857
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーギルス SHODO": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797782089.9190767
   }
 }
