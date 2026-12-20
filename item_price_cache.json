@@ -16402,7 +16402,7 @@
   "マスコレ 1号桜島 ショッカー首領 アポロガイスト": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797511461.7823865
+    "updated_at": 1797810761.8428805
   },
   "S.H.Figuarts 仮面ライダーカブト ハイパーフォーム 匿名配送": {
     "median_price": 20550,
@@ -40767,7 +40767,7 @@
   "S.H.Figuarts フィギュアーツ 仮面ライダーW サイクロンジョーカー": {
     "median_price": 11000,
     "sample_count": 33,
-    "updated_at": 1797594080.278489
+    "updated_at": 1797810757.9498787
   },
   "ガッチャードスチームホッパーA.B ゴルドダッシュA.B": {
     "median_price": null,
@@ -43127,7 +43127,7 @@
   "S.H.Figuarts 仮面ライダーマジェード サンユニコーン 九堂りんね": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797685534.4613452
+    "updated_at": 1797810776.3751547
   },
   "S.H.Figuarts 仮面ライダー剣 仮面ライダーブレイド キングフォーム": {
     "median_price": null,
@@ -45748,5 +45748,10 @@
     "median_price": 4070,
     "sample_count": 17,
     "updated_at": 1797808446.3200324
+  },
+  "ワーコレ仮面ライダー鎧武カチドキアームズWCF": {
+    "median_price": 1288,
+    "sample_count": 12,
+    "updated_at": 1797810768.658865
   }
 }
