@@ -8462,7 +8462,7 @@
   "フィギュア アートワークスモンスターズ ウルフオルフェノク 仮面ライダー555": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797631666.5505662
+    "updated_at": 1797725331.2368872
   },
   "注意 箱単品 真骨彫 仮面ライダーアギト": {
     "median_price": null,
@@ -16040,9 +16040,9 @@
     "updated_at": 1796521969.0388334
   },
   "装動 仮面ライダードォーン": {
-    "median_price": 2361,
+    "median_price": 2539,
     "sample_count": 34,
-    "updated_at": 1796521982.3510702
+    "updated_at": 1797725314.7120688
   },
   "ポケモンプラモコレクションミライドン ポケプラ ポケットモンスター プラモデル": {
     "median_price": null,
@@ -18741,8 +18741,8 @@
   },
   "スピンアックス ミニ四駆 爆走兄弟レッツ ゴー": {
     "median_price": 2000,
-    "sample_count": 23,
-    "updated_at": 1797377735.9754736
+    "sample_count": 24,
+    "updated_at": 1797725325.5657773
   },
   "ベイブレード ドラグーンF ファントム 青龍": {
     "median_price": null,
@@ -30052,7 +30052,7 @@
   "DG 仮面ライダー フィギュア 2種セット": {
     "median_price": 1888,
     "sample_count": 9,
-    "updated_at": 1797339895.2706745
+    "updated_at": 1797725289.431825
   },
   "科学戦隊ダイナマン マスクコレクション フィギュア": {
     "median_price": 1999,
@@ -32262,7 +32262,7 @@
   "S.H.フィギュアーツ 真骨彫製法 仮面ライダーファイズ Night": {
     "median_price": 19000,
     "sample_count": 28,
-    "updated_at": 1797184266.440589
+    "updated_at": 1797725337.318071
   },
   "未組立 HGUC 黒い三連星 ザクI": {
     "median_price": 2980,
@@ -43638,5 +43638,25 @@
     "median_price": 8900,
     "sample_count": 2,
     "updated_at": 1797723943.5345154
+  },
+  "SO-DO CHRONICLE 装動 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797725296.4954998
+  },
+  "S.I.C 仮面ライダーファイズ ブラスターフォーム フィギュア": {
+    "median_price": 5000,
+    "sample_count": 34,
+    "updated_at": 1797725303.6546595
+  },
+  "s.i.c.仮面ライダー龍騎 オルタナティブ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797725308.3648078
+  },
+  "s.h.フィギュアーツ 仮面ライダーガヴ": {
+    "median_price": 6994,
+    "sample_count": 28,
+    "updated_at": 1797725321.2087662
   }
 }
