@@ -685,9 +685,9 @@
     "updated_at": 1797301375.220673
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーギルス": {
-    "median_price": 11500,
-    "sample_count": 34,
-    "updated_at": 1797685567.3336258
+    "median_price": 11700,
+    "sample_count": 35,
+    "updated_at": 1797794597.415891
   },
   "掌動 shodo X 仮面ライダーアギト": {
     "median_price": null,
@@ -2970,9 +2970,9 @@
     "updated_at": 1797750516.714584
   },
   "メガハウス ART WORKS MONSTERS": {
-    "median_price": 15727,
+    "median_price": 15950,
     "sample_count": 34,
-    "updated_at": 1797618128.3563714
+    "updated_at": 1797794582.4030576
   },
   "仮面ライダー 一番くじ ゼッツ": {
     "median_price": 3000,
@@ -15790,9 +15790,9 @@
     "updated_at": 1796513524.6489863
   },
   "値下げ 仮面ライダー電王 ウラタロス フィギュア": {
-    "median_price": 1799,
-    "sample_count": 20,
-    "updated_at": 1797368242.8225749
+    "median_price": 1599,
+    "sample_count": 19,
+    "updated_at": 1797794570.0761998
   },
   "一番くじ ドラゴンボールZ ギニュー特戦隊 フィギュア": {
     "median_price": 5499,
@@ -16605,9 +16605,9 @@
     "updated_at": 1796533458.1788595
   },
   "S.H.Figuarts 仮面ライダーW マシンハードボイルダー": {
-    "median_price": 5170,
+    "median_price": 4777,
     "sample_count": 33,
-    "updated_at": 1796533464.8315961
+    "updated_at": 1797794576.60823
   },
   "フィギュア S.H.Figuarts 仮面ライダーファイズ 仮面ライダー555": {
     "median_price": 12000,
@@ -35070,9 +35070,9 @@
     "updated_at": 1797358173.4729385
   },
   "真骨彫製法 仮面ライダーギルス": {
-    "median_price": 11500,
-    "sample_count": 34,
-    "updated_at": 1797685559.633346
+    "median_price": 11777,
+    "sample_count": 35,
+    "updated_at": 1797794593.2127252
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーオーズ タジャドルコンボ": {
     "median_price": 14190,
@@ -45643,5 +45643,10 @@
     "median_price": 13740,
     "sample_count": 4,
     "updated_at": 1797791690.6379645
+  },
+  "S.H.Figuarts ライダーマン 仮面ライダーV3 限定": {
+    "median_price": 11468,
+    "sample_count": 22,
+    "updated_at": 1797794586.8134966
   }
 }
