@@ -860,9 +860,9 @@
     "updated_at": 1795992323.4219344
   },
   "SHFiguarts 仮面ライダー 第２号": {
-    "median_price": 5638,
+    "median_price": 6050,
     "sample_count": 32,
-    "updated_at": 1796723537.0303023
+    "updated_at": 1797881536.0874245
   },
   "SO-DO CHRONICLE 仮面ライダーG6 セット": {
     "median_price": 8999,
@@ -2580,9 +2580,9 @@
     "updated_at": 1797184119.9481835
   },
   "フィギュア S.H.Figuarts ライドストライカー ジカンギレード": {
-    "median_price": 6280,
+    "median_price": 6270,
     "sample_count": 33,
-    "updated_at": 1797777040.545915
+    "updated_at": 1797881530.2456963
   },
   "装動仮面ライダーゼッツ ロードスリーブースター Ａ Ｂ": {
     "median_price": 3249,
@@ -47443,5 +47443,15 @@
     "median_price": 14200,
     "sample_count": 35,
     "updated_at": 1797878537.9310825
+  },
+  "S.H.Figuarts エルデンリング 指痕爛れのヴァイク フィギュアーツ": {
+    "median_price": 9899,
+    "sample_count": 14,
+    "updated_at": 1797881539.818899
+  },
+  "一番くじ ポケモンマスターズEX ラストワン賞 リーリエ": {
+    "median_price": 6680,
+    "sample_count": 35,
+    "updated_at": 1797881543.596311
   }
 }
