@@ -23360,9 +23360,9 @@
     "updated_at": 1796774364.0621166
   },
   "ポケットヒーローシリーズ SD仮面ライダー ライダーマシン5 ②": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796774388.2457848
+    "median_price": 8200,
+    "sample_count": 3,
+    "updated_at": 1797884161.109974
   },
   "フィギュア S.H.Figuarts 仮面ライダービルド ニンニンコミックフォーム": {
     "median_price": 7370,
@@ -37520,9 +37520,9 @@
     "updated_at": 1797596706.1737304
   },
   "鬼面 般若 マスク ブラック": {
-    "median_price": 3160,
-    "sample_count": 8,
-    "updated_at": 1797473838.3054163
+    "median_price": 3300,
+    "sample_count": 7,
+    "updated_at": 1797884131.8904417
   },
   "仮面ライダー コンバージ 4点まとめ売り": {
     "median_price": null,
@@ -40867,7 +40867,7 @@
   "S.H.Figuarts 仮面ライダー斬月メロンアームズ": {
     "median_price": 4600,
     "sample_count": 35,
-    "updated_at": 1797596774.8734663
+    "updated_at": 1797884138.2171261
   },
   "S.H.Figuarts 仮面ライダーフォーゼ グランダイン": {
     "median_price": 4620,
@@ -41365,9 +41365,9 @@
     "updated_at": 1797621754.2904236
   },
   "装動 仮面ライダーマイス EGZ1 全10種セット": {
-    "median_price": 7500,
-    "sample_count": 11,
-    "updated_at": 1797621758.98633
+    "median_price": 7999,
+    "sample_count": 15,
+    "updated_at": 1797884151.4885535
   },
   "S.H.Figuarts 仮面ライダーリバイス 付き": {
     "median_price": null,
@@ -47453,5 +47453,40 @@
     "median_price": 6680,
     "sample_count": 35,
     "updated_at": 1797881543.596311
+  },
+  "装動ガッチャード 6 仮面ライダードレッド零式": {
+    "median_price": 1599,
+    "sample_count": 4,
+    "updated_at": 1797884112.3816204
+  },
+  "装動 仮面ライダースターガッチャード": {
+    "median_price": 1998,
+    "sample_count": 3,
+    "updated_at": 1797884118.6406126
+  },
+  "装動ガッチャード 6 仮面ライダードゥームズギーツ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797884125.723717
+  },
+  "S.H.Figuarts 仮面ライダーマリカ ピーチエナジーアームズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797884144.5043783
+  },
+  "バトルメダロット 08 ベルゼルガ タカラ": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1797884157.422383
+  },
+  "ポケットヒーローシリーズSD仮面ライダー ライダーマシン5 ③ 品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797884166.6283522
+  },
+  "S.H.Figuarts フィギュアーツ 仮面ライダーXギーツ クロスギーツ": {
+    "median_price": 18000,
+    "sample_count": 34,
+    "updated_at": 1797884173.4997723
   }
 }
