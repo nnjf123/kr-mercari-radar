@@ -41590,9 +41590,9 @@
     "updated_at": 1797644792.470179
   },
   "S.H.Figuarts ドクター・ドゥーム": {
-    "median_price": 12240,
-    "sample_count": 16,
-    "updated_at": 1797742769.6891646
+    "median_price": 12250,
+    "sample_count": 26,
+    "updated_at": 1797894576.6737096
   },
   "HG 1 144 AMX-009": {
     "median_price": 4500,
@@ -41617,7 +41617,7 @@
   "宇宙鉄人キョーダインカプセルポピニカスカイミサイルグランカー 009": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797647259.7517595
+    "updated_at": 1797894560.8409667
   },
   "ショッカー シン・仮面ライダー 一番くじ フィギュア": {
     "median_price": null,
@@ -47513,5 +47513,20 @@
     "median_price": 11111,
     "sample_count": 7,
     "updated_at": 1797891927.3611012
+  },
+  "仮面ライダー1号 V3 THE NEXT": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797894570.0056958
+  },
+  "PLAMAX MF-87 minimum factory": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797894583.0147934
+  },
+  "S.H.Figuarts 真骨彫 仮面ライダー電王 ロッド・アックス": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797894589.1512518
   }
 }
