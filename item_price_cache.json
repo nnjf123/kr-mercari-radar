@@ -975,9 +975,9 @@
     "updated_at": 1796178700.7987587
   },
   "S.H.Figuarts 仮面ライダー1号": {
-    "median_price": 12999,
-    "sample_count": 34,
-    "updated_at": 1797744839.7766855
+    "median_price": 11330,
+    "sample_count": 35,
+    "updated_at": 1797878495.1465814
   },
   "装動 仮面ライダー ビルド": {
     "median_price": null,
@@ -35350,9 +35350,9 @@
     "updated_at": 1797377776.1877697
   },
   "S.H.Figuarts 仮面ライダーゲンム アクションゲーマーレベル2": {
-    "median_price": 7370,
+    "median_price": 8030,
     "sample_count": 35,
-    "updated_at": 1797377789.6130602
+    "updated_at": 1797878527.300828
   },
   "S.H.Figuarts真骨彫製法 仮面ライダーオーズ スーパータトバ コンボ": {
     "median_price": 8050,
@@ -35495,9 +35495,9 @@
     "updated_at": 1797389003.335409
   },
   "仮面ライダー新1号 英雄勇像 フィギュア 2体セット": {
-    "median_price": 3030,
-    "sample_count": 2,
-    "updated_at": 1797678365.403636
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797878500.7240384
   },
   "S.I.C. VOL.29 仮面ライダーファイズ ブラスターフォームオートバジン": {
     "median_price": 5790,
@@ -39000,9 +39000,9 @@
     "updated_at": 1797518096.3967552
   },
   "装動 仮面ライダーマイス egz2 ジャオ": {
-    "median_price": 5205,
+    "median_price": 5550,
     "sample_count": 30,
-    "updated_at": 1797694229.6150088
+    "updated_at": 1797878491.448917
   },
   "SO-DO CHRONICLE 仮面ライダー龍騎 仮面ライダーナイト": {
     "median_price": 3200,
@@ -47413,5 +47413,35 @@
     "median_price": 12899,
     "sample_count": 28,
     "updated_at": 1797876040.984981
+  },
+  "S. H.Figuarts 仮面ライダーゴースト グレイトフル魂": {
+    "median_price": 6459,
+    "sample_count": 34,
+    "updated_at": 1797878507.3455453
+  },
+  "shフィギュアーツ バルタン星人": {
+    "median_price": 7984,
+    "sample_count": 14,
+    "updated_at": 1797878513.721215
+  },
+  "一番くじ ペルソナ30th C賞 ペルソナ4": {
+    "median_price": 7999,
+    "sample_count": 34,
+    "updated_at": 1797878517.9249759
+  },
+  "S.H.Figuarts 仮面ライダー旧2号 仮面ライダー対ショッカーVer.": {
+    "median_price": 9800,
+    "sample_count": 35,
+    "updated_at": 1797878522.8615417
+  },
+  "S.H.Figuarts 仮面ライダー雷 仮面ライダー亡": {
+    "median_price": 17000,
+    "sample_count": 14,
+    "updated_at": 1797878533.2301533
+  },
+  "フィギュア S.H.Figuarts クモオーグ シン・仮面ライダー": {
+    "median_price": 14200,
+    "sample_count": 35,
+    "updated_at": 1797878537.9310825
   }
 }
