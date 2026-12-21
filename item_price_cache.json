@@ -6507,7 +6507,7 @@
   "S.H.Figuarts ハナ 19歳Ver 品": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796178858.7838411
+    "updated_at": 1797886730.3146324
   },
   "フィギュアーツ仮面ライダーTHE SECOND サイクロン1号ステッカー": {
     "median_price": null,
@@ -7082,7 +7082,7 @@
   "S.H.Figuarts ジークイマジン 限定 匿名配送": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797203065.269936
+    "updated_at": 1797886712.1788995
   },
   "CONVERGE KAMEN RIDER 5": {
     "median_price": 2860,
@@ -9970,9 +9970,9 @@
     "updated_at": 1796354439.5589821
   },
   "装動ゼッツAGT1 コードゼロイダー 仮面ライダー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797578328.7307096
+    "median_price": 2497,
+    "sample_count": 34,
+    "updated_at": 1797886705.4974449
   },
   "掌動 EXCEED 仮面ライダー オーズ": {
     "median_price": null,
@@ -12301,8 +12301,8 @@
   },
   "仮面ライダー マスクコレクション 4体セット": {
     "median_price": 3000,
-    "sample_count": 29,
-    "updated_at": 1797020070.3098433
+    "sample_count": 27,
+    "updated_at": 1797886725.06029
   },
   "装動 仮面ライダーディケイド コンプリートフォーム21 オプションセット": {
     "median_price": 2700,
@@ -16375,9 +16375,9 @@
     "updated_at": 1796788920.4315608
   },
   "RAH220 36 クモ獣人": {
-    "median_price": 6545,
-    "sample_count": 6,
-    "updated_at": 1797218805.8855352
+    "median_price": 6765,
+    "sample_count": 2,
+    "updated_at": 1797886720.7773118
   },
   "S.H.Figuarts 仮面ライダーゴースト マシンゴーストライカー": {
     "median_price": null,
@@ -44332,7 +44332,7 @@
   "SHODO-O 仮面ライダー 4 ライオトルーパー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797746856.78876
+    "updated_at": 1797886699.030754
   },
   "SHODO-X 仮面ライダーエグゼイド ダブルアクションゲーマー 2体セット": {
     "median_price": null,
@@ -45405,9 +45405,9 @@
     "updated_at": 1797773400.664454
   },
   "ガンダムフィギュア ドズル.ザビ メガハウスエクセレントモデル": {
-    "median_price": 8050,
-    "sample_count": 2,
-    "updated_at": 1797773410.0693238
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797886751.3811123
   },
   "仮面ライダージオウ 写真集帯付き 閲覧済": {
     "median_price": null,
@@ -47488,5 +47488,15 @@
     "median_price": 18000,
     "sample_count": 34,
     "updated_at": 1797884173.4997723
+  },
+  "S.H.Figuarts 仮面ライダーウィザード アームズチェンジ 斬月・真": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797886736.8969743
+  },
+  "S.H.Figuarts 仮面ライダーウィザード フレイムドラゴン": {
+    "median_price": 12500,
+    "sample_count": 35,
+    "updated_at": 1797886745.1184192
   }
 }
