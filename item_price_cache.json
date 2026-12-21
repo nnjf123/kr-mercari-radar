@@ -11912,7 +11912,7 @@
   "SHODO 仮面ライダー OUTSIDER ゲルショッカー": {
     "median_price": 2630,
     "sample_count": 8,
-    "updated_at": 1797281547.9792416
+    "updated_at": 1797876015.8651178
   },
   "一番くじ ワンピース メモリーオブヒロイン B賞": {
     "median_price": 5555,
@@ -20535,9 +20535,9 @@
     "updated_at": 1796660065.42694
   },
   "S.H.Figuarts 仮面ライダーサウザー": {
-    "median_price": 8000,
+    "median_price": 7999,
     "sample_count": 33,
-    "updated_at": 1797441796.8209608
+    "updated_at": 1797876022.0643337
   },
   "装動 仮面ライダーセイバー 28体まとめ売り ジャンク品": {
     "median_price": null,
@@ -23032,7 +23032,7 @@
   "フィギュア アートワークスモンスターズ ナスカ・ドーパント 仮面ライダーW": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797769316.3253837
+    "updated_at": 1797876008.4665813
   },
   "超合金 ボンボンライダー1号 仮面ライダー倶楽部": {
     "median_price": null,
@@ -34415,9 +34415,9 @@
     "updated_at": 1797319565.259739
   },
   "フィギュア 仮面ライダーアマゾン 仮面ライダーアマゾン 仮面ライダーシリーズ": {
-    "median_price": 3400,
-    "sample_count": 24,
-    "updated_at": 1797406661.8449428
+    "median_price": 4800,
+    "sample_count": 21,
+    "updated_at": 1797875962.1472354
   },
   "ガンダムスケールモデル モビルスーツ 食玩": {
     "median_price": null,
@@ -40347,7 +40347,7 @@
   "k1218-12 S.H.Figuarts 仮面ライダーキックホッパー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797582169.9514828
+    "updated_at": 1797875983.6431384
   },
   "仮面ライダー マイス 装動 EGZ2": {
     "median_price": 2499,
@@ -44492,7 +44492,7 @@
   "デジタルグレード DG 仮面ライダー1 4種セット": {
     "median_price": 8435,
     "sample_count": 8,
-    "updated_at": 1797753691.0149298
+    "updated_at": 1797875975.353488
   },
   "デジタルグレード DG 仮面ライダー 5": {
     "median_price": 2999,
@@ -47378,5 +47378,40 @@
     "median_price": 5277,
     "sample_count": 20,
     "updated_at": 1797873550.095445
+  },
+  "フィギュア 仮面ライダー3号 スーパーヒーロー大戦GP 仮面ライダー3号": {
+    "median_price": 4025,
+    "sample_count": 18,
+    "updated_at": 1797875954.7142897
+  },
+  "フィギュア バイオライダー 仮面ライダーBLACK RX": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797875969.1995676
+  },
+  "タイバニ タイガー バニー S.H.Figuarts": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797875995.0236564
+  },
+  "仮面ライダーコンバージ ビルド ラビットタンクフォーム ラビットラビットフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797876002.0030024
+  },
+  "S.H.Figuarts ロケット ベビー・グルート リミックス": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797876026.7276664
+  },
+  "S.H.Figuarts アルファモン 王竜剣 Premium": {
+    "median_price": 13000,
+    "sample_count": 33,
+    "updated_at": 1797876033.1682088
+  },
+  "S.H.Figuarts 仮面ライダーファム": {
+    "median_price": 12899,
+    "sample_count": 28,
+    "updated_at": 1797876040.984981
   }
 }
