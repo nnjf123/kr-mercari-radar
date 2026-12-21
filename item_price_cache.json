@@ -23785,9 +23785,9 @@
     "updated_at": 1797692002.8977382
   },
   "SPRITS S.H.Figuarts 仮面ライダーエグゼイド 仮面ライダーレーザー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797777072.9761133
+    "median_price": 5610,
+    "sample_count": 6,
+    "updated_at": 1797891920.9548867
   },
   "値下げ 装動 仮面ライダーリバイス 33箱": {
     "median_price": null,
@@ -47498,5 +47498,20 @@
     "median_price": 12500,
     "sample_count": 35,
     "updated_at": 1797886745.1184192
+  },
+  "装動 仮面ライダーゼッツ AGT2・3 ノクスナイト・ノクス": {
+    "median_price": 1655,
+    "sample_count": 6,
+    "updated_at": 1797891907.6926568
+  },
+  "ka-n様 リクエスト 4点 まとめ商品": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797891914.5275836
+  },
+  "真骨彫製法 仮面ライダーギルス 仮面ライダーアギト s.h.フィギュアーツ": {
+    "median_price": 11111,
+    "sample_count": 7,
+    "updated_at": 1797891927.3611012
   }
 }
