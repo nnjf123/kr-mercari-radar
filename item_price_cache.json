@@ -30030,9 +30030,9 @@
     "updated_at": 1797773282.8772483
   },
   "S.H.Figuarts 仮面ライダーバース": {
-    "median_price": 7370,
+    "median_price": 7999,
     "sample_count": 35,
-    "updated_at": 1797089119.2799814
+    "updated_at": 1797977541.5129075
   },
   "有 装着変身 仮面ライダークウガ 1": {
     "median_price": 3025,
@@ -35142,7 +35142,7 @@
   "S.H.Figuarts ダダ フィギュア": {
     "median_price": 9165,
     "sample_count": 34,
-    "updated_at": 1797515342.8702989
+    "updated_at": 1797977502.3450408
   },
   "SO-DO CHRONICLE 仮面ライダーG7 G3-Xセット": {
     "median_price": 11500,
@@ -38080,9 +38080,9 @@
     "updated_at": 1797490721.9131403
   },
   "S.H.Figuarts 仮面ライダーギルス 真骨彫": {
-    "median_price": 10999,
-    "sample_count": 35,
-    "updated_at": 1797490737.3548496
+    "median_price": 11900,
+    "sample_count": 34,
+    "updated_at": 1797977508.540676
   },
   "フィギュア S.H.Figuarts 仮面ライダーオーマジオウ 仮面ライダージオウ": {
     "median_price": 12000,
@@ -43101,8 +43101,8 @@
   },
   "ホットトイズ ミスターファンタスティック マグニートー コスビ": {
     "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797685475.0932233
+    "sample_count": 1,
+    "updated_at": 1797977496.5944462
   },
   "shodo仮面ライダーファイズ 部分塗装品まとめ売り": {
     "median_price": null,
@@ -46132,7 +46132,7 @@
   "ハッピー ブルー ミッドナイト・東京 抱きしめて": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797831171.9619105
+    "updated_at": 1797977489.9712942
   },
   "一番くじ シン・エヴァンゲリオン劇場版 エヴァンゲリオン新2号機α フィギュア": {
     "median_price": 4000,
@@ -46145,9 +46145,9 @@
     "updated_at": 1797831221.59806
   },
   "S.H.Figuarts 仮面ライダーギーツ": {
-    "median_price": 16500,
+    "median_price": 16105,
     "sample_count": 32,
-    "updated_at": 1797831227.284338
+    "updated_at": 1797977528.3371718
   },
   "S.H.Figuarts仮面ライダーバッファ ジャマ神 用布製マント セット": {
     "median_price": null,
@@ -49143,5 +49143,30 @@
     "median_price": 2621,
     "sample_count": 16,
     "updated_at": 1797974622.0796683
+  },
+  "S.H.Figuarts バーナビー・ブルックスJr. TIGER B": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797977477.345194
+  },
+  "フィギュア スーパーロボット超合金 勝利の鍵セット1 2": {
+    "median_price": 6000,
+    "sample_count": 7,
+    "updated_at": 1797977483.993511
+  },
+  "S.H.Figuarts 仮面ライダー BLACK Ver.": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797977514.9203207
+  },
+  "S.H.Figuarts 仮面ライダーゼロツー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797977521.8366554
+  },
+  "真骨彫 仮面ライダーカブト 20th ver": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797977534.9112546
   }
 }
