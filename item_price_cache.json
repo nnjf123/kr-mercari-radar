@@ -932,7 +932,7 @@
   "S.H.Figuarts 仮面ライダー響鬼 20th": {
     "median_price": 9000,
     "sample_count": 31,
-    "updated_at": 1797742715.1425536
+    "updated_at": 1797960320.2680054
   },
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ B賞": {
     "median_price": 5788,
@@ -4900,9 +4900,9 @@
     "updated_at": 1796101196.4826539
   },
   "フィギュア S.H.Figuarts 仮面ライダーマッハ 仮面ライダードライブ": {
-    "median_price": 4620,
-    "sample_count": 34,
-    "updated_at": 1797866747.5638247
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797960301.6469445
   },
   "S1174 S.H.フィギュアーツ 仮面ライダー旧2号": {
     "median_price": null,
@@ -6540,9 +6540,9 @@
     "updated_at": 1797903985.0071936
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダークウガ マイティフォーム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797870146.7221715
+    "median_price": 7435,
+    "sample_count": 14,
+    "updated_at": 1797960324.7405877
   },
   "仮面ライダー轟鬼 S.I.C. マジョーラカラー フィギュア": {
     "median_price": 4620,
@@ -11647,7 +11647,7 @@
   "トレーディングフィギュア 全5種セット DG 仮面ライダー4": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797866735.6807382
+    "updated_at": 1797960285.9680061
   },
   "仮面ライダー フィギュア マシン 3体セット": {
     "median_price": 2222,
@@ -15790,9 +15790,9 @@
     "updated_at": 1796513524.6489863
   },
   "値下げ 仮面ライダー電王 ウラタロス フィギュア": {
-    "median_price": 1599,
-    "sample_count": 19,
-    "updated_at": 1797794570.0761998
+    "median_price": 1700,
+    "sample_count": 21,
+    "updated_at": 1797960280.192932
   },
   "一番くじ ドラゴンボールZ ギニュー特戦隊 フィギュア": {
     "median_price": 5499,
@@ -18447,7 +18447,7 @@
   "フィギュア ミラーモンスターズ02 装着変身EX 仮面ライダー龍騎": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797668919.1787324
+    "updated_at": 1797960330.1947274
   },
   "S.H.Figuarts 真骨彫製法仮面ライダーカブト 10thフィギュアーツ": {
     "median_price": null,
@@ -45960,9 +45960,9 @@
     "updated_at": 1797823433.5252209
   },
   "一番くじ 仮面ライダー ゼッツ エクスドリーム": {
-    "median_price": 11999,
+    "median_price": 12199,
     "sample_count": 34,
-    "updated_at": 1797823439.134002
+    "updated_at": 1797960295.2343357
   },
   "フィギュア S.I.C.クラシックス2008 VOL.7 仮面ライダー": {
     "median_price": 3390,
@@ -49103,5 +49103,30 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797957387.3885336
+  },
+  "超合金の塊 ジーグ": {
+    "median_price": 1600,
+    "sample_count": 11,
+    "updated_at": 1797960308.108129
+  },
+  "S.H.Figuarts フィギュアーツ ウルトラマンアーク 闇戦士": {
+    "median_price": 12160,
+    "sample_count": 13,
+    "updated_at": 1797960315.0634022
+  },
+  "仮面ライダー ギーツ レーザーブースト マークⅡ": {
+    "median_price": 9000,
+    "sample_count": 25,
+    "updated_at": 1797960337.246118
+  },
+  "S.H.Figuarts 真骨彫 サンダーグリッドマン": {
+    "median_price": 13885,
+    "sample_count": 22,
+    "updated_at": 1797960344.6782122
+  },
+  "S.H.Figuarts 仮面ライダーXギーツ": {
+    "median_price": 17300,
+    "sample_count": 34,
+    "updated_at": 1797960349.1264498
   }
 }
