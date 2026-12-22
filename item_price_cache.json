@@ -660,9 +660,9 @@
     "updated_at": 1795979949.5695024
   },
   "S.H.Figuarts 仮面ライダー旧1号 真骨彫製法": {
-    "median_price": 7940,
+    "median_price": 7650,
     "sample_count": 34,
-    "updated_at": 1796471622.2990375
+    "updated_at": 1797899123.2572002
   },
   "真骨頂 仮面ライダークウガ ライジングペガサス": {
     "median_price": 18000,
@@ -6097,7 +6097,7 @@
   "一番くじ R D 仮面ライダー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797737073.478743
+    "updated_at": 1797899098.3965619
   },
   "掌動ーXX仮面ライダーディケイド": {
     "median_price": 1044,
@@ -11697,7 +11697,7 @@
   "２点セット 仮面ライダー新２号 同形 ワーコレ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796395286.6885018
+    "updated_at": 1797899105.1708133
   },
   "ナムコ 仮面ライダーアクションフィギュア 仮面ライダーゼッツ 仮面ライダーノクス": {
     "median_price": null,
@@ -11875,9 +11875,9 @@
     "updated_at": 1796399467.1720638
   },
   "双動 SO-DO CHRONICLE 仮面ライダーW": {
-    "median_price": 4500,
+    "median_price": 4785,
     "sample_count": 34,
-    "updated_at": 1796889102.4466887
+    "updated_at": 1797899113.145699
   },
   "装動 ブジンソードAB": {
     "median_price": 2200,
@@ -30700,9 +30700,9 @@
     "updated_at": 1797122558.7776465
   },
   "装動 仮面ライダーマイス EGZ2 全12種": {
-    "median_price": 11800,
-    "sample_count": 23,
-    "updated_at": 1797689994.3576348
+    "median_price": 11899,
+    "sample_count": 28,
+    "updated_at": 1797899139.659001
   },
   "S.H.Figuarts 仮面ライダーオーズ アンク 人間態": {
     "median_price": 8099,
@@ -37812,7 +37812,7 @@
   "アルティメットソリッド 東映英雄列伝 シークレット含む 全6種コンプリートセット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797808405.6861186
+    "updated_at": 1797899127.573026
   },
   "S.H.Figuarts 仮面ライダーバロン バナナアームズ 仮面ライダー鎧武": {
     "median_price": 4620,
@@ -41545,9 +41545,9 @@
     "updated_at": 1797758420.2999482
   },
   "SDガンダム BB戦士 91 豪華初代頑駄無大将軍": {
-    "median_price": 4825,
-    "sample_count": 19,
-    "updated_at": 1797644721.7645917
+    "median_price": 5003,
+    "sample_count": 4,
+    "updated_at": 1797899094.2583451
   },
   "so-do chronicle 仮面ライダー ドライブ": {
     "median_price": 1316,
@@ -47568,5 +47568,20 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797897082.7100375
+  },
+  "S.H.Figuarts 仮面ライダー1号 仮面ライダー THE": {
+    "median_price": 15000,
+    "sample_count": 34,
+    "updated_at": 1797899117.760606
+  },
+  "一番くじ ジョジョ F賞 エンリコ・P": {
+    "median_price": 9999,
+    "sample_count": 31,
+    "updated_at": 1797899135.3898444
+  },
+  "超合金 装着変身 仮面ライダーアギト 3種": {
+    "median_price": 6750,
+    "sample_count": 2,
+    "updated_at": 1797899146.1510763
   }
 }
