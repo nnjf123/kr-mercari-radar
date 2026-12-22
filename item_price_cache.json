@@ -2757,7 +2757,7 @@
   "Figure-rise Standard 仮面ライダー鎧武 オレンジアームズ": {
     "median_price": 4478,
     "sample_count": 22,
-    "updated_at": 1797420787.2017324
+    "updated_at": 1797979946.3447654
   },
   "S.H.Figuarts 仮面ライダースーパー1 完成品 可動フィギュア": {
     "median_price": 8312,
@@ -33725,9 +33725,9 @@
     "updated_at": 1797285626.7098994
   },
   "9体セット ウルトラマン コンバージモーション フィギュア": {
-    "median_price": 4800,
-    "sample_count": 7,
-    "updated_at": 1797285642.5417423
+    "median_price": 5460,
+    "sample_count": 6,
+    "updated_at": 1797979936.034754
   },
   "仮面ライダーマウス 新1号 2 000個シリアルナンバー入り": {
     "median_price": null,
@@ -37635,9 +37635,9 @@
     "updated_at": 1797478963.3233328
   },
   "S.H.Figuarts 仮面ライダー電王 ソードフォーム": {
-    "median_price": 13820,
-    "sample_count": 34,
-    "updated_at": 1797478970.3805509
+    "median_price": 13640,
+    "sample_count": 35,
+    "updated_at": 1797979941.6987987
   },
   "まつうら様 リクエスト 2点 まとめ商品": {
     "median_price": 9000,
@@ -47297,7 +47297,7 @@
   "S.H.Figuarts 仮面ライダークウガ 50th Ver.": {
     "median_price": 11700,
     "sample_count": 33,
-    "updated_at": 1797870139.0630326
+    "updated_at": 1797979959.5071363
   },
   "真骨彫製法 仮面ライダークウガ ドラゴンフォーム フィギュアーツ": {
     "median_price": null,
@@ -49168,5 +49168,30 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797977534.9112546
+  },
+  "魂ステージ ACT HUMANOID 6個セット": {
+    "median_price": 4500,
+    "sample_count": 3,
+    "updated_at": 1797979931.8605087
+  },
+  "シン・仮面ライダー フィギュアーツ 可動フィギュア 本郷猛": {
+    "median_price": 8283,
+    "sample_count": 4,
+    "updated_at": 1797979953.018536
+  },
+  "装動 仮面ライダーマイス EGZ2 12個セット": {
+    "median_price": 8749,
+    "sample_count": 8,
+    "updated_at": 1797979963.1989915
+  },
+  "S.H.Figuarts 真骨彫製法 仮面ライダーギルス②": {
+    "median_price": 21111,
+    "sample_count": 32,
+    "updated_at": 1797979970.9151602
+  },
+  "ミニ四駆 ブロッケンギガント ライキリ ギャンボー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797979975.7461066
   }
 }
