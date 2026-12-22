@@ -5467,7 +5467,7 @@
   "S.H.Figuarts 仮面ライダーガヴ ポッピングミフォーム": {
     "median_price": 12500,
     "sample_count": 33,
-    "updated_at": 1797860651.517778
+    "updated_at": 1797974626.4406722
   },
   "装動 仮面ライダーマオウ ダット ゼッツ": {
     "median_price": 6666,
@@ -7082,7 +7082,7 @@
   "S.H.Figuarts ジークイマジン 限定 匿名配送": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797886712.1788995
+    "updated_at": 1797974613.101763
   },
   "CONVERGE KAMEN RIDER 5": {
     "median_price": 2860,
@@ -47442,7 +47442,7 @@
   "フィギュア S.H.Figuarts クモオーグ シン・仮面ライダー": {
     "median_price": 14200,
     "sample_count": 35,
-    "updated_at": 1797878537.9310825
+    "updated_at": 1797974631.733638
   },
   "S.H.Figuarts エルデンリング 指痕爛れのヴァイク フィギュアーツ": {
     "median_price": 9899,
@@ -49138,5 +49138,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797966380.392085
+  },
+  "開封品 仮面ライダージョーカーコンバージ": {
+    "median_price": 2621,
+    "sample_count": 16,
+    "updated_at": 1797974622.0796683
   }
 }
