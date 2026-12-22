@@ -32920,9 +32920,9 @@
     "updated_at": 1797233759.0795124
   },
   "装動 仮面ライダーマオウ AB 2種セット": {
-    "median_price": 7299,
-    "sample_count": 8,
-    "updated_at": 1797515192.1614423
+    "median_price": 6799,
+    "sample_count": 10,
+    "updated_at": 1797982381.3158238
   },
   "ワールドコレクタブルフィギュア Vol.4 KR025仮面ライダー旧1号 箱付き": {
     "median_price": null,
@@ -49193,5 +49193,40 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1797979975.7461066
+  },
+  "とまと様 リクエスト 2点 まとめ商品": {
+    "median_price": 2400,
+    "sample_count": 29,
+    "updated_at": 1797982388.6120772
+  },
+  "ワンピース ワールドコレクタブル フィギュア ワノ国鬼ヶ島綿10": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797982393.0100095
+  },
+  "いっくん様 リクエスト 2点 まとめ商品": {
+    "median_price": 1594,
+    "sample_count": 34,
+    "updated_at": 1797982403.876678
+  },
+  "装動マイス ドラゴンライジング": {
+    "median_price": 2600,
+    "sample_count": 32,
+    "updated_at": 1797982411.309855
+  },
+  "Figure rise Standard 仮面ライダーゲイツ": {
+    "median_price": 2864,
+    "sample_count": 12,
+    "updated_at": 1797982418.123189
+  },
+  "S.H.Figuarts クワガタオージャー 王様戦隊キングオージャー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797982424.084351
+  },
+  "S.H.Figuarts ウイングマン": {
+    "median_price": 9650,
+    "sample_count": 32,
+    "updated_at": 1797982431.0938118
   }
 }
