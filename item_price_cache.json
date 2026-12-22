@@ -9632,7 +9632,7 @@
   "RMW レインボー造形 仮面ライダーアマゾン 1": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797779792.8923728
+    "updated_at": 1797963172.2203166
   },
   "S.H.Figuarts ウルトラマンゼット デルタライズクロー": {
     "median_price": 9089,
@@ -32702,7 +32702,7 @@
   "デネブ Motion Revive Series": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797773133.1373355
+    "updated_at": 1797963159.4138305
   },
   "装動 仮面ライダーマイス 仮面ライダーティグル ティグル": {
     "median_price": 3111,
@@ -41430,9 +41430,9 @@
     "updated_at": 1797723937.400705
   },
   "仮面ライダー龍騎 フィギュア セット R": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797763163.1738265
+    "median_price": 4527,
+    "sample_count": 34,
+    "updated_at": 1797963168.2613723
   },
   "ダイアクロン ダイアバトルスV2 初回生産限定版": {
     "median_price": 14450,
@@ -49128,5 +49128,10 @@
     "median_price": 17300,
     "sample_count": 34,
     "updated_at": 1797960349.1264498
+  },
+  "Shodo 仮面ライダー W サイクロンジョーカー": {
+    "median_price": 2461,
+    "sample_count": 28,
+    "updated_at": 1797963163.2691333
   }
 }
