@@ -892,7 +892,7 @@
   "S.H.Figuarts 仮面ライダーギーツIX": {
     "median_price": 16999,
     "sample_count": 32,
-    "updated_at": 1797785584.3239205
+    "updated_at": 1798066504.0783963
   },
   "装動 仮面ライダーガヴ ベイク ビターガヴ": {
     "median_price": null,
@@ -43101,8 +43101,8 @@
   },
   "ホットトイズ ミスターファンタスティック マグニートー コスビ": {
     "median_price": null,
-    "sample_count": 1,
-    "updated_at": 1797977496.5944462
+    "sample_count": 0,
+    "updated_at": 1798066486.0503843
   },
   "shodo仮面ライダーファイズ 部分塗装品まとめ売り": {
     "median_price": null,
@@ -50673,5 +50673,15 @@
     "median_price": 11450,
     "sample_count": 35,
     "updated_at": 1798064032.0987768
+  },
+  "ケイジ様 リクエスト 2点 まとめ商品": {
+    "median_price": 2800,
+    "sample_count": 27,
+    "updated_at": 1798066481.9091046
+  },
+  "仮面ライダー 廃盤品 アクション マシン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798066495.2565496
   }
 }
