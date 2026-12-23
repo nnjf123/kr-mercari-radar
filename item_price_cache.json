@@ -517,7 +517,7 @@
   "フィギュア S.H.Figuarts ン・ダグバ・ゼバ 仮面ライダークウガ": {
     "median_price": 21500,
     "sample_count": 34,
-    "updated_at": 1797947924.738109
+    "updated_at": 1798061118.106352
   },
   "限定 S.H.Figuartsクレイドールドーパント 仮面ライダーW": {
     "median_price": null,
@@ -31350,9 +31350,9 @@
     "updated_at": 1797853061.4587297
   },
   "装動 仮面ライダーティグル 2種セット 仮面ライダーマイスより": {
-    "median_price": 2174,
-    "sample_count": 12,
-    "updated_at": 1797914245.4900362
+    "median_price": 2150,
+    "sample_count": 13,
+    "updated_at": 1798061113.6591063
   },
   "装動 仮面ライダームトン 2種セット 仮面ライダーマイスより": {
     "median_price": 1888,
@@ -37280,9 +37280,9 @@
     "updated_at": 1797454954.9441621
   },
   "S.H.Figuarts 仮面ライダー新2号 新サイクロン号": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797454961.9049113
+    "median_price": 6500,
+    "sample_count": 35,
+    "updated_at": 1798061121.8699996
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダー王蛇 セット": {
     "median_price": null,
@@ -45617,7 +45617,7 @@
   "リペイント品 S.H.フィギュアーツ 真骨彫製法 仮面ライダーW": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797789017.5782585
+    "updated_at": 1798061134.066019
   },
   "S.H.Figuarts真骨彫製法 仮面ライダー1号 本郷猛 THE": {
     "median_price": 15500,
@@ -50643,5 +50643,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798058487.1451688
+  },
+  "装動 仮面ライダーマイス EGZ2": {
+    "median_price": 2682,
+    "sample_count": 34,
+    "updated_at": 1798061127.8676918
   }
 }
