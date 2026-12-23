@@ -23840,9 +23840,9 @@
     "updated_at": 1796794152.1434171
   },
   "仮面ライダーブラックシャドームーン 超合金フィギュア": {
-    "median_price": 3647,
-    "sample_count": 16,
-    "updated_at": 1796888979.890327
+    "median_price": 3600,
+    "sample_count": 18,
+    "updated_at": 1798049962.2693431
   },
   "eccentric classicby MEDISTORE 腕時計": {
     "median_price": null,
@@ -43787,7 +43787,7 @@
   "S.H.Figuarts仮面ライダーBLACK SUN First hensin": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797819837.792644
+    "updated_at": 1798049976.532035
   },
   "Kawasaki Z 750 FX": {
     "median_price": 3985,
@@ -48717,7 +48717,7 @@
   "トレーディングフィギュア 仮面ライダーW サイクロンジョーカー DG": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797944264.597656
+    "updated_at": 1798049955.8254576
   },
   "フィギュア SOFVICS 仮面ライダーリバイ レックスゲノム": {
     "median_price": 1959,
@@ -50568,5 +50568,20 @@
     "median_price": 18000,
     "sample_count": 34,
     "updated_at": 1798047320.201762
+  },
+  "装動 仮面ライダージオウ RIDE7 仮面ライダーオーマジオウ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798049969.8256974
+  },
+  "S.H.Figuarts 仮面ライダーデッドヒートマッハ": {
+    "median_price": 4000,
+    "sample_count": 31,
+    "updated_at": 1798049984.1476667
+  },
+  "S.H.Figuarts 真骨彫 ン・ダグバ・ゼバ": {
+    "median_price": 20900,
+    "sample_count": 34,
+    "updated_at": 1798049991.0112503
   }
 }
