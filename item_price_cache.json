@@ -5992,7 +5992,7 @@
   "仮面ライダー電王 HS-D HDM創絶 まとめ売り": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797935787.7329571
+    "updated_at": 1798056370.8137536
   },
   "フィギュアーツ ホークアイ エンドゲーム": {
     "median_price": null,
@@ -30052,7 +30052,7 @@
   "DG 仮面ライダー フィギュア 2種セット": {
     "median_price": 1888,
     "sample_count": 9,
-    "updated_at": 1797725289.431825
+    "updated_at": 1798056367.1987317
   },
   "科学戦隊ダイナマン マスクコレクション フィギュア": {
     "median_price": 1999,
@@ -44432,7 +44432,7 @@
   "ART WORKS MONSTERS クロコダイルオルフェノク": {
     "median_price": 5500,
     "sample_count": 14,
-    "updated_at": 1797860712.0639374
+    "updated_at": 1798056385.1461785
   },
   "SO-DO CHRONICLE 仮面ライダーW 止まらないA": {
     "median_price": 6000,
@@ -50623,5 +50623,10 @@
     "median_price": 5000,
     "sample_count": 3,
     "updated_at": 1798053686.6067016
+  },
+  "S.H.Figuarts 一番くじ 仮面ライダーゼロワン クリアイエローver": {
+    "median_price": 3580,
+    "sample_count": 35,
+    "updated_at": 1798056378.4530513
   }
 }
