@@ -10235,9 +10235,9 @@
     "updated_at": 1796360075.5147204
   },
   "S.I.C. 9種セット": {
-    "median_price": 6000,
-    "sample_count": 35,
-    "updated_at": 1796922608.399652
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798058480.2839065
   },
   "30 SO-DO CHRONICLE 555": {
     "median_price": null,
@@ -50628,5 +50628,20 @@
     "median_price": 3580,
     "sample_count": 35,
     "updated_at": 1798056378.4530513
+  },
+  "一番くじ S.H.Figuarts 仮面ライダービルド クリアブラックver": {
+    "median_price": 3914,
+    "sample_count": 35,
+    "updated_at": 1798058469.183159
+  },
+  "一番くじ S.H.Figuarts 仮面ライダー滅 クリアパープルver": {
+    "median_price": 3817,
+    "sample_count": 22,
+    "updated_at": 1798058475.8992803
+  },
+  "おまけ付き S.H.Figuarts キン肉マン アシュラマン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798058487.1451688
   }
 }
