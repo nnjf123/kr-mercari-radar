@@ -1080,9 +1080,9 @@
     "updated_at": 1796003980.7880757
   },
   "真骨彫ファイズ用ファイズエッジ": {
-    "median_price": 2944,
-    "sample_count": 16,
-    "updated_at": 1796003985.8831987
+    "median_price": 2777,
+    "sample_count": 18,
+    "updated_at": 1797984552.0683057
   },
   "メディコムトイ MASKED RIDER Volume01": {
     "median_price": 1320,
@@ -8027,7 +8027,7 @@
   "装着変身EX モモタロス イマジン 未契約ver.": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797785544.5018322
+    "updated_at": 1797984569.4408157
   },
   "仮面ライダースーパー1 ブルーバージョンオートバイ マシン フィギュア": {
     "median_price": null,
@@ -23032,7 +23032,7 @@
   "フィギュア アートワークスモンスターズ ナスカ・ドーパント 仮面ライダーW": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797876008.4665813
+    "updated_at": 1797984562.3224223
   },
   "超合金 ボンボンライダー1号 仮面ライダー倶楽部": {
     "median_price": null,
@@ -29975,9 +29975,9 @@
     "updated_at": 1797866729.6970916
   },
   "一番くじ 仮面ライダーゼロワン B賞 フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797647314.1188216
+    "median_price": 3333,
+    "sample_count": 33,
+    "updated_at": 1797984556.1060817
   },
   "一番くじ 仮面ライダーアークワン D賞 フィギュア": {
     "median_price": 3399,
@@ -47032,7 +47032,7 @@
   "プロ格ヒーローズ 闘魂ショップ 獣神サンダーライガー 2004": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797860733.9915516
+    "updated_at": 1797984576.1588588
   },
   "真骨彫 仮面ライダー スカル": {
     "median_price": 20000,
@@ -49228,5 +49228,20 @@
     "median_price": 9650,
     "sample_count": 32,
     "updated_at": 1797982431.0938118
+  },
+  "仮面ライダーキバ 装着変身 超合金": {
+    "median_price": 2330,
+    "sample_count": 21,
+    "updated_at": 1797984539.0324235
+  },
+  "CONVERGEKAMEN RIDER": {
+    "median_price": 3000,
+    "sample_count": 5,
+    "updated_at": 1797984545.4806976
+  },
+  "装動マイス ゼッツ まとめ売り おまけ付き": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1797984584.226221
   }
 }
