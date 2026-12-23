@@ -4680,9 +4680,9 @@
     "updated_at": 1796094071.4855537
   },
   "食玩 トレーディングフィギュア 全7種セット SHODO-O": {
-    "median_price": 4400,
-    "sample_count": 9,
-    "updated_at": 1797932179.417225
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798053632.0209641
   },
   "S1161 S.H.Figuarts 仮面ライダー W": {
     "median_price": null,
@@ -12805,9 +12805,9 @@
     "updated_at": 1796428113.479654
   },
   "フィギュア アートワークスモンスターズ JOKER 仮面ライダー剣": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797744861.3135574
+    "median_price": 4400,
+    "sample_count": 3,
+    "updated_at": 1798053681.6734388
   },
   "仮面ライダーガヴ ポッピングミフォーム おカシな仮面ライダーセット": {
     "median_price": 12999,
@@ -35062,7 +35062,7 @@
   "旧ポピーキン肉マン ヒーローベルト 昭和レトロ ベルト本体": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797763183.5775108
+    "updated_at": 1798053666.0912087
   },
   "真骨彫サイズ アクションフィギュア 仮面ライダーファイズ ブラスターフォーム": {
     "median_price": null,
@@ -50583,5 +50583,45 @@
     "median_price": 20900,
     "sample_count": 34,
     "updated_at": 1798049991.0112503
+  },
+  "装動 仮面ライダーマイスEGZ2 ディグル A": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798053626.914761
+  },
+  "S.H.Figuarts ライドマッハー 仮面ライダードライブ ライドチェイサー": {
+    "median_price": 25700,
+    "sample_count": 5,
+    "updated_at": 1798053639.0150037
+  },
+  "現状品 S.H.Figuarts ヴァルバラド 限定": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798053644.6374981
+  },
+  "新世紀エヴァンゲリオン キャラクター 3種セット": {
+    "median_price": 2750,
+    "sample_count": 29,
+    "updated_at": 1798053650.606619
+  },
+  "藤子不二雄 挿絵 昭和レトロ小説 5作": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798053657.2923405
+  },
+  "S.H.フィギュアーツ 仮面ライダーフォーゼ パワーダイザー": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798053672.8008132
+  },
+  "S.H.Figuarts 仮面ライダークウガ マイティフォーム -Store": {
+    "median_price": 8126,
+    "sample_count": 34,
+    "updated_at": 1798053677.6282983
+  },
+  "S.I.C.VOL.32 仮面ライダーヒビキ": {
+    "median_price": 5000,
+    "sample_count": 3,
+    "updated_at": 1798053686.6067016
   }
 }
