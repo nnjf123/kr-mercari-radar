@@ -5280,9 +5280,9 @@
     "updated_at": 1797992654.030139
   },
   "フィギュア ショッカー戦闘員 オートバイ部隊 仮面ライダー": {
-    "median_price": 3300,
-    "sample_count": 5,
-    "updated_at": 1798035383.8154378
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798148002.0488038
   },
   "SO-DO CHRONICLE 仮面ライダーカリス": {
     "median_price": 7400,
@@ -8382,7 +8382,7 @@
   "仮面ライダーアギト 装着変身 仮面ライダーG3-X 超合金": {
     "median_price": 5980,
     "sample_count": 21,
-    "updated_at": 1798031818.0935137
+    "updated_at": 1798148009.2832212
   },
   "一番くじ 仮面ライダーマイス A賞 フィギュア": {
     "median_price": 5778,
@@ -33930,9 +33930,9 @@
     "updated_at": 1797294833.4107947
   },
   "S.H.Figuarts TIGER BUNNY バーナビー": {
-    "median_price": 1780,
+    "median_price": 1787,
     "sample_count": 32,
-    "updated_at": 1797294838.961697
+    "updated_at": 1798147997.9596362
   },
   "Figure-rise Standard 仮面ライダージオウ シン・仮面ライダー": {
     "median_price": null,
@@ -46912,7 +46912,7 @@
   "S.H.Figuarts 仮面ライダーガッチャード スチームホッパー 仮面ライダーガッチャード": {
     "median_price": 7435,
     "sample_count": 34,
-    "updated_at": 1797856469.566309
+    "updated_at": 1798148021.4430006
   },
   "S.H.Figuarts 仮面ライダーデモンズ スパイダーゲノム 仮面ライダーリバイス": {
     "median_price": 4620,
@@ -52183,5 +52183,35 @@
     "median_price": 8550,
     "sample_count": 34,
     "updated_at": 1798145759.9912953
+  },
+  "S.H.Figuarts ワイルドタイガー Style 2": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798148014.5766325
+  },
+  "S.H.Figuarts バーナビー・ブルックス Jr. Style": {
+    "median_price": 1800,
+    "sample_count": 20,
+    "updated_at": 1798148027.8032792
+  },
+  "2 S.H.Figuarts 仮面ライダー シン・仮面ライダー": {
+    "median_price": 6910,
+    "sample_count": 32,
+    "updated_at": 1798148032.4934375
+  },
+  "1 S.H.Figuarts 仮面ライダー シン・仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798148038.5690157
+  },
+  "S.H.Figuarts バーダック たったひとりの最終決戦": {
+    "median_price": 12000,
+    "sample_count": 32,
+    "updated_at": 1798148044.910737
+  },
+  "SO-DO CHRONICLE 仮面ライダーG7 仮面ライダーG3-Xセット": {
+    "median_price": 11773,
+    "sample_count": 24,
+    "updated_at": 1798148051.0387156
   }
 }
