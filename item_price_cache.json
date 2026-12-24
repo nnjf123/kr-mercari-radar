@@ -3527,7 +3527,7 @@
   "仮面ライダー ワールドコレクタブルフィギュア 宿命の戦い編 ナイト": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796054699.4055035
+    "updated_at": 1798132645.1352339
   },
   "S.H.Figuarts 仮面ライダーフォーゼ モジュールセット04 仮面ライダーフォーゼ": {
     "median_price": 2912,
@@ -4140,9 +4140,9 @@
     "updated_at": 1796078438.1151266
   },
   "CONVERGE KAMEN RIDER 仮面ライダービルド": {
-    "median_price": 1500,
+    "median_price": 1430,
     "sample_count": 25,
-    "updated_at": 1797808338.5489051
+    "updated_at": 1798132672.3833795
   },
   "聖闘士星矢 聖闘士マスククロニクル フィギュア 3体セット": {
     "median_price": null,
@@ -5085,9 +5085,9 @@
     "updated_at": 1796109400.0385857
   },
   "一番くじ 仮面ライダーゼッツ C賞 フィギュア": {
-    "median_price": 4944,
-    "sample_count": 34,
-    "updated_at": 1797476553.6151028
+    "median_price": 6000,
+    "sample_count": 35,
+    "updated_at": 1798132676.7911224
   },
   "S1179 S.H.フィギュアーツ 仮面ライダーウィザード フレイムスタイル": {
     "median_price": null,
@@ -11090,9 +11090,9 @@
     "updated_at": 1797032912.4556947
   },
   "装動 仮面ライダーゼッツ AGT1 Feat.装動": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797763117.3463075
+    "median_price": 1380,
+    "sample_count": 29,
+    "updated_at": 1798132666.2602572
   },
   "S.H.Figuarts ゴルトフェニックス": {
     "median_price": 11250,
@@ -13900,9 +13900,9 @@
     "updated_at": 1796457824.459456
   },
   "装動 仮面ライダーノクス ミッドナイトシャドウ": {
-    "median_price": 2251,
+    "median_price": 2222,
     "sample_count": 34,
-    "updated_at": 1798035356.80544
+    "updated_at": 1798132655.2154377
   },
   "コンバージモーション ウルトラマン13": {
     "median_price": 2400,
@@ -47167,7 +47167,7 @@
   "LBX-CCM 山野バン ダンボール戦機 プラモデル": {
     "median_price": 3200,
     "sample_count": 21,
-    "updated_at": 1797957331.8947482
+    "updated_at": 1798132662.0812619
   },
   "EVERYBODY KAMEN RIDER 仮面ライダーアギト": {
     "median_price": null,
@@ -52048,5 +52048,15 @@
     "median_price": 3000,
     "sample_count": 23,
     "updated_at": 1798129296.1989295
+  },
+  "M様専用 装動 仮面ライダーネガ電王": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798132638.3067791
+  },
+  "S.H.Figuarts スーパーサイヤ人4孫悟空-DAIMA-": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798132682.7442532
   }
 }
