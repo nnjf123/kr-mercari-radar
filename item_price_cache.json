@@ -9915,9 +9915,9 @@
     "updated_at": 1796347849.9388082
   },
   "フィギュア S.H.Figuarts シャドーチェイサー 仮面ライダー剣": {
-    "median_price": 5830,
+    "median_price": 5552,
     "sample_count": 18,
-    "updated_at": 1797777022.1772795
+    "updated_at": 1798135107.6972055
   },
   "JOE BAR TEAM Kawasaki": {
     "median_price": 7250,
@@ -13617,7 +13617,7 @@
   "S.H.Figuarts 仮面ライダーゼッツ フィジカムインパクト": {
     "median_price": 5720,
     "sample_count": 35,
-    "updated_at": 1797729232.4939208
+    "updated_at": 1798135119.2064095
   },
   "S.H.figuarts フィギュアーツ 仮面ライダーパラドクス LV.99": {
     "median_price": 9000,
@@ -47412,7 +47412,7 @@
   "S.H.Figuarts 仮面ライダーファム": {
     "median_price": 12899,
     "sample_count": 28,
-    "updated_at": 1797876040.984981
+    "updated_at": 1798135129.6745708
   },
   "S. H.Figuarts 仮面ライダーゴースト グレイトフル魂": {
     "median_price": 6459,
@@ -52058,5 +52058,20 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798132682.7442532
+  },
+  "仮面ライダーG3-X 特撮メカコレクション ライダーマシンクロニクル4": {
+    "median_price": 3500,
+    "sample_count": 9,
+    "updated_at": 1798135101.5624194
+  },
+  "R M 6 ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798135112.8490605
+  },
+  "アニマギア 5個セット プラモデル": {
+    "median_price": 2500,
+    "sample_count": 11,
+    "updated_at": 1798135125.394031
   }
 }
