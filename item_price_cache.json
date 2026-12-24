@@ -931,8 +931,8 @@
   },
   "S.H.Figuarts 仮面ライダー響鬼 20th": {
     "median_price": 9000,
-    "sample_count": 31,
-    "updated_at": 1797960320.2680054
+    "sample_count": 33,
+    "updated_at": 1798140683.1716652
   },
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ B賞": {
     "median_price": 5666,
@@ -6580,9 +6580,9 @@
     "updated_at": 1796178954.8962374
   },
   "SHODO SUPER 獣電戦隊キョウリュウジャー3": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796954630.9007018
+    "median_price": 7814,
+    "sample_count": 10,
+    "updated_at": 1798140679.2501774
   },
   "SO-DO CHRONICLE 仮面ライダーアギト A・Bセット": {
     "median_price": 1900,
@@ -10220,9 +10220,9 @@
     "updated_at": 1796360055.8838825
   },
   "アルティメットソリッド サイクロン2号 Ver THE": {
-    "median_price": 4345,
-    "sample_count": 8,
-    "updated_at": 1797758556.44869
+    "median_price": 4070,
+    "sample_count": 9,
+    "updated_at": 1798140674.906135
   },
   "SPIRITS S.H.Figuarts 仮面ライダー 令和": {
     "median_price": null,
@@ -52158,5 +52158,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798137774.4732738
+  },
+  "仮面ライダー555": {
+    "median_price": 5500,
+    "sample_count": 21,
+    "updated_at": 1798140686.9217904
   }
 }
