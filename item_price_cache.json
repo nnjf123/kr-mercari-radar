@@ -555,9 +555,9 @@
     "updated_at": 1798093293.2169936
   },
   "フィギュア S.H.Figuarts メズール 仮面ライダーオーズ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797850422.9929724
+    "median_price": 8175,
+    "sample_count": 18,
+    "updated_at": 1798150475.8723211
   },
   "未開 S.H.Figuarts ｼｮｯｶｰ戦闘員 地獄の昭和怪人ｴﾃﾞｨｼｮﾝ": {
     "median_price": 8920,
@@ -44192,7 +44192,7 @@
   "装着変身 GD-86 仮面ライダーブレイド キングフォーム": {
     "median_price": 3000,
     "sample_count": 11,
-    "updated_at": 1797742657.738026
+    "updated_at": 1798150459.8527668
   },
   "SHODO ポケモン アーマードミュウツー フィギュア": {
     "median_price": 4800,
@@ -52213,5 +52213,20 @@
     "median_price": 11773,
     "sample_count": 24,
     "updated_at": 1798148051.0387156
+  },
+  "s.h.figuarts ギャバン・インフィニティ": {
+    "median_price": 5759,
+    "sample_count": 34,
+    "updated_at": 1798150465.0628405
+  },
+  "VT250 プラモデル 族車プラモデル 俺のマシン": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798150469.3877127
+  },
+  "S.H.フィギュアーツ 仮面ライダーオーズ タジャドルコンボ": {
+    "median_price": 13000,
+    "sample_count": 33,
+    "updated_at": 1798150480.721467
   }
 }
