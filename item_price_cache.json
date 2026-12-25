@@ -25012,7 +25012,7 @@
   "S.H.Figuarts仮面ライダークウガ ライジングアルティメット": {
     "median_price": 9943,
     "sample_count": 32,
-    "updated_at": 1796857966.9792948
+    "updated_at": 1798241602.5782456
   },
   "S.H.Figuarts 仮面ライダービルド ハザードフォーム 平成": {
     "median_price": 9800,
@@ -25020,9 +25020,9 @@
     "updated_at": 1796857971.0679693
   },
   "S.H.Figuarts 仮面ライダー滅 アークスコーピオン": {
-    "median_price": 9999,
-    "sample_count": 35,
-    "updated_at": 1796857976.8310592
+    "median_price": 9788,
+    "sample_count": 34,
+    "updated_at": 1798241607.942747
   },
   "機動戦士ガンダム 水星の魔女 グエル・ジェターク フィギュア": {
     "median_price": 4173,
@@ -36542,7 +36542,7 @@
   "一番くじ 仮面ライダー DEFORME-X E賞": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797420780.1162767
+    "updated_at": 1798241544.113465
   },
   "フィギュア S.I.C.極魂 VOL.01 仮面ライダー響鬼": {
     "median_price": 2200,
@@ -44565,9 +44565,9 @@
     "updated_at": 1797753829.0657983
   },
   "一番くじ ディフォルメフィギュア 仮面ライダー": {
-    "median_price": 2600,
+    "median_price": 2700,
     "sample_count": 29,
-    "updated_at": 1798013052.5367885
+    "updated_at": 1798241587.6905
   },
   "ミキシング完成品 ブラックミネルバ ガールガンレディ プラモデル塗装改造品": {
     "median_price": null,
@@ -51535,9 +51535,9 @@
     "updated_at": 1798105231.1752064
   },
   "仮面ライダーファイズ S.H.Figuarts 真骨彫製法 仮面ライダー555": {
-    "median_price": 12880,
+    "median_price": 12100,
     "sample_count": 31,
-    "updated_at": 1798105245.8548386
+    "updated_at": 1798241625.5649347
   },
   "フィギュア S.H.Figuarts 仮面ライダービルド タンクタンクフォーム": {
     "median_price": 4839,
@@ -51690,9 +51690,9 @@
     "updated_at": 1798112195.4194875
   },
   "ドラゴンボール 孫悟空 DAIMA 超サイヤ人4": {
-    "median_price": 4333,
+    "median_price": 4580,
     "sample_count": 33,
-    "updated_at": 1798112199.923432
+    "updated_at": 1798241598.3892202
   },
   "S.H.Figuarts 仮面ライダーエボル フェーズ1.2.3.セット": {
     "median_price": 11200,
@@ -53938,5 +53938,70 @@
     "median_price": 17250,
     "sample_count": 8,
     "updated_at": 1798239133.0739179
+  },
+  "SO-DO CHRONICLE 仮面ライダーレンゲル A・B": {
+    "median_price": 3800,
+    "sample_count": 33,
+    "updated_at": 1798241534.0976627
+  },
+  "装動ガヴGV4 仮面ライダーベイク ブレイクッキーフォーム": {
+    "median_price": 2043,
+    "sample_count": 30,
+    "updated_at": 1798241538.3639972
+  },
+  "フィギュアライズスタンダード仮面ライダーオーズ 完成品 同時300円値引": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798241550.2885811
+  },
+  "装動 仮面ライダーセイバー Book4 剣斬": {
+    "median_price": 2789,
+    "sample_count": 26,
+    "updated_at": 1798241557.3200817
+  },
+  "装動 仮面ライダーガヴ マオウ リド": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798241564.6084435
+  },
+  "掌動EXceed 仮面ライダーギーツ マグナムブーストフォーム": {
+    "median_price": 2377,
+    "sample_count": 34,
+    "updated_at": 1798241570.655728
+  },
+  "仮面ライダー電王 S.I.C. ガンフォーム リュウタロスイマジン": {
+    "median_price": 5800,
+    "sample_count": 26,
+    "updated_at": 1798241574.2116368
+  },
+  "S.H.Figuarts 仮面ライダーギーツ 2体セット": {
+    "median_price": 12000,
+    "sample_count": 25,
+    "updated_at": 1798241593.1521966
+  },
+  "S.H.Figuarts真骨彫製法 仮面ライダークウガ タイタンフォーム": {
+    "median_price": 14499,
+    "sample_count": 12,
+    "updated_at": 1798241612.330981
+  },
+  "仮面ライダーアマゾン S.H.Figuarts ジャングラー アクションフィギュア": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798241618.881491
+  },
+  "S.H.Figuarts 仮面ライダータイクーンブジ ンソード マグナムブースト": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798241632.3051915
+  },
+  "S.H.Figuarts仮面ライダーW サイクロンジョーカー": {
+    "median_price": 10000,
+    "sample_count": 33,
+    "updated_at": 1798241636.9255698
+  },
+  "仮面ライダーW S.I.C. VOL.59 ファングジョーカー": {
+    "median_price": 16783,
+    "sample_count": 23,
+    "updated_at": 1798241643.4735386
   }
 }
