@@ -767,7 +767,7 @@
   "S.H.Figuarts 仮面ライダーリバイ レックスゲノム": {
     "median_price": 3630,
     "sample_count": 31,
-    "updated_at": 1798025430.1821852
+    "updated_at": 1798231931.9225314
   },
   "S.H.Figuarts 仮面ライダーエターナル": {
     "median_price": null,
@@ -20705,9 +20705,9 @@
     "updated_at": 1796668137.7989461
   },
   "CONVERGE KAMEN RIDER 21": {
-    "median_price": 1870,
-    "sample_count": 20,
-    "updated_at": 1797650179.202116
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798231937.6826313
   },
   "SPIRITS NAMCO S.H.Figuarts 仮面ライダーリバイス": {
     "median_price": null,
@@ -34300,9 +34300,9 @@
     "updated_at": 1797313263.798318
   },
   "SO-DO CHRONICLE 仮面ライダーブレイド 剣": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797466690.6476192
+    "median_price": 3800,
+    "sample_count": 31,
+    "updated_at": 1798231927.660461
   },
   "装動 仮面ライダーゼロワン AI01 ライジングホッパー": {
     "median_price": 5549,
@@ -41795,9 +41795,9 @@
     "updated_at": 1797650207.366157
   },
   "CONVERGE KAMEN RIDER リバイス": {
-    "median_price": 1100,
-    "sample_count": 5,
-    "updated_at": 1797744846.1185882
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798231951.419254
   },
   "S.H.Figuarts 仮面ライダーブラックサン 仮面ライダーシャドームーン": {
     "median_price": 14999,
@@ -53903,5 +53903,10 @@
     "median_price": 7500,
     "sample_count": 31,
     "updated_at": 1798226423.104182
+  },
+  "S.H.Figuarts真骨彫製法 シャドームーン": {
+    "median_price": 9300,
+    "sample_count": 35,
+    "updated_at": 1798231944.626663
   }
 }
