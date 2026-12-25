@@ -13287,7 +13287,7 @@
   "プラモデル Figure-rise Standard 仮面ライダージョーカー": {
     "median_price": 3479,
     "sample_count": 35,
-    "updated_at": 1798098495.5857506
+    "updated_at": 1798236732.4222314
   },
   "仮面ライダーマイス ライドエグズ3": {
     "median_price": 4600,
@@ -35660,9 +35660,9 @@
     "updated_at": 1797479017.9550593
   },
   "S.H.フィギュアーツ 真骨彫製法 仮面ライダー電王 アックスフォーム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797578577.0070202
+    "median_price": 14750,
+    "sample_count": 8,
+    "updated_at": 1798236753.9258564
   },
   "S.H.フィギュアーツ 真骨彫製法 仮面ライダー電王 ロッドフォーム": {
     "median_price": null,
@@ -42252,7 +42252,7 @@
   "レインボー造型企画 RMW 仮面ライダー新1号 1": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797662750.5886073
+    "updated_at": 1798236759.7506287
   },
   "仮面ライダーキバ マスクコレクション 9体セット": {
     "median_price": null,
@@ -53918,5 +53918,20 @@
     "median_price": null,
     "sample_count": 1,
     "updated_at": 1798234434.9094853
+  },
+  "カーレンジャー ギンガマン シンケンジャー ナガサキヤ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798236738.2237499
+  },
+  "S.H.Figuarts 仮面ライダｰギｰツ マグナムブｰストフォｰム 仮面ライダｰギｰツ": {
+    "median_price": 8450,
+    "sample_count": 28,
+    "updated_at": 1798236744.7452586
+  },
+  "食玩 トレーディングフィギュア 全10種セット SO-DO": {
+    "median_price": 5800,
+    "sample_count": 5,
+    "updated_at": 1798236749.7504299
   }
 }
