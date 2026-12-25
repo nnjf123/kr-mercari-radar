@@ -5387,7 +5387,7 @@
   "ポピニカ ショッカー戦闘員 オートバイ部隊": {
     "median_price": 4000,
     "sample_count": 7,
-    "updated_at": 1797910534.8551478
+    "updated_at": 1798217774.3050306
   },
   "装動 仮面ライダーリバイス リバイ メガロドンゲノム": {
     "median_price": 1415,
@@ -9217,7 +9217,7 @@
   "装着変身EX 仮面ライダー電王 モモタロスイマジン 未契約ver.①": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798038531.4057276
+    "updated_at": 1798217782.7046607
   },
   "超合金の塊 VF-1S バルキリー フィギュア王": {
     "median_price": 2211,
@@ -9275,9 +9275,9 @@
     "updated_at": 1796310826.9399567
   },
   "フィギュア S.H.Figuarts EX マシンハードボイルダー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797917791.3665662
+    "median_price": 4200,
+    "sample_count": 23,
+    "updated_at": 1798217829.8565118
   },
   "ブロックアクションフィギュア ミニ 仮面ライダークウガ マイティフォーム": {
     "median_price": null,
@@ -20402,7 +20402,7 @@
   "一番くじ 仮面ライダークウガ A賞 ONDIMENSION": {
     "median_price": 3999,
     "sample_count": 35,
-    "updated_at": 1797650067.5264173
+    "updated_at": 1798217790.7620425
   },
   "バンプレスト 一番くじ オーズwith40th 仮面ライダーオーズ": {
     "median_price": 2600,
@@ -35062,7 +35062,7 @@
   "旧ポピーキン肉マン ヒーローベルト 昭和レトロ ベルト本体": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798053666.0912087
+    "updated_at": 1798217845.45791
   },
   "真骨彫サイズ アクションフィギュア 仮面ライダーファイズ ブラスターフォーム": {
     "median_price": null,
@@ -39045,9 +39045,9 @@
     "updated_at": 1798194239.7483885
   },
   "グレートマジンガー 超合金 フィギュア": {
-    "median_price": 6961,
+    "median_price": 7300,
     "sample_count": 29,
-    "updated_at": 1798129242.6040757
+    "updated_at": 1798217825.8578472
   },
   "S.H.フィギュアーツ バイオライダー": {
     "median_price": 9721,
@@ -39332,7 +39332,7 @@
   "ACADEMY TOBOT X": {
     "median_price": 5067,
     "sample_count": 6,
-    "updated_at": 1797528770.508375
+    "updated_at": 1798217839.8041966
   },
   "超合金魂 GX-08MA アフロダイA マジンガー": {
     "median_price": 10500,
@@ -47591,8 +47591,8 @@
   },
   "フィギュア 仮面ライダー旧1号 仮面ライダー 仮面ライダーシリーズ": {
     "median_price": 3100,
-    "sample_count": 28,
-    "updated_at": 1798122293.4155257
+    "sample_count": 27,
+    "updated_at": 1798217778.128395
   },
   "フィギュア 仮面ライダースーパー1 仮面ライダースーパー1 仮面ライダーシリーズ": {
     "median_price": null,
@@ -49435,9 +49435,9 @@
     "updated_at": 1797999460.998945
   },
   "S.H.Figuarts": {
-    "median_price": 10230,
-    "sample_count": 31,
-    "updated_at": 1797999465.3499773
+    "median_price": 11375,
+    "sample_count": 34,
+    "updated_at": 1798217835.922444
   },
   "フィギュアーツ 仮面ライダークローズ S.H.Figuarts": {
     "median_price": 8050,
@@ -51780,9 +51780,9 @@
     "updated_at": 1798114862.5269103
   },
   "S.H.Figuarts 仮面ライダーギルス アギト フィギュア": {
-    "median_price": 11500,
+    "median_price": 11444,
     "sample_count": 35,
-    "updated_at": 1798114866.9915044
+    "updated_at": 1798217858.1289787
   },
   "S.I.C. 仮面ライダーW ファングジョーカー 仮面ライダースカル": {
     "median_price": null,
@@ -53803,5 +53803,50 @@
     "median_price": 12000,
     "sample_count": 20,
     "updated_at": 1798215343.7735636
+  },
+  "仮面ライダーダブル アクセル アクセルガンナー 食玩": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798217760.0071876
+  },
+  "仮面ライダーゼロツー": {
+    "median_price": 3200,
+    "sample_count": 11,
+    "updated_at": 1798217763.9972413
+  },
+  "一番くじ ドラゴンボール 40th E賞": {
+    "median_price": 5074,
+    "sample_count": 32,
+    "updated_at": 1798217768.1974654
+  },
+  "エヴァレーシングコレクション86 ミニカー 5個セット": {
+    "median_price": 4100,
+    "sample_count": 3,
+    "updated_at": 1798217794.9777498
+  },
+  "うら様専用 S.H.Figuarts 仮面ライダークロスセイバー 用マント": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798217801.3481264
+  },
+  "2.0マーベルレジェンド ガンビット用 布製コート 本体なし": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798217808.2487533
+  },
+  "BLOKEES 仮面ライダークウガ アルティメットフォーム 組立済み": {
+    "median_price": 5000,
+    "sample_count": 5,
+    "updated_at": 1798217815.737126
+  },
+  "一番くじ ジョジョの奇妙な冒険 ラストワン 番犬ガオガオ": {
+    "median_price": 4000,
+    "sample_count": 34,
+    "updated_at": 1798217821.7394
+  },
+  "S.H.Figuarts 仮面ライダーギーツ レーザーブースト ブーストマークⅡ": {
+    "median_price": 10000,
+    "sample_count": 31,
+    "updated_at": 1798217852.0302835
   }
 }
