@@ -10520,9 +10520,9 @@
     "updated_at": 1796368289.7877786
   },
   "S.H.Figuarts 仮面ライダー旧1号": {
-    "median_price": 7700,
-    "sample_count": 33,
-    "updated_at": 1797414196.7451324
+    "median_price": 7100,
+    "sample_count": 35,
+    "updated_at": 1798222958.6089852
   },
   "一番くじ シン・仮面ライダー B賞 DEFORME-X-": {
     "median_price": 3538,
@@ -15827,7 +15827,7 @@
   "一番くじ 仮面ライダー龍騎 A賞 ラストワン賞セット": {
     "median_price": 8800,
     "sample_count": 5,
-    "updated_at": 1796513589.71184
+    "updated_at": 1798222948.7183883
   },
   "S.H.Figuarts仮面ライダークウガ マイティフォーム 50th": {
     "median_price": 11850,
@@ -18997,7 +18997,7 @@
   "S.I.C. 仮面ライダー 仮面ライダー2号 8": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796612405.6894271
+    "updated_at": 1798222932.9299474
   },
   "フィギュア S.H.Figuarts 仮面ライダーG3": {
     "median_price": 6270,
@@ -19527,7 +19527,7 @@
   "装動 仮面ライダーギーツ ギーツワンネス Xギーツ": {
     "median_price": 4271,
     "sample_count": 22,
-    "updated_at": 1798114764.2515478
+    "updated_at": 1798222927.072205
   },
   "フィギュア S.H.Figuarts サイクロン号 シン・仮面ライダー": {
     "median_price": null,
@@ -36870,9 +36870,9 @@
     "updated_at": 1797431401.331706
   },
   "S.H.Figuarts デザイアグランプリ エントリーレイズセット": {
-    "median_price": 5300,
+    "median_price": 5210,
     "sample_count": 32,
-    "updated_at": 1797921369.1965506
+    "updated_at": 1798222953.9498413
   },
   "A賞 B賞 マイス2点セット販売 一番くじ": {
     "median_price": 8500,
@@ -37535,9 +37535,9 @@
     "updated_at": 1797473850.4141421
   },
   "S.H.Figuarts 南光太郎": {
-    "median_price": 7100,
+    "median_price": 7000,
     "sample_count": 33,
-    "updated_at": 1797473856.891323
+    "updated_at": 1798222964.8221576
   },
   "プラコロ ケースはつきません": {
     "median_price": 2200,
@@ -50120,9 +50120,9 @@
     "updated_at": 1798025521.53048
   },
   "S.H.Figuarts シン・仮面ライダー サイクロン号 2体セット": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798025531.5819511
+    "median_price": 15350,
+    "sample_count": 2,
+    "updated_at": 1798222968.5249424
   },
   "フィギュアーツ仮面ライダーTHEnext1号発光ヘッド": {
     "median_price": null,
@@ -53868,5 +53868,25 @@
     "median_price": 2777,
     "sample_count": 6,
     "updated_at": 1798220122.2594233
+  },
+  "装着変身 仮面ライダーカブト ガタック ハイパー": {
+    "median_price": 3994,
+    "sample_count": 2,
+    "updated_at": 1798222939.861716
+  },
+  "装着変身 仮面ライダー電王 ウィング ガン": {
+    "median_price": 9500,
+    "sample_count": 5,
+    "updated_at": 1798222944.79455
+  },
+  "S.H.Figuarts シン・仮面ライダー 2 1号": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798222974.172241
+  },
+  "おもちゃ TAMASHII Lab サタンサーベル": {
+    "median_price": 11250,
+    "sample_count": 12,
+    "updated_at": 1798222980.5286522
   }
 }
