@@ -1520,9 +1520,9 @@
     "updated_at": 1796011545.754842
   },
   "仮面ライダー マスコレ フィギュア クウガ": {
-    "median_price": 2980,
+    "median_price": 3000,
     "sample_count": 27,
-    "updated_at": 1797333814.8960981
+    "updated_at": 1798239102.0598547
   },
   "宇宙戦艦ヤマト ピンズコレクション 5種セット": {
     "median_price": null,
@@ -2475,9 +2475,9 @@
     "updated_at": 1796033118.9400945
   },
   "一番くじ 仮面ライダー C賞 仮面ライダーゼッツエクスドリーム": {
-    "median_price": 5639,
-    "sample_count": 34,
-    "updated_at": 1797853132.200487
+    "median_price": 5699,
+    "sample_count": 35,
+    "updated_at": 1798239116.9768693
   },
   "一番くじ 仮面ライダーマイス デフォルメフィギュアB賞": {
     "median_price": null,
@@ -18212,7 +18212,7 @@
   "OS85 仮面ライダーオーズ プトティラ コンボ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797307365.017834
+    "updated_at": 1798239121.2244816
   },
   "3体セット sic匠魂 シャドームーン": {
     "median_price": null,
@@ -41085,9 +41085,9 @@
     "updated_at": 1797866770.9236026
   },
   "S.H.Figuarts フィギュアーツ 仮面ライダーアマゾン 品": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797604015.4571705
+    "median_price": 7364,
+    "sample_count": 33,
+    "updated_at": 1798239128.5441349
   },
   "S.I.C. 仮面ライダードライブ 魔神チェイサー": {
     "median_price": null,
@@ -49071,8 +49071,8 @@
   },
   "装動 仮面ライダーマイス ヴァンケン A・Bセット": {
     "median_price": 3130,
-    "sample_count": 18,
-    "updated_at": 1797957318.5110278
+    "sample_count": 20,
+    "updated_at": 1798239095.5815969
   },
   "掌動EXCEED shodo 仮面ライダーフォーゼ ウィザード": {
     "median_price": null,
@@ -50657,7 +50657,7 @@
   "仮面ライダーマスクコレクション ３種 新１号 キバ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798063968.686119
+    "updated_at": 1798239108.1253085
   },
   "SO-DO CHRONICLE 仮面ライダーフォーゼ ロケットステイツ": {
     "median_price": 7370,
@@ -53933,5 +53933,10 @@
     "median_price": 5800,
     "sample_count": 5,
     "updated_at": 1798236749.7504299
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ A賞B賞E賞": {
+    "median_price": 17250,
+    "sample_count": 8,
+    "updated_at": 1798239133.0739179
   }
 }
