@@ -4460,9 +4460,9 @@
     "updated_at": 1796082539.056782
   },
   "フィギュア S.H.Figuarts Ex バトルホッパー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797831329.2121902
+    "median_price": 18800,
+    "sample_count": 3,
+    "updated_at": 1798226434.9073136
   },
   "S.H.Figuarts 仮面ライダースーパー1 Vマシーン": {
     "median_price": null,
@@ -23635,9 +23635,9 @@
     "updated_at": 1796783689.966587
   },
   "装着変身EX ミラーモンスターズ03": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797925910.309045
+    "median_price": 7840,
+    "sample_count": 5,
+    "updated_at": 1798226419.0378284
   },
   "僕のヒーローアカデミア ヒロアカ ワールドヒーローズミッション フィギュア轟焦凍": {
     "median_price": 12500,
@@ -36422,7 +36422,7 @@
   "特撮ヒーロー フィギュア 4点セット まとめ売り": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798041920.6409595
+    "updated_at": 1798226412.2329643
   },
   "S.H.Figuarts C-3PO -Classic Ver.-": {
     "median_price": 6910,
@@ -37230,9 +37230,9 @@
     "updated_at": 1797447597.721886
   },
   "仮面ライダーギーツIX フィギュアーツ": {
-    "median_price": 16850,
-    "sample_count": 34,
-    "updated_at": 1797447603.5140738
+    "median_price": 16949,
+    "sample_count": 32,
+    "updated_at": 1798226429.7469394
   },
   "ポピー 平和の戦士ピースメーカー 仮面ライダー 仮面ライダーアマゾン": {
     "median_price": null,
@@ -39345,9 +39345,9 @@
     "updated_at": 1797528782.414554
   },
   "装動 仮面ライダーマイス マオウ A・Bセット": {
-    "median_price": 3605,
+    "median_price": 4533,
     "sample_count": 34,
-    "updated_at": 1797530895.9003594
+    "updated_at": 1798226394.6642535
   },
   "Shodo 仮面ライダーエボル ブラックホールフォーム": {
     "median_price": 1650,
@@ -53888,5 +53888,20 @@
     "median_price": 11250,
     "sample_count": 12,
     "updated_at": 1798222980.5286522
+  },
+  "装動 仮面ライダーギーツ フィーバーマグナム フィギュアセット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798226398.9531143
+  },
+  "仮面ライダーファイズ オートバジン セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798226405.2726007
+  },
+  "フィギュア S.H.Figuarts 仮面ライダービターガヴ マーブルブレイクッキーフォーム": {
+    "median_price": 7500,
+    "sample_count": 31,
+    "updated_at": 1798226423.104182
   }
 }
