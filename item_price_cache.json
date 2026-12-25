@@ -9632,7 +9632,7 @@
   "RMW レインボー造形 仮面ライダーアマゾン 1": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1798093423.0543165
+    "updated_at": 1798220128.1812003
   },
   "S.H.Figuarts ウルトラマンゼット デルタライズクロー": {
     "median_price": 9089,
@@ -10525,9 +10525,9 @@
     "updated_at": 1797414196.7451324
   },
   "一番くじ シン・仮面ライダー B賞 DEFORME-X-": {
-    "median_price": 3410,
-    "sample_count": 21,
-    "updated_at": 1797696214.89907
+    "median_price": 3538,
+    "sample_count": 20,
+    "updated_at": 1798220112.18723
   },
   "SD仮面ライダーカッとびシリーズ仮面ライダーアギトマシントルネイダー": {
     "median_price": null,
@@ -13902,7 +13902,7 @@
   "装動 仮面ライダーノクス ミッドナイトシャドウ": {
     "median_price": 2222,
     "sample_count": 34,
-    "updated_at": 1798132655.2154377
+    "updated_at": 1798220082.477779
   },
   "コンバージモーション ウルトラマン13": {
     "median_price": 2400,
@@ -17095,9 +17095,9 @@
     "updated_at": 1796545483.2396288
   },
   "SO-DO CHRONICLE 双動 仮面ライダーW": {
-    "median_price": 4785,
+    "median_price": 4324,
     "sample_count": 34,
-    "updated_at": 1797614015.2706904
+    "updated_at": 1798220078.6850681
   },
   "ポピー ポピニカ PA-51 レッドマシーン": {
     "median_price": null,
@@ -20885,9 +20885,9 @@
     "updated_at": 1796960287.3802125
   },
   "SPIRITS Figure-rise Standard ナムコ版": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797652615.801643
+    "median_price": 2860,
+    "sample_count": 23,
+    "updated_at": 1798220098.474016
   },
   "S.H.Figuarts 仮面ライダージオウ C賞 クリアブラックver.": {
     "median_price": 2980,
@@ -22385,9 +22385,9 @@
     "updated_at": 1796839806.8413327
   },
   "Figure-rise Standard 仮面ライダーカブト 仮面ライダーカブト": {
-    "median_price": 4000,
+    "median_price": 4380,
     "sample_count": 35,
-    "updated_at": 1797594193.603783
+    "updated_at": 1798220106.41693
   },
   "RG ザクII 初音ミクVer. 1": {
     "median_price": 6300,
@@ -51810,9 +51810,9 @@
     "updated_at": 1798118554.330352
   },
   "進撃の巨人 ゆらゆらヘッド リヴァイ フィギュア": {
-    "median_price": 3333,
-    "sample_count": 13,
-    "updated_at": 1798118580.836104
+    "median_price": 3049,
+    "sample_count": 6,
+    "updated_at": 1798220102.499574
   },
   "FW GUNDAM CONVERGE 16": {
     "median_price": 2200,
@@ -51970,9 +51970,9 @@
     "updated_at": 1798125627.849439
   },
   "仮面ライダーVS最凶の怪人セット 限定カラー版 セブンイレブン限定 フォーゼ": {
-    "median_price": 1580,
-    "sample_count": 3,
-    "updated_at": 1798125634.3157566
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798220074.7487574
   },
   "SO-DO CHRONICLE 仮面ライダーブレイド セット": {
     "median_price": 5000,
@@ -53848,5 +53848,25 @@
     "median_price": 10000,
     "sample_count": 31,
     "updated_at": 1798217852.0302835
+  },
+  "仮面ライダー鎧武 ビルド 装動 フィギュア": {
+    "median_price": 2600,
+    "sample_count": 3,
+    "updated_at": 1798220087.3288355
+  },
+  "仮面ライダーオーズ 一番くじ ラストワン賞 仮面ライダーオーズ": {
+    "median_price": 3024,
+    "sample_count": 28,
+    "updated_at": 1798220091.7669332
+  },
+  "装動 仮面ライダーギーツⅨ 塗装 改造": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798220116.4672165
+  },
+  "装動 仮面ライダーゼロワン フィギュア 12体セット": {
+    "median_price": 2777,
+    "sample_count": 6,
+    "updated_at": 1798220122.2594233
   }
 }
