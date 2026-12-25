@@ -14460,9 +14460,9 @@
     "updated_at": 1796815347.5111132
   },
   "仮面ライダー マスクコレクション 12個セット": {
-    "median_price": 4550,
-    "sample_count": 8,
-    "updated_at": 1798129235.8920808
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798234420.1781857
   },
   "機動戦士ガンダム ヘッド型スピーカー フルカラーver. バンプレスト": {
     "median_price": 2749,
@@ -37032,7 +37032,7 @@
   "装動 仮面ライダーマイス ジャオ sodo": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797740153.541797
+    "updated_at": 1798234416.395896
   },
   "shodo 仮面ライダー 1号 2号": {
     "median_price": 3074,
@@ -37100,9 +37100,9 @@
     "updated_at": 1797437010.9303212
   },
   "装動 仮面ライダーマイス ヴァンケン sodo": {
-    "median_price": null,
-    "sample_count": 1,
-    "updated_at": 1797603884.6648395
+    "median_price": 1894,
+    "sample_count": 2,
+    "updated_at": 1798234409.8077135
   },
   "S.H.Figuarts 仮面ライダー武神鎧武 ブラッドオレンジアーム": {
     "median_price": 4635,
@@ -53908,5 +53908,15 @@
     "median_price": 9300,
     "sample_count": 35,
     "updated_at": 1798231944.626663
+  },
+  "S.H.Figuarts ゾディアーツ 3点セット フォーゼ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798234426.685476
+  },
+  "SIC COLOSSEUM 仮面ライダー龍騎 浅井真紀": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798234434.9094853
   }
 }
