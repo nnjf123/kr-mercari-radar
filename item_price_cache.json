@@ -40825,9 +40825,9 @@
     "updated_at": 1797594267.7803438
   },
   "Ultimate Article ウルトラマン シン・ウルトラマン": {
-    "median_price": 17343,
-    "sample_count": 12,
-    "updated_at": 1798197416.8689678
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798319103.2154715
   },
   "S.H.Figuarts 真骨彫 ウルトラマンティガ マルチタイプ": {
     "median_price": 14800,
@@ -53702,7 +53702,7 @@
   "仮面ライダー マスクコレクション マスコレ 6個": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798212088.3164449
+    "updated_at": 1798319091.2905035
   },
   "仮面ライダーセイバー フィギュア まとめ売り 装動": {
     "median_price": 5527,
@@ -55528,5 +55528,20 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798317039.9001923
+  },
+  "SIC匠魂 スペシャル レッドハカイダー レッドハカイダーバイク": {
+    "median_price": 3490,
+    "sample_count": 4,
+    "updated_at": 1798319087.5787916
+  },
+  "S.H.Figuarts 仮面ライダーウォズギンガファイナリー": {
+    "median_price": 5000,
+    "sample_count": 23,
+    "updated_at": 1798319097.7922113
+  },
+  "限定 S.H.Figuarts 仮面ライダーグランドジオウ 開封品": {
+    "median_price": 14000,
+    "sample_count": 19,
+    "updated_at": 1798319109.523778
   }
 }
