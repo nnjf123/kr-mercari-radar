@@ -5972,7 +5972,7 @@
   "仮面ライダー アルティメットソリッド 改 フィギュア": {
     "median_price": 1180,
     "sample_count": 12,
-    "updated_at": 1798101811.9631028
+    "updated_at": 1798327729.813782
   },
   "Figure-rise Standard ベルゼブモン ジャンク": {
     "median_price": 3100,
@@ -6727,7 +6727,7 @@
   "装動クロニクル 仮面ライダークウガ アルティメットフォーム グローイング": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798114795.3036213
+    "updated_at": 1798327746.7745414
   },
   "S.H.Figuarts 仮面ライダー武神鎧武 ブラッドオレンジアームズ": {
     "median_price": 4650,
@@ -8690,9 +8690,9 @@
     "updated_at": 1797706526.6844838
   },
   "仮面ライダー マスクコレクション": {
-    "median_price": 2222,
-    "sample_count": 23,
-    "updated_at": 1796282776.6661742
+    "median_price": 3200,
+    "sample_count": 26,
+    "updated_at": 1798327717.274036
   },
   "仮面ライダーマスクコレクション仮面ライダークウガ グローイング マイティフォーム": {
     "median_price": 3000,
@@ -39357,7 +39357,7 @@
   "装動 仮面ライダーマイス EGZ2 ティグル": {
     "median_price": 3598,
     "sample_count": 33,
-    "updated_at": 1798118528.723256
+    "updated_at": 1798327722.7836025
   },
   "仮面ライダー電王 イマジン フィギュア 4体セット": {
     "median_price": 1600,
@@ -39765,9 +39765,9 @@
     "updated_at": 1797565539.5394156
   },
   "仮面ライダーギルス 真骨彫": {
-    "median_price": 11500,
-    "sample_count": 34,
-    "updated_at": 1797565554.2790444
+    "median_price": 11321,
+    "sample_count": 35,
+    "updated_at": 1798327802.9113312
   },
   "仮面ライダー ワールドコレクタブルフィギュア 15体セット": {
     "median_price": 4600,
@@ -40767,7 +40767,7 @@
   "S.H.Figuarts フィギュアーツ 仮面ライダーW サイクロンジョーカー": {
     "median_price": 10499,
     "sample_count": 32,
-    "updated_at": 1798009480.8389947
+    "updated_at": 1798327713.4788628
   },
   "ガッチャードスチームホッパーA.B ゴルドダッシュA.B": {
     "median_price": null,
@@ -50367,7 +50367,7 @@
   "仮面ライダーファイズ 555 ホースオルフェノク アートワークスモンスターズ": {
     "median_price": 5299,
     "sample_count": 5,
-    "updated_at": 1798125763.4344177
+    "updated_at": 1798327759.8019397
   },
   "ミニ四駆 MSフレキ 減衰ゴム 社外カーボン": {
     "median_price": 7000,
@@ -55573,5 +55573,60 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798325668.2877686
+  },
+  "仮面ライダーW Figure-rise Standard サイクロンジョーカー": {
+    "median_price": 3800,
+    "sample_count": 35,
+    "updated_at": 1798327735.2744887
+  },
+  "仮面ライダー龍騎 S.H.Figuarts オルタナティブ・ゼロ フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327739.514119
+  },
+  "仮面ライダー剣 S.H.Figuarts 仮面ライダーレンゲル フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327753.1295464
+  },
+  "仮面ライダー龍騎 R M EX": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327766.4727437
+  },
+  "仮面ライダー龍騎 S.H.Figuarts 仮面ライダーシザース フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327772.925091
+  },
+  "仮面ライダー剣 S.H.Figuarts 仮面ライダーブレイド フィギュア": {
+    "median_price": 6270,
+    "sample_count": 35,
+    "updated_at": 1798327779.549485
+  },
+  "仮面ライダー龍騎 S.H.Figuarts 仮面ライダー龍騎サバイブ フィギュア": {
+    "median_price": 9565,
+    "sample_count": 26,
+    "updated_at": 1798327786.9918795
+  },
+  "仮面ライダーディケイド S.H.Figuarts 仮面ライダーアビス フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327796.3955271
+  },
+  "タイムハウスRAH 仮面ライダー クウガ アメイジングマイティ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327807.3427577
+  },
+  "メディコムトイ1 6 RAH仮面ライダーTHE FIRST仮面ライダー1号": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798327813.8601823
+  },
+  "仮面ライダー龍騎 S.H.Figuarts 仮面ライダータイガ フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798327821.3966227
   }
 }
