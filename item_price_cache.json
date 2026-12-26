@@ -2907,7 +2907,7 @@
   "ミニカー アルティメットソリッド サイクロン2号 Ver.THE": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798191275.4966016
+    "updated_at": 1798300993.6004744
   },
   "特撮メカコレクション ライダーマシンクロニクル 全5種 コンプリートセット": {
     "median_price": 3850,
@@ -4536,8 +4536,8 @@
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダー響鬼 20th": {
     "median_price": 9000,
-    "sample_count": 32,
-    "updated_at": 1798002431.9461544
+    "sample_count": 33,
+    "updated_at": 1798301041.4911036
   },
   "仮面ライダー マスクコレクション マスコレ 16体セット": {
     "median_price": null,
@@ -18362,7 +18362,7 @@
   "アートワークスモンスターズ 仮面ライダー555 PartV ウルフオルフェノク": {
     "median_price": 19532,
     "sample_count": 9,
-    "updated_at": 1798197405.5844648
+    "updated_at": 1798301021.3129086
   },
   "LEGENDBB BB戦士 烈光頑駄無 ガンプラ": {
     "median_price": 23741,
@@ -41875,9 +41875,9 @@
     "updated_at": 1797652737.122775
   },
   "S.H.Figuarts 孫悟空 伝説のスーパーサイヤ人 ゲンキダマツリ": {
-    "median_price": 12840,
+    "median_price": 12800,
     "sample_count": 34,
-    "updated_at": 1798197477.2910728
+    "updated_at": 1798301052.8851814
   },
   "フィギュアライズスタンダード仮面ライダーダブル W プラモデル フィギュア": {
     "median_price": 4889,
@@ -45362,7 +45362,7 @@
   "フィギュア ガイガン2005 超合金 ゴジラエッグ": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797773337.2108834
+    "updated_at": 1798301035.2760215
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダーストロンガー フィギュア": {
     "median_price": 10999,
@@ -48197,7 +48197,7 @@
   "仮面ライダーモーションリバイブ６ コンプリートセット シークレット含む全6種": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798105113.0691257
+    "updated_at": 1798301000.270207
   },
   "品SHODO ウルトラマン VS ウルトラの父": {
     "median_price": null,
@@ -55373,5 +55373,50 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798298463.5419364
+  },
+  "装動 仮面ライダーガヴ ブリザードソルベ 塗装": {
+    "median_price": 2490,
+    "sample_count": 6,
+    "updated_at": 1798300973.9218996
+  },
+  "S.H.Figuarts 仮面ライダードライブ タイプワイルド": {
+    "median_price": 3405,
+    "sample_count": 32,
+    "updated_at": 1798300980.403254
+  },
+  "S.I.C. 極魂 仮面ライダー555 ウルフオルフェノク": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798300986.7140055
+  },
+  "装動 仮面ライダーマイスドラゴンライジング ティグル ヴァンケン仮面ライダー": {
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798301008.7690377
+  },
+  "掌動-XX 仮面ライダー01 7種 フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798301014.4678736
+  },
+  "仮面ライダー マイス 一番 くじ": {
+    "median_price": 2527,
+    "sample_count": 28,
+    "updated_at": 1798301028.9732206
+  },
+  "S.H.F 真骨彫製法 仮面ライダーオーズ スーパータトバ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798301045.7205534
+  },
+  "S.H.Figuarts フィギュアーツ 本郷猛 仮面ライダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798301059.2997382
+  },
+  "S.H.Figuarts EX マシントルネイダー": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798301065.8212814
   }
 }
