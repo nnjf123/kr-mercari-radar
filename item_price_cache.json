@@ -33672,7 +33672,7 @@
   "掌動-XX シン・仮面ライダー 仮面ライダー サイクロン号セット": {
     "median_price": 4300,
     "sample_count": 33,
-    "updated_at": 1798199666.0243685
+    "updated_at": 1798314868.743735
   },
   "S.H.Figuartsラクス・クライ ライドオン再現セット": {
     "median_price": 7200,
@@ -51910,9 +51910,9 @@
     "updated_at": 1798122273.1159394
   },
   "フィギュア 仮面ライダー新2号 仮面ライダー 仮面ライダーシリーズ": {
-    "median_price": 3000,
-    "sample_count": 26,
-    "updated_at": 1798122318.9257863
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798314855.7480319
   },
   "フィギュア S.H.Figuarts 仮面ライダー最光 金の武器": {
     "median_price": 5800,
@@ -55498,5 +55498,10 @@
     "median_price": 5349,
     "sample_count": 2,
     "updated_at": 1798312767.9989643
+  },
+  "し S.H.Figuarts 仮面ライダーブレイド ブロークンヘッド": {
+    "median_price": 5621,
+    "sample_count": 20,
+    "updated_at": 1798314862.552391
   }
 }
