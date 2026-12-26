@@ -577,7 +577,7 @@
   "30. S.H.Figuarts ショッカー戦闘員 地獄の昭和怪人エディション": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797641246.934125
+    "updated_at": 1798243469.2734685
   },
   "品 S.H.Figuarts ショッカー戦闘員 地獄の昭和怪人エディション": {
     "median_price": 7126,
@@ -7265,9 +7265,9 @@
     "updated_at": 1796212481.796914
   },
   "ナムコ SO-DO CHRONICLE 仮面ライダーカブト2": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796212488.1132135
+    "median_price": 2090,
+    "sample_count": 13,
+    "updated_at": 1798243440.530805
   },
   "仮面ライダーV3 ハリケーン フィギュア": {
     "median_price": 5500,
@@ -24752,7 +24752,7 @@
   "S.H.Figuarts バトルホッパー 仮面ライダーBLACK SUN": {
     "median_price": 8030,
     "sample_count": 33,
-    "updated_at": 1797777054.86839
+    "updated_at": 1798243459.6601202
   },
   "SPIRITS S.H.Figuarts 真骨彫製法 オーズ・電王・オールライダー": {
     "median_price": 8030,
@@ -38167,7 +38167,7 @@
   "ムゲンバイン ムゲン猛神獣 全6種セット 状態良好": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798064002.621637
+    "updated_at": 1798243451.681486
   },
   "仮面ライダーゴースト TAMASHII NATIONS S.H.フィギュアーツ": {
     "median_price": null,
@@ -45327,7 +45327,7 @@
   "S.H.Figuarts 仮面ライダーアギト 仮面ライダーアギト バーニングフォーム": {
     "median_price": 7800,
     "sample_count": 35,
-    "updated_at": 1797773290.2255306
+    "updated_at": 1798243463.999454
   },
   "S.H.Figuarts 仮面ライダービルド クローズビルドフォーム": {
     "median_price": null,
@@ -50922,7 +50922,7 @@
   "装着変身 仮面ライダーガイ GD-78": {
     "median_price": 2499,
     "sample_count": 9,
-    "updated_at": 1798086422.572144
+    "updated_at": 1798243447.7173817
   },
   "S.H.Figuarts アンク 仮面ライダーオーズ": {
     "median_price": 5222,
@@ -54003,5 +54003,20 @@
     "median_price": 16783,
     "sample_count": 23,
     "updated_at": 1798241643.4735386
+  },
+  "掌動EXceed 仮面ライダーバッファ ゾンビフォーム": {
+    "median_price": 2200,
+    "sample_count": 31,
+    "updated_at": 1798243436.6838913
+  },
+  "真骨頂 仮面ライダー響鬼 20th Anniversary": {
+    "median_price": 9900,
+    "sample_count": 25,
+    "updated_at": 1798243475.7717638
+  },
+  "RAH220 仮面ライダーV3 フィギュア": {
+    "median_price": 3590,
+    "sample_count": 28,
+    "updated_at": 1798243481.7336712
   }
 }
