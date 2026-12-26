@@ -522,7 +522,7 @@
   "限定 S.H.Figuartsクレイドールドーパント 仮面ライダーW": {
     "median_price": 3831,
     "sample_count": 2,
-    "updated_at": 1798118585.9887545
+    "updated_at": 1798317034.0533907
   },
   "掌動 仮面ライダー ショッカー アポロガイスト": {
     "median_price": 6000,
@@ -31915,9 +31915,9 @@
     "updated_at": 1798118507.150861
   },
   "S.I.C. VOL.25 オルタナティブ・ゼロ 仮面ライダーリュウガ": {
-    "median_price": 2900,
-    "sample_count": 15,
-    "updated_at": 1797585676.9663851
+    "median_price": 2850,
+    "sample_count": 14,
+    "updated_at": 1798317024.4637601
   },
   "仮面ライダー ワールドコレクタブルフィギュア vol.10 8種": {
     "median_price": null,
@@ -53777,7 +53777,7 @@
   "ワーコレ 仮面ライダー 電波人間タックル KR056": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798215254.6623182
+    "updated_at": 1798317004.6625538
   },
   "S.H.Figuarts ダース・モール スター・ウォーズ エピソード1": {
     "median_price": 9372,
@@ -55503,5 +55503,30 @@
     "median_price": 5621,
     "sample_count": 20,
     "updated_at": 1798314862.552391
+  },
+  "SIC匠魂スペシャル シルバーハカイダー ハカイダーバイク 食玩": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798316997.0785463
+  },
+  "S.I.C.匠魂 SPECIAL ブルーハカイダー ハカイダーバイク": {
+    "median_price": 6780,
+    "sample_count": 13,
+    "updated_at": 1798317011.5153294
+  },
+  "WCFシリーズ 仮面ライダーNEW電王 電王モモタロス テディ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798317017.5483441
+  },
+  "一番くじ ラストワン賞 仮面ライダーゼッツエクスドリーム フィギュア": {
+    "median_price": 12888,
+    "sample_count": 35,
+    "updated_at": 1798317030.2038827
+  },
+  "ロックマン装備 アイルー フィギュア モンスターハンター": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798317039.9001923
   }
 }
