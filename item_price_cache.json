@@ -1825,9 +1825,9 @@
     "updated_at": 1796016284.6815665
   },
   "フィギュア 仮面ライダータイクーン ブジンソード ナッジスパロウ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798209297.3368766
+    "median_price": 5659,
+    "sample_count": 28,
+    "updated_at": 1798310040.741111
   },
   "S.H.フィギュアーツ 仮面ライダーギャレン レッドバランス": {
     "median_price": null,
@@ -27702,7 +27702,7 @@
   "仮面ライダータイガ 仮面ライダー龍騎 ライダー モンスターシリーズ": {
     "median_price": 6316,
     "sample_count": 28,
-    "updated_at": 1798101909.8750954
+    "updated_at": 1798310047.0606866
   },
   "S.H.Figuarts 仮面ライダーメテオ": {
     "median_price": null,
@@ -43530,9 +43530,9 @@
     "updated_at": 1797710621.4519453
   },
   "フィギュアーツ ウルトラマンギンガS ウルトラマンギンガビクトリー": {
-    "median_price": 11800,
-    "sample_count": 31,
-    "updated_at": 1797953882.2475946
+    "median_price": 15500,
+    "sample_count": 33,
+    "updated_at": 1798310068.9768748
   },
   "S.I.C. 匠魂 仮面ライダー ストロンガーフィギュア": {
     "median_price": 1155,
@@ -55468,5 +55468,25 @@
     "median_price": 11699,
     "sample_count": 34,
     "updated_at": 1798307474.0835772
+  },
+  "ウルトラアーツ ベリアル 初版": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798310050.7009473
+  },
+  "12 26 発売 S.H.Figuarts": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798310058.6776652
+  },
+  "SHODO デジモン フィギュア 8体セット": {
+    "median_price": 6973,
+    "sample_count": 24,
+    "updated_at": 1798310064.706491
+  },
+  "フィギュアーツ ウルトラマンゼアス": {
+    "median_price": 16055,
+    "sample_count": 32,
+    "updated_at": 1798310072.8587098
   }
 }
