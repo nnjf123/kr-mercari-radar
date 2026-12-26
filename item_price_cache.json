@@ -1865,9 +1865,9 @@
     "updated_at": 1796016336.3089216
   },
   "フィギュア 仮面ライダーガヴ マスターモード 一番くじ": {
-    "median_price": 5000,
-    "sample_count": 35,
-    "updated_at": 1798166176.146822
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798307446.8633142
   },
   "プラモデル ハセガワ 1 12": {
     "median_price": 4400,
@@ -35597,7 +35597,7 @@
   "鳥人戦隊ジェットマン ブラックコンドル": {
     "median_price": 7370,
     "sample_count": 25,
-    "updated_at": 1798173041.0154424
+    "updated_at": 1798307430.7138448
   },
   "仮面ライダーフィギュアまとめ売り": {
     "median_price": 3200,
@@ -47482,7 +47482,7 @@
   "ポケットヒーローシリーズSD仮面ライダー ライダーマシン5 ③ 品": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797884166.6283522
+    "updated_at": 1798307461.2940042
   },
   "S.H.Figuarts フィギュアーツ 仮面ライダーXギーツ クロスギーツ": {
     "median_price": 18000,
@@ -48652,7 +48652,7 @@
   "装着変身 仮面ライダークウガ ジャンク": {
     "median_price": 2440,
     "sample_count": 12,
-    "updated_at": 1797941061.3615644
+    "updated_at": 1798307425.056023
   },
   "掌動 仮面ライダー新1号 新2号 V3セット": {
     "median_price": 2222,
@@ -53102,7 +53102,7 @@
   "ワンピース ワールドコレクタブルフィギュア クイーン キング4個セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798191245.7185304
+    "updated_at": 1798307418.9664083
   },
   "装動ゼッツAGT4 ロードスリー ロードファイブ ロードシックス": {
     "median_price": 2211,
@@ -55443,5 +55443,30 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798305502.3478792
+  },
+  "WCF ワールドコレクタブルフィギュア 仮面ライダーV3": {
+    "median_price": 2849,
+    "sample_count": 32,
+    "updated_at": 1798307435.2081625
+  },
+  "戦闘妖精雪風 1 144 RAFE": {
+    "median_price": 5350,
+    "sample_count": 2,
+    "updated_at": 1798307440.4448612
+  },
+  "ヴァリアブルアクション KG-7スレイプニール": {
+    "median_price": 16568,
+    "sample_count": 10,
+    "updated_at": 1798307453.3108494
+  },
+  "年末セール 仮面ライダー X S.H.Figuarts": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798307467.367408
+  },
+  "真骨彫 仮面ライダーウィザード フレイムスタイル": {
+    "median_price": 11699,
+    "sample_count": 34,
+    "updated_at": 1798307474.0835772
   }
 }
