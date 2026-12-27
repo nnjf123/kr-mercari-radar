@@ -19350,9 +19350,9 @@
     "updated_at": 1796621296.4421442
   },
   "S.H.Figuarts 仮面ライダー第0号": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798291585.5538223
+    "median_price": 6270,
+    "sample_count": 35,
+    "updated_at": 1798404754.6315491
   },
   "フィギュア S.H.Figuarts 仮面ライダーサイガ 劇場版": {
     "median_price": 18025,
@@ -45567,7 +45567,7 @@
   "ミニ四駆 ガンブラスターXTO ウマ娘サトノダイヤモンドモデル 自作デザイン": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797782065.5421803
+    "updated_at": 1798404748.337467
   },
   "WACKY WOBBLER INVASION OF": {
     "median_price": null,
@@ -57523,5 +57523,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798402577.5334446
+  },
+  "S.I.C. 仮面ライダーゼクロス フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798404758.664211
   }
 }
