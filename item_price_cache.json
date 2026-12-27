@@ -3762,7 +3762,7 @@
   "仮面ライダー フィギュア モーションリヴァイヴ 第1弾": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1798212081.7591536
+    "updated_at": 1798400455.1203325
   },
   "SO-DO CHRONICLE 層動 仮面ライダーオーズ": {
     "median_price": 2860,
@@ -12225,9 +12225,9 @@
     "updated_at": 1796410090.6175773
   },
   "食玩 トレーディングフィギュア 全6種セット HDM創絶": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798281331.7289755
+    "median_price": 8428,
+    "sample_count": 12,
+    "updated_at": 1798400462.8548813
   },
   "真骨彫 クウガ マイティフォーム ディケイドVer.": {
     "median_price": 9000,
@@ -57498,5 +57498,15 @@
     "median_price": 6666,
     "sample_count": 7,
     "updated_at": 1798398217.3327491
+  },
+  "ハンギョドン パグ ぬいぐるみ マスコット": {
+    "median_price": 1777,
+    "sample_count": 4,
+    "updated_at": 1798400449.4492671
+  },
+  "LBX カスタムウエポン 007 ビームガーター": {
+    "median_price": 9750,
+    "sample_count": 18,
+    "updated_at": 1798400459.1929839
   }
 }
