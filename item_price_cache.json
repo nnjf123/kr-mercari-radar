@@ -9750,9 +9750,9 @@
     "updated_at": 1796468260.0345893
   },
   "S.H.フィギュアーツ ブロッケンJr. フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1796339856.6276834
+    "median_price": 8990,
+    "sample_count": 13,
+    "updated_at": 1798329719.4664278
   },
   "ホビージャパン S.I.C. HERO SAGA": {
     "median_price": 2860,
@@ -10315,9 +10315,9 @@
     "updated_at": 1797582081.8900142
   },
   "装動マイスEGZ1 仮面ライダーダット": {
-    "median_price": 2671,
+    "median_price": 1999,
     "sample_count": 34,
-    "updated_at": 1797734103.387142
+    "updated_at": 1798329673.8200874
   },
   "フィギュア 仮面ライダー電王 ソードフォーム 通常カラー": {
     "median_price": 2175,
@@ -12040,9 +12040,9 @@
     "updated_at": 1796402921.9975753
   },
   "S.I.C. GREEED UVA ウヴァ": {
-    "median_price": 8400,
-    "sample_count": 4,
-    "updated_at": 1796577723.9974298
+    "median_price": null,
+    "sample_count": 1,
+    "updated_at": 1798329724.7882211
   },
   "SSSS.GRIDMAN モデロイド グリッドマン フルパワーグリッドナイト": {
     "median_price": 9910,
@@ -18882,7 +18882,7 @@
   "プラモデル Number57 アーマードパペット柚衣": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797647280.0323663
+    "updated_at": 1798329662.0627973
   },
   "一番くじ 仮面ライダー 50th E賞": {
     "median_price": 2700,
@@ -19932,7 +19932,7 @@
   "装動 仮面ライダーディケイドコンプリートフォーム21 ゲンム無双ゲーマー": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796642346.081836
+    "updated_at": 1798329705.1673455
   },
   "S.H.Figuarts 仮面ライダードライブ ゴルドドライブ": {
     "median_price": 4410,
@@ -28360,9 +28360,9 @@
     "updated_at": 1797506301.0592375
   },
   "S.H.Figuarts仮面ライダーアギト 3体セット": {
-    "median_price": 10000,
-    "sample_count": 5,
-    "updated_at": 1797114679.0901277
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798329713.0686178
   },
   "S.H.Figuarts 伝説のスーパーサイヤ人 孫悟空 ゲンキダマツリ": {
     "median_price": 12499,
@@ -44800,9 +44800,9 @@
     "updated_at": 1797758627.4923353
   },
   "仮面ライダーG3 S.H.Figuarts EX ガードチェイサー": {
-    "median_price": 8733,
-    "sample_count": 4,
-    "updated_at": 1797996150.5707493
+    "median_price": 6666,
+    "sample_count": 5,
+    "updated_at": 1798329729.236146
   },
   "ワンピース ワーコレ PREMIUM ルフィ": {
     "median_price": 9555,
@@ -52502,7 +52502,7 @@
   "ミニカー アルティメットソリッド サイクロン1号 Ver.THE": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798166044.395914
+    "updated_at": 1798329684.5496528
   },
   "RAH450サイズ仮面ライダー旧2号着せ替えスーツ": {
     "median_price": null,
@@ -55628,5 +55628,25 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798327821.3966227
+  },
+  "コンバージ仮面ライダー まとめ売り": {
+    "median_price": 2683,
+    "sample_count": 32,
+    "updated_at": 1798329668.2692385
+  },
+  "装動 仮面ライダーエグゼイド ムテキゲーマー SO-DO": {
+    "median_price": 1500,
+    "sample_count": 5,
+    "updated_at": 1798329678.554041
+  },
+  "仮面ライダー ワールドコレクタブルフィギュア アマゾン ワーコレ": {
+    "median_price": 2899,
+    "sample_count": 33,
+    "updated_at": 1798329690.9051208
+  },
+  "エヴァンゲリオンQ版補完計画 超可動組み立てデフォルメキット8号機": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798329697.2589617
   }
 }
