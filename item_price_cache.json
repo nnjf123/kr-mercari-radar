@@ -5465,9 +5465,9 @@
     "updated_at": 1796127046.5537052
   },
   "S.H.Figuarts 仮面ライダーガヴ ポッピングミフォーム": {
-    "median_price": 12500,
-    "sample_count": 33,
-    "updated_at": 1797974626.4406722
+    "median_price": 11500,
+    "sample_count": 34,
+    "updated_at": 1798395499.8595233
   },
   "装動 仮面ライダーマオウ ダット ゼッツ": {
     "median_price": 6666,
@@ -9557,7 +9557,7 @@
   "プラモデル Figure-rise Standard 仮面ライダー電王": {
     "median_price": 6819,
     "sample_count": 33,
-    "updated_at": 1798271208.4807289
+    "updated_at": 1798395509.6648834
   },
   "S.H.フィギュアーツ 仮面ライダークローズ 平成ジェネレーションズ": {
     "median_price": null,
@@ -57443,5 +57443,40 @@
     "median_price": 9975,
     "sample_count": 35,
     "updated_at": 1798393609.016442
+  },
+  "装動 仮面ライダーガッチャード エックスレックス ユーフォーエックス": {
+    "median_price": 2199,
+    "sample_count": 27,
+    "updated_at": 1798395470.2570064
+  },
+  "装動 仮面ライダーガッチャード アイアンガッチャード プラチナガッチャード": {
+    "median_price": 3100,
+    "sample_count": 17,
+    "updated_at": 1798395474.412704
+  },
+  "ガンダムコレクション Vol.8 ジオン系 9体セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798395480.9838076
+  },
+  "S.I.C.極魂 仮面ライダーアギト ストームフォーム フィギュア": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798395487.2544315
+  },
+  "装動 仮面ライダーガッチャード マジェード ヴァルバラド": {
+    "median_price": 3300,
+    "sample_count": 27,
+    "updated_at": 1798395493.785158
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツC賞ゼッツエクスドリームH賞3種": {
+    "median_price": 11989,
+    "sample_count": 4,
+    "updated_at": 1798395504.3732007
+  },
+  "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ A賞B賞F賞G賞H賞": {
+    "median_price": 14000,
+    "sample_count": 13,
+    "updated_at": 1798395516.2622335
   }
 }
