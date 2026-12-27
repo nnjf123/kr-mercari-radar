@@ -10355,9 +10355,9 @@
     "updated_at": 1797941052.5201902
   },
   "S.I.C. 仮面ライダー ANOTHER RX": {
-    "median_price": 3750,
-    "sample_count": 4,
-    "updated_at": 1796364047.1550868
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798398196.5835156
   },
   "ドラゴンボールカプセル ラディッツの強さ": {
     "median_price": 3185,
@@ -32575,9 +32575,9 @@
     "updated_at": 1797840103.2693467
   },
   "フィギュア ライダーマン 仮面ライダーV3 仮面ライダーシリーズ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798281217.2624288
+    "median_price": 3150,
+    "sample_count": 24,
+    "updated_at": 1798398211.7144723
   },
   "装動 仮面ライダーマイス ドラゴンライジング 2種セット": {
     "median_price": null,
@@ -47996,8 +47996,8 @@
   },
   "アルティメットソリッド 仮面ライダーTHE FIRST サイクロン1号Ver.THE": {
     "median_price": 5500,
-    "sample_count": 10,
-    "updated_at": 1798035439.5649598
+    "sample_count": 24,
+    "updated_at": 1798398221.3472688
   },
   "ファイティングコレクション巨人の星タイガーマスク他フィギュアおまとめ17体セット": {
     "median_price": null,
@@ -52167,7 +52167,7 @@
   "装着変身2 仮面ライダーG3 GD-31 2001年発売品": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1798143192.1661444
+    "updated_at": 1798398189.9840257
   },
   "装動 仮面ライダーマイス ドラゴンライジング 仮面ライダーマオウ": {
     "median_price": 5999,
@@ -53107,7 +53107,7 @@
   "装動ゼッツAGT4 ロードスリー ロードファイブ ロードシックス": {
     "median_price": 2211,
     "sample_count": 34,
-    "updated_at": 1798191252.9124398
+    "updated_at": 1798398176.9815207
   },
   "装動ゼッツAGT4 仮面ライダードォーン": {
     "median_price": 2299,
@@ -57478,5 +57478,25 @@
     "median_price": 14000,
     "sample_count": 13,
     "updated_at": 1798395516.2622335
+  },
+  "仮面ライダー龍騎 一番くじ C賞 仮面ライダーオーディン": {
+    "median_price": 2800,
+    "sample_count": 7,
+    "updated_at": 1798398183.63051
+  },
+  "仮面ライダー龍騎 一番くじ B賞 仮面ライダーゾルダ": {
+    "median_price": 3599,
+    "sample_count": 5,
+    "updated_at": 1798398202.9126585
+  },
+  "仮面ライダー龍騎 一番くじ C賞 仮面ライダーガイ": {
+    "median_price": 6000,
+    "sample_count": 7,
+    "updated_at": 1798398207.9009185
+  },
+  "仮面ライダー龍騎 一番くじB賞 仮面ライダーリュウガ": {
+    "median_price": 6666,
+    "sample_count": 7,
+    "updated_at": 1798398217.3327491
   }
 }
