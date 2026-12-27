@@ -9522,7 +9522,7 @@
   "S.I.C. 仮面ライダーファイズ VOL.28": {
     "median_price": 4000,
     "sample_count": 35,
-    "updated_at": 1796333046.592799
+    "updated_at": 1798332595.7213736
   },
   "S.I.C. LIMITED 仮面ライダークウガ RISING": {
     "median_price": 5991,
@@ -33692,7 +33692,7 @@
   "装動 仮面ライダーマイス EGZ2 仮面ライダージャオ": {
     "median_price": 3576,
     "sample_count": 31,
-    "updated_at": 1798002372.945815
+    "updated_at": 1798332572.0412254
   },
   "装動仮面ライダーマイスEGS2 11.12 マイスドラゴンライジング": {
     "median_price": 2860,
@@ -37935,9 +37935,9 @@
     "updated_at": 1797487435.9213803
   },
   "S.H.Figuarts 真骨彫製法 仮面ライダー1号 桜島Ver.": {
-    "median_price": 7999,
+    "median_price": 7800,
     "sample_count": 35,
-    "updated_at": 1798129264.5018318
+    "updated_at": 1798332613.056753
   },
   "仮面ライダー龍騎 S.H.Figuarts 仮面ライダー王蛇": {
     "median_price": 15000,
@@ -44462,7 +44462,7 @@
   "バットマン mpc 1 25": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797750585.830542
+    "updated_at": 1798332625.9616823
   },
   "仮面ライダークウガ デフォルメフィギュア": {
     "median_price": 2625,
@@ -45005,9 +45005,9 @@
     "updated_at": 1797765522.9193416
   },
   "S.H.Figuarts サイクロン号": {
-    "median_price": 10780,
-    "sample_count": 35,
-    "updated_at": 1798188204.2303548
+    "median_price": 10505,
+    "sample_count": 34,
+    "updated_at": 1798332602.4064684
   },
   "一番くじ 仮面ライダー デフォルメクス 最強フォーム9体セット": {
     "median_price": null,
@@ -47832,7 +47832,7 @@
   "リンクトラベラーズ マチュ ニャアンセット マチュコーディネートセット": {
     "median_price": 9490,
     "sample_count": 12,
-    "updated_at": 1797910707.7808478
+    "updated_at": 1798332640.1047933
   },
   "S.H.Figuarts 不死の ゾッド": {
     "median_price": 16899,
@@ -51400,9 +51400,9 @@
     "updated_at": 1798101969.9590592
   },
   "真骨彫 ウルトラマンダイナ": {
-    "median_price": 8934,
-    "sample_count": 30,
-    "updated_at": 1798101997.5694017
+    "median_price": 8888,
+    "sample_count": 31,
+    "updated_at": 1798332619.409119
   },
   "フィギュア S.H.Figuarts 仮面ライダーセイバー 仮面ライダーバスター": {
     "median_price": 7009,
@@ -55648,5 +55648,35 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798329697.2589617
+  },
+  "SHODO X 仮面ライダー5 仮面ライダーBLACK": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798332576.701987
+  },
+  "仮面ライダー ライダーマスクコレクション 4体セット マスコレ": {
+    "median_price": 4400,
+    "sample_count": 23,
+    "updated_at": 1798332582.773059
+  },
+  "仮面ライダー マスクコレクション 4体セット マスコレ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798332589.281061
+  },
+  "値下げ交渉可一番くじ仮面ライダーゼッツエクスドリーム C賞フィギュア E賞 4点": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798332606.3331938
+  },
+  "仮面ライダークウガアメイジングマイティ 10th Anniversary Ver": {
+    "median_price": 17250,
+    "sample_count": 4,
+    "updated_at": 1798332633.4883444
+  },
+  "S.I.C 仮面ライダーイクサ ダークキバ 仮面ライダーキバ": {
+    "median_price": 10000,
+    "sample_count": 35,
+    "updated_at": 1798332646.5866473
   }
 }
