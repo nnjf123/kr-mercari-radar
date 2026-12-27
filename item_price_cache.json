@@ -1570,9 +1570,9 @@
     "updated_at": 1798271143.002017
   },
   "フィギュア 仮面ライダーマイス 一番くじ 仮面ライダーマイス": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798261587.3860478
+    "median_price": 5114,
+    "sample_count": 34,
+    "updated_at": 1798391151.9016836
   },
   "①S.I.C. 仮面ライダー幽汽 品": {
     "median_price": null,
@@ -4312,7 +4312,7 @@
   "S.H.Figuarts 仮面ライダーデモンズ スパイダーゲノム": {
     "median_price": 4500,
     "sample_count": 35,
-    "updated_at": 1798197337.069101
+    "updated_at": 1798391157.7688673
   },
   "S.H.Figuarts 仮面ライダーレーザーターボ バイクゲーマーレベル0": {
     "median_price": 4892,
@@ -32945,9 +32945,9 @@
     "updated_at": 1797233805.7543766
   },
   "装動 仮面ライダーケイ 2種セット 仮面ライダーマイス": {
-    "median_price": 11999,
-    "sample_count": 16,
-    "updated_at": 1797736994.3745027
+    "median_price": 11750,
+    "sample_count": 20,
+    "updated_at": 1798391136.1432903
   },
   "装動 仮面ライダー ムトン AB2種セット": {
     "median_price": null,
@@ -50466,8 +50466,8 @@
   },
   "装動 仮面ライダーマイス EGZ2 4種セット": {
     "median_price": 11999,
-    "sample_count": 15,
-    "updated_at": 1798041879.0746577
+    "sample_count": 17,
+    "updated_at": 1798391145.5442863
   },
   "フィギュア S.H.Figuarts 仮面ライダーX 仮面ライダーX": {
     "median_price": 12914,
@@ -57413,5 +57413,15 @@
     "median_price": 11750,
     "sample_count": 2,
     "updated_at": 1798388603.8006337
+  },
+  "S.H.Figuarts ウルトラマンゼット アルファエッジ special": {
+    "median_price": 4646,
+    "sample_count": 31,
+    "updated_at": 1798391141.7399027
+  },
+  "S.H.Figuarts S.H.フィギュアーツ フルパワーフリーザ": {
+    "median_price": 15500,
+    "sample_count": 16,
+    "updated_at": 1798391162.3178458
   }
 }
