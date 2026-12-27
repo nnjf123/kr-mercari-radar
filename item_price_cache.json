@@ -52157,7 +52157,7 @@
   "S.H.Figuarts 仮面ライダー鎧武 フィギュア 4体セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798137774.4732738
+    "updated_at": 1798409079.2316747
   },
   "仮面ライダー555": {
     "median_price": 11600,
@@ -57528,5 +57528,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798404758.664211
+  },
+  "S.H.Figuarts 仮面ライダーエグゼイド ダブルアクションゲーマー": {
+    "median_price": 9999,
+    "sample_count": 30,
+    "updated_at": 1798409075.0663388
   }
 }
