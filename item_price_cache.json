@@ -2135,9 +2135,9 @@
     "updated_at": 1797782039.244281
   },
   "食玩 トレーディングフィギュア 仮面ライダーカブト ハイパーフォーム": {
-    "median_price": 1478,
-    "sample_count": 22,
-    "updated_at": 1797438981.7419333
+    "median_price": 1305,
+    "sample_count": 5,
+    "updated_at": 1798490143.6968582
   },
   "CONVERGE KAMEN RIDER オルタナティブ・ゼロ": {
     "median_price": 1852,
@@ -3315,9 +3315,9 @@
     "updated_at": 1798468730.542626
   },
   "SHODO 掌動 仮面ライダークウガ マイティフォーム": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798283173.9552953
+    "median_price": 4500,
+    "sample_count": 25,
+    "updated_at": 1798490137.9475183
   },
   "SHODO-O 仮面ライダー6 全6種セット": {
     "median_price": null,
@@ -19165,9 +19165,9 @@
     "updated_at": 1796616385.466438
   },
   "食玩 トレーディングフィギュア 仮面ライダーオーズ プトティラコンボ": {
-    "median_price": 1609,
-    "sample_count": 13,
-    "updated_at": 1798044551.8183975
+    "median_price": 1878,
+    "sample_count": 5,
+    "updated_at": 1798490175.379413
   },
   "フィギュア S.H.Figuarts 仮面ライダーセイバー ブレイブドラゴン": {
     "median_price": 5170,
@@ -20307,7 +20307,7 @@
   "食玩 トレーディングフィギュア 3.仮面ライダーカブト CONVERGE": {
     "median_price": 1533,
     "sample_count": 5,
-    "updated_at": 1798158269.2554893
+    "updated_at": 1798490152.4871035
   },
   "S.H.フィギュアーツ グランダイン": {
     "median_price": null,
@@ -41630,9 +41630,9 @@
     "updated_at": 1798336620.322366
   },
   "S.H.Figuarts ゴールデンライアン 劇場版 TIGER": {
-    "median_price": 2321,
-    "sample_count": 14,
-    "updated_at": 1797647333.6015913
+    "median_price": 2333,
+    "sample_count": 13,
+    "updated_at": 1798490158.9602742
   },
   "仮面ライダーゼッツ イナズマプラズマ 交換対応品": {
     "median_price": 5222,
@@ -50635,9 +50635,9 @@
     "updated_at": 1798058469.183159
   },
   "一番くじ S.H.Figuarts 仮面ライダー滅 クリアパープルver": {
-    "median_price": 3817,
-    "sample_count": 22,
-    "updated_at": 1798058475.8992803
+    "median_price": 3914,
+    "sample_count": 23,
+    "updated_at": 1798490169.6734397
   },
   "おまけ付き S.H.Figuarts キン肉マン アシュラマン": {
     "median_price": null,
@@ -52945,9 +52945,9 @@
     "updated_at": 1798358680.9931595
   },
   "仮面ライダーカブト フィギュア 2体セット": {
-    "median_price": 3250,
-    "sample_count": 24,
-    "updated_at": 1798377488.8845341
+    "median_price": 3100,
+    "sample_count": 25,
+    "updated_at": 1798490147.5817797
   },
   "フィギュア RAH220 仮面ライダー新2号 仮面ライダー": {
     "median_price": 4785,
@@ -59043,5 +59043,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798487982.7325027
+  },
+  "タミヤ ミニ四駆 レイザーバック クリヤーバイオレットスペシャル": {
+    "median_price": 4299,
+    "sample_count": 34,
+    "updated_at": 1798490164.9594524
   }
 }
