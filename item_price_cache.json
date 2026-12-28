@@ -33725,9 +33725,9 @@
     "updated_at": 1797285626.7098994
   },
   "9体セット ウルトラマン コンバージモーション フィギュア": {
-    "median_price": 5460,
-    "sample_count": 6,
-    "updated_at": 1797979936.034754
+    "median_price": 6120,
+    "sample_count": 7,
+    "updated_at": 1798495901.6462638
   },
   "仮面ライダーマウス 新1号 2 000個シリアルナンバー入り": {
     "median_price": null,
@@ -45695,9 +45695,9 @@
     "updated_at": 1797944404.1914194
   },
   "B賞仮面ライダーマイス 一番くじ": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797805675.528867
+    "median_price": 5200,
+    "sample_count": 35,
+    "updated_at": 1798495895.181729
   },
   "爆太郎戦隊ドンブラザーズ ドンモモタロウ アクションヒーロー02": {
     "median_price": null,
@@ -57457,7 +57457,7 @@
   "ガンダムコレクション Vol.8 ジオン系 9体セット": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798395480.9838076
+    "updated_at": 1798495882.6739635
   },
   "S.I.C.極魂 仮面ライダーアギト ストームフォーム フィギュア": {
     "median_price": null,
@@ -59068,5 +59068,20 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798493063.8336632
+  },
+  "ROBOT魂 ブレイズ・イレブン": {
+    "median_price": 8683,
+    "sample_count": 2,
+    "updated_at": 1798495890.8964653
+  },
+  "S.H.Figuarts アイアンマン マーク6 ブラックVer.": {
+    "median_price": 5799,
+    "sample_count": 8,
+    "updated_at": 1798495906.1386971
+  },
+  "真骨彫 仮面ライダークウガ 超古代戦士": {
+    "median_price": 21087,
+    "sample_count": 31,
+    "updated_at": 1798495912.8897066
   }
 }
