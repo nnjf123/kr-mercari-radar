@@ -1570,9 +1570,9 @@
     "updated_at": 1798271143.002017
   },
   "フィギュア 仮面ライダーマイス 一番くじ 仮面ライダーマイス": {
-    "median_price": 5114,
+    "median_price": 5940,
     "sample_count": 34,
-    "updated_at": 1798391151.9016836
+    "updated_at": 1798481546.0525045
   },
   "①S.I.C. 仮面ライダー幽汽 品": {
     "median_price": null,
@@ -3807,7 +3807,7 @@
   "フィギュア ミラーモンスターズ01 装着変身EX 仮面ライダー龍騎": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798366437.366734
+    "updated_at": 1798481554.65693
   },
   "RX-NEMESIS リアルヘッド realhead 真頭玩具": {
     "median_price": null,
@@ -5065,9 +5065,9 @@
     "updated_at": 1796109361.362302
   },
   "装着変身 仮面ライダーブレイド GD-65": {
-    "median_price": 2480,
-    "sample_count": 7,
-    "updated_at": 1798348888.6998024
+    "median_price": 2613,
+    "sample_count": 16,
+    "updated_at": 1798481519.854265
   },
   "S1184 魂ウェブ限定 S.H.フィギュアーツ 仮面ライダーファイズ": {
     "median_price": null,
@@ -7132,7 +7132,7 @@
   "DG 仮面ライダー3 フィギュア 4体まとめ売りデジタルグレード": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798179838.4786503
+    "updated_at": 1798481526.7052946
   },
   "一番くじ 仮面ライダー ワールドコレクタブルフィギュア W": {
     "median_price": null,
@@ -13550,9 +13550,9 @@
     "updated_at": 1797004745.8946614
   },
   "在庫僅少 仮面ライダーゼッツ エクスドリーム ジオラママグネット": {
-    "median_price": 4300,
-    "sample_count": 20,
-    "updated_at": 1798371416.8581421
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798481533.0214229
   },
   "仮面ライダーローグ 一番くじ BLISTERED デフォルメクス": {
     "median_price": null,
@@ -38510,9 +38510,9 @@
     "updated_at": 1798339510.403717
   },
   "仮面ライダー ブレイド ブレイラウザー": {
-    "median_price": 5000,
-    "sample_count": 9,
-    "updated_at": 1797665818.5852776
+    "median_price": 5200,
+    "sample_count": 11,
+    "updated_at": 1798481516.0858438
   },
   "一番くじ 仮面ライダーゼロツー イズver. フィギュア": {
     "median_price": null,
@@ -44250,9 +44250,9 @@
     "updated_at": 1797742756.5195296
   },
   "フィギュア S.H.Figuarts 仮面ライダークウガ タイタンフォーム": {
-    "median_price": 14949,
-    "sample_count": 12,
-    "updated_at": 1798281363.1764417
+    "median_price": 14888,
+    "sample_count": 15,
+    "updated_at": 1798481560.9081984
   },
   "仮面ライダーオーズ プトティラコンボ 最強フォーム デフォルメフィギュア": {
     "median_price": 1705,
@@ -47180,9 +47180,9 @@
     "updated_at": 1798287764.6744356
   },
   "EVERYBODY KAMEN RIDER 仮面ライダーゼロワン": {
-    "median_price": 4777,
-    "sample_count": 13,
-    "updated_at": 1798179885.428123
+    "median_price": 4000,
+    "sample_count": 9,
+    "updated_at": 1798481539.9356892
   },
   "EVERYBODY KAMEN RIDER 仮面ライダーエグゼイド": {
     "median_price": 4777,
@@ -58998,5 +58998,10 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798478559.2087173
+  },
+  "仮面ライダーイクサ 真骨彫製法": {
+    "median_price": 10000,
+    "sample_count": 31,
+    "updated_at": 1798481550.4761965
   }
 }
