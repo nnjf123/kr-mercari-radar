@@ -890,9 +890,9 @@
     "updated_at": 1798202896.8923151
   },
   "S.H.Figuarts 仮面ライダーギーツIX": {
-    "median_price": 16943,
-    "sample_count": 32,
-    "updated_at": 1798339746.9297924
+    "median_price": 16800,
+    "sample_count": 31,
+    "updated_at": 1798478575.7265038
   },
   "装動 仮面ライダーガヴ ベイク ビターガヴ": {
     "median_price": null,
@@ -12715,9 +12715,9 @@
     "updated_at": 1796998851.3778872
   },
   "1993忍者戦隊カクレンジャー ニンジャブラック フィギュア": {
-    "median_price": 2200,
-    "sample_count": 5,
-    "updated_at": 1797368247.5390196
+    "median_price": 2099,
+    "sample_count": 2,
+    "updated_at": 1798478523.177878
   },
   "仮面ライダー デフォルメフィギュア 12体セット 一番くじ": {
     "median_price": null,
@@ -27420,9 +27420,9 @@
     "updated_at": 1797550628.6045716
   },
   "一番くじ 仮面ライダーガヴ ラストワン賞 フィギュア": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797777015.1592424
+    "median_price": 6090,
+    "sample_count": 34,
+    "updated_at": 1798478540.0632582
   },
   "フィギュア S.H.Figuarts ヴァルゴ・ゾディアーツ 仮面ライダーフォーゼ": {
     "median_price": 4442,
@@ -27677,7 +27677,7 @@
   "SHODO-X バトルホッパー 仮面ライダー バイク": {
     "median_price": 1861,
     "sample_count": 2,
-    "updated_at": 1798371457.3421113
+    "updated_at": 1798478527.485736
   },
   "S.H.Figuarts 仮面ライダーキバ 仮面ライダーダークキバ": {
     "median_price": 15300,
@@ -43430,9 +43430,9 @@
     "updated_at": 1798386612.0973556
   },
   "S.H.Figuarts ウルトラマンダイナ フラッシュタイプ": {
-    "median_price": 8943,
+    "median_price": 8844,
     "sample_count": 34,
-    "updated_at": 1797696288.468654
+    "updated_at": 1798478571.3512466
   },
   "掌動 仮面ライダーVS3 一つ目タイタン shodo": {
     "median_price": null,
@@ -52215,9 +52215,9 @@
     "updated_at": 1798458083.8918402
   },
   "s.h.figuarts ギャバン・インフィニティ": {
-    "median_price": 5759,
+    "median_price": 5844,
     "sample_count": 34,
-    "updated_at": 1798150465.0628405
+    "updated_at": 1798478552.3973923
   },
   "VT250 プラモデル 族車プラモデル 俺のマシン": {
     "median_price": null,
@@ -55475,9 +55475,9 @@
     "updated_at": 1798310050.7009473
   },
   "12 26 発売 S.H.Figuarts": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1798310058.6776652
+    "median_price": 9170,
+    "sample_count": 21,
+    "updated_at": 1798478565.5808935
   },
   "SHODO デジモン フィギュア 8体セット": {
     "median_price": 6973,
@@ -58983,5 +58983,20 @@
     "median_price": 14870,
     "sample_count": 34,
     "updated_at": 1798475352.7559526
+  },
+  "S.H.フィギュアーツ カラスアマゾン 仮面ライダーアマゾンズ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798478533.2198367
+  },
+  "S.H.Figuarts 仮面ライダーマッハ 平成ジェネレーションズエディション": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798478545.946563
+  },
+  "アリイ スペースコンボイ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798478559.2087173
   }
 }
