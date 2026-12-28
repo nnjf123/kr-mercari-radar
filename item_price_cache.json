@@ -41962,7 +41962,7 @@
   "ジョジョ スーパーストラップコレクション 初版 まとめ売り": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797947959.8962438
+    "updated_at": 1798487969.19653
   },
   "SHフィギュアーツ 真骨彫製法 仮面ライダークウガタイタンフォーム": {
     "median_price": null,
@@ -47647,7 +47647,7 @@
   "S.H.Figuarts 仮面ライダーV3 仮面ライダーV3 THE": {
     "median_price": 4840,
     "sample_count": 35,
-    "updated_at": 1797903976.0882986
+    "updated_at": 1798487961.6890674
   },
   "S.H.Figuarts ウイングマン ウイングマン": {
     "median_price": 9650,
@@ -59018,5 +59018,30 @@
     "median_price": null,
     "sample_count": 0,
     "updated_at": 1798484734.3716896
+  },
+  "arasik様 リクエスト 2点 まとめ商品": {
+    "median_price": 4798,
+    "sample_count": 7,
+    "updated_at": 1798487947.5430062
+  },
+  "装動 マイス EGZ2 仮面ライダーマイス": {
+    "median_price": 2444,
+    "sample_count": 34,
+    "updated_at": 1798487951.9008465
+  },
+  "S.H.Figuarts 仮面ライダーレンゲル": {
+    "median_price": 5500,
+    "sample_count": 34,
+    "updated_at": 1798487956.8658528
+  },
+  "まとめ売り S.H.Figuarts 仮面ライダーウィザード ドラゴン4種セット": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798487975.8269448
+  },
+  "ポピー 科学戦隊ガッチャマン ミミズクの竜 タツノコプロ": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798487982.7325027
   }
 }
