@@ -827,7 +827,7 @@
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツC賞 ゼッツエクスドリーム": {
     "median_price": 4000,
     "sample_count": 35,
-    "updated_at": 1798371383.9726133
+    "updated_at": 1798501095.9814484
   },
   "一番くじ 仮面ライダーマイス B賞 フィギュア": {
     "median_price": 5399,
@@ -1190,9 +1190,9 @@
     "updated_at": 1798460650.4808598
   },
   "フィギュア S.I.C. 仮面ライダー スカイライダー": {
-    "median_price": null,
-    "sample_count": 0,
-    "updated_at": 1797950893.325114
+    "median_price": 6173,
+    "sample_count": 19,
+    "updated_at": 1798501088.1356642
   },
   "一番くじ 仮面ライダーマイス 仮面ライダーゼッツ マイス": {
     "median_price": 3111,
@@ -2447,7 +2447,7 @@
   "プラモデル Figure-rise Standard 仮面ライダーBLACK": {
     "median_price": 4600,
     "sample_count": 33,
-    "updated_at": 1798380285.532949
+    "updated_at": 1798501074.7814786
   },
   "仮面ライダー電王 ウイングフォーム 装着変身 超合金GE-29": {
     "median_price": null,
@@ -6217,7 +6217,7 @@
   "タミヤ GSX1300R 製作品": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1796163938.1531231
+    "updated_at": 1798501142.8069017
   },
   "DD 様 リクエスト 6点": {
     "median_price": 4150,
@@ -8440,9 +8440,9 @@
     "updated_at": 1796368366.7705886
   },
   "S.H.Figuarts 仮面ライダーゲイザー": {
-    "median_price": 7499,
-    "sample_count": 33,
-    "updated_at": 1796537004.7309031
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798501119.726055
   },
   "ガンダムヴァサーゴ ガンダムヴァサーゴチェストブレイク 2体セット": {
     "median_price": null,
@@ -10475,9 +10475,9 @@
     "updated_at": 1796364276.4315422
   },
   "怪獣 キングギドラ フィギュア ゴジラ": {
-    "median_price": 4200,
-    "sample_count": 27,
-    "updated_at": 1798068862.2862732
+    "median_price": 3999,
+    "sample_count": 32,
+    "updated_at": 1798501112.0130713
   },
   "装動 仮面ライダーゼッツ ハートオブインパクト 9": {
     "median_price": null,
@@ -12517,7 +12517,7 @@
   "装動 仮面ライダーブレイズ タテガミ氷獣戦記 2箱セット": {
     "median_price": null,
     "sample_count": 1,
-    "updated_at": 1797853010.774754
+    "updated_at": 1798501060.0366294
   },
   "仮面ライダーコンバージ オートバジン": {
     "median_price": 1790,
@@ -18740,9 +18740,9 @@
     "updated_at": 1796600631.6758385
   },
   "スピンアックス ミニ四駆 爆走兄弟レッツ ゴー": {
-    "median_price": 2050,
-    "sample_count": 25,
-    "updated_at": 1798068858.751798
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798501105.4523315
   },
   "ベイブレード ドラグーンF ファントム 青龍": {
     "median_price": 7080,
@@ -21117,7 +21117,7 @@
   "ドックタグ ストリートファイター キーホルダー 平成初期": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1797808429.442105
+    "updated_at": 1798501136.270525
   },
   "S.H.Figuarts ブラックサン BLACK SUN": {
     "median_price": null,
@@ -33692,7 +33692,7 @@
   "装動 仮面ライダーマイス EGZ2 仮面ライダージャオ": {
     "median_price": 3576,
     "sample_count": 31,
-    "updated_at": 1798332572.0412254
+    "updated_at": 1798501068.6839235
   },
   "装動仮面ライダーマイスEGS2 11.12 マイスドラゴンライジング": {
     "median_price": 2860,
@@ -50070,9 +50070,9 @@
     "updated_at": 1798368633.682722
   },
   "SO-DO CHRONICLE 仮面ライダーファイズ アクセルフォーム": {
-    "median_price": 3080,
-    "sample_count": 29,
-    "updated_at": 1798025422.5689342
+    "median_price": 3539,
+    "sample_count": 28,
+    "updated_at": 1798501081.9238207
   },
   "仮面ライダーマスクコレクション ライダーマスコレ ライダーマン": {
     "median_price": 1650,
@@ -52562,7 +52562,7 @@
   "本日まで RAH220 本郷猛": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798166214.5234902
+    "updated_at": 1798501149.1499445
   },
   "仮面ライダー電王 S.I.C. まとめ売り フィギュア": {
     "median_price": null,
@@ -59108,5 +59108,15 @@
     "median_price": 9047,
     "sample_count": 4,
     "updated_at": 1798498659.4605498
+  },
+  "RGエヴァンゲリオン正規実用型8号機α 完成品 商品同時300円値引": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798501126.2188745
+  },
+  "S.H.Figuarts ウルトラマンコスモス 開封品 入手困難": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798501155.8292916
   }
 }
