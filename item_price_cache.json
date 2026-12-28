@@ -54180,9 +54180,9 @@
     "updated_at": 1798253131.0835793
   },
   "S.H.Figuarts 仮面ライダーデュランダル": {
-    "median_price": 10800,
+    "median_price": 10400,
     "sample_count": 29,
-    "updated_at": 1798253136.7846224
+    "updated_at": 1798493059.5452178
   },
   "S.H.Figuarts 仮面ライダーサイガ": {
     "median_price": 18399,
@@ -59048,5 +59048,25 @@
     "median_price": 4299,
     "sample_count": 34,
     "updated_at": 1798490164.9594524
+  },
+  "イグザイン iXiNE 大河原邦男オリジナルデザイン": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798493040.658984
+  },
+  "ユニバーサル センチュリーセット 限定 ガンダムMk-Ⅱ": {
+    "median_price": 3900,
+    "sample_count": 5,
+    "updated_at": 1798493047.0332227
+  },
+  "ケーキングフォーム・ホイップ兵 2": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798493053.3389187
+  },
+  "付 shフィギュアーツ 仮面ライダーヴァレン チョコドンフォーム": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798493063.8336632
   }
 }
