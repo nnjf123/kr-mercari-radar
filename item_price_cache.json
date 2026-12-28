@@ -15837,7 +15837,7 @@
   "レインボー造型企画 RMW 1 5スケール": {
     "median_price": null,
     "sample_count": 0,
-    "updated_at": 1798384153.6502383
+    "updated_at": 1798484727.5737362
   },
   "真骨彫 シンケンレッド": {
     "median_price": 18500,
@@ -41325,9 +41325,9 @@
     "updated_at": 1797616118.7608554
   },
   "レゴ LEGO Bionicle バイオニクル": {
-    "median_price": 4000,
-    "sample_count": 27,
-    "updated_at": 1797616152.4718661
+    "median_price": 5000,
+    "sample_count": 25,
+    "updated_at": 1798484696.4952617
   },
   "S.H.Figuarts 仮面ライダーオーズ タマシー コンボ": {
     "median_price": null,
@@ -54952,7 +54952,7 @@
   "フィギュア ポピニカ サイクロン号 仮面ライダー": {
     "median_price": 4000,
     "sample_count": 29,
-    "updated_at": 1798283299.5681276
+    "updated_at": 1798484703.699667
   },
   "仮面ライダー フィギュアーツ 3体セット": {
     "median_price": 11333,
@@ -59003,5 +59003,20 @@
     "median_price": 10000,
     "sample_count": 31,
     "updated_at": 1798481550.4761965
+  },
+  "shフィギュアーツ 真骨彫 仮面ライダーブラックRX": {
+    "median_price": 9800,
+    "sample_count": 3,
+    "updated_at": 1798484709.871155
+  },
+  "shフィギュアーツ 真骨彫 仮面ライダー響鬼 20周年": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798484716.69191
+  },
+  "訳ありS.H.Figuarts 真骨彫製法 仮面ライダーW 風都探偵アニメ化記念": {
+    "median_price": null,
+    "sample_count": 0,
+    "updated_at": 1798484734.3716896
   }
 }
